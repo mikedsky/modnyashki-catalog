@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28 20:26:00",
+  "updated_at": "2026-11-28 20:56:46",
   "bot_username": "Clothesshopua_bot",
   "total_products": 731,
   "categories": [
@@ -5372,12 +5372,12 @@
       "description": "Застібається на блискавку. Є дві кишені.\nКапюшон незйомний.\nТканина: плащівка, наповнювач - екопух.\nКолір - шоколад.\nЦіна: 1500грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/OUT030.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhSGr8sem0Wlfv8HIIurzDXlhyMUS0AALgGWsbk-_oS1xbbnPcVUNCAQADAgADeQADPQQ",
-      "total_stock": 1,
+      "total_stock": 0,
       "sizes": [
         {
           "size": "152",
           "color": "",
-          "stock": 1
+          "stock": 0
         },
         {
           "size": "158",
