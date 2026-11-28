@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28 21:19:04",
+  "updated_at": "2026-11-28 21:55:13",
   "bot_username": "Clothesshopua_bot",
   "total_products": 731,
   "categories": [
@@ -9472,12 +9472,12 @@
       "description": "Пояс на широкій резинці, діюча шнурівка, є кишені.\nТканина - турецька тинитка на флісі.\nЦіна: 640грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN108.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIf72r8V2Yy4lwJreAipy8L8aBHCCIqAAKhHmsbk-_gSzQTSKaZ33V2AQADAgADdwADPQQ",
-      "total_stock": 1,
+      "total_stock": 0,
       "sizes": [
         {
           "size": "152",
           "color": "",
-          "stock": 1
+          "stock": 0
         }
       ]
     },
@@ -22930,7 +22930,7 @@
       "description": "Тканина — турецька тринитка на флісі\nЦіна: 1500грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN164.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIjR2r9pfPWL8-cjYFr35MOqaa-BUuxAAIlHmsbk-_oS879wc0M0WTBAQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "146",
@@ -22945,7 +22945,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1
+          "stock": 0
         },
         {
           "size": "164",
@@ -23341,7 +23341,7 @@
       "description": "Тканина - тринитка на флісі.",
       "photo": "photos/GEN170.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIsJWsC3kKlPMb_DKMNaJyUiNXKr_bVAAJtH2sbCUsRSBJms4YESse_AQADAgADeQADPQQ",
-      "total_stock": 16,
+      "total_stock": 15,
       "sizes": [
         {
           "size": "146",
@@ -23361,7 +23361,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1
+          "stock": 0
         }
       ]
     },
@@ -23773,7 +23773,7 @@
       "description": "Тканина - костюмна. Колір - чорний.",
       "photo": "photos/GEN174.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI0OmsH6HUsJWIoyYlR4uiDJyd_GYFhAAJZG2sbwF5BSEm_WmNtxscxAQADAgADeAADPQQ",
-      "total_stock": 8,
+      "total_stock": 7,
       "sizes": [
         {
           "size": "140",
@@ -23793,7 +23793,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1
+          "stock": 0
         },
         {
           "size": "164",
