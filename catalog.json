@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-29 19:54:14",
+  "updated_at": "2026-11-29 19:56:59",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 731,
+  "total_products": 734,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 731
+      "count": 734
     },
     {
       "id": 1,
@@ -31,7 +31,7 @@
       "id": 4,
       "name": "Загальна наявність",
       "emoji": "✨",
-      "count": 171
+      "count": 174
     },
     {
       "id": 5,
@@ -23799,6 +23799,114 @@
           "size": "164",
           "color": "",
           "stock": 4
+        }
+      ]
+    },
+    {
+      "id": 765,
+      "article": "GEN176",
+      "name": "Тепленький, мʼякенький супер затишний костюмчик Штани палаццо + світшот з об'ємним рукавом.",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 1220.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "description": "Пояс штанів на резинці. Знизу із затяжками. Є кишені.\nТканина - альпака.",
+      "photo": "photos/GEN176.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAI-m2sMZx8oLpyNlZ6iVfATCLJRJPapAAJzJWsbFJthSFB23MG9jpWpAQADAgADdwADPQQ",
+      "total_stock": 4,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 1
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 1
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 1
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 1
+        }
+      ]
+    },
+    {
+      "id": 766,
+      "article": "GEN177",
+      "name": "Тепленький, мʼякенький супер затишний костюмчик Штани палаццо + світшот з об'ємним рукавом.",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 1220.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "description": "Пояс штанів на резинці. Знизу із затяжками. Є кишені.\nТканина - альпака.",
+      "photo": "photos/GEN177.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAI-nGsMZyAPTQABQ6BnarlVHMuhyDdqBAACdCVrGxSbYUj1_OnLQxoCDwEAAwIAA3cAAz0E",
+      "total_stock": 4,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 1
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 1
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 1
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 1
+        }
+      ]
+    },
+    {
+      "id": 767,
+      "article": "GEN178",
+      "name": "Тепленький, мʼякенький супер затишний костюмчик Штани палаццо + світшот з об'ємним рукавом.",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 1220.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "description": "Пояс штанів на резинці. Знизу із затяжками. Є кишені.\nТканина - альпака.",
+      "photo": "photos/GEN178.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAI-nWsMZyDObSuH9p-D04kNnhRoZCwmAAJ1JWsbFJthSKGw3UcQh2KcAQADAgADdwADPQQ",
+      "total_stock": 4,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 1
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 1
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 1
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 1
         }
       ]
     }
