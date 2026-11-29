@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 15:18:06",
+  "updated_at": "2026-11-29 15:48:45",
   "bot_username": "Clothesshopua_bot",
   "total_products": 731,
   "categories": [
@@ -2505,12 +2505,12 @@
       "description": "Тканина - королівський атлас, євросітка.\nПояс позаду зав'язується на великий бант.\nЦіна - 900грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR073.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIg-mr8sFg_hswEq3eHkO2uko02tHzxAAKOGWsbk-_oS1x9uShGToO9AQADAgADdwADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 2
+          "stock": 1
         },
         {
           "size": "152",
