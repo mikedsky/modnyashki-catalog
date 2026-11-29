@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-29 22:27:43",
+  "updated_at": "2026-11-29 22:37:45",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 734,
+  "total_products": 735,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 734
+      "count": 735
     },
     {
       "id": 1,
@@ -31,7 +31,7 @@
       "id": 4,
       "name": "Загальна наявність",
       "emoji": "✨",
-      "count": 174
+      "count": 175
     },
     {
       "id": 5,
@@ -23905,6 +23905,47 @@
         },
         {
           "size": "164",
+          "color": "",
+          "stock": 1
+        }
+      ]
+    },
+    {
+      "id": 768,
+      "article": "GEN179",
+      "name": "Нарядний комплект Лонг з вирізом на пальчик + спідниця з воланами.",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 985.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "description": "Пояс спідниці на резинці.\nТканина: трикотажний люрекс.",
+      "photo": "photos/GEN179.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAI_UmsMjLlBPxzaVsTCC0c7xQnAky0FAAJUJmsbFJthSCMdSOgkewVmAQADAgADeQADPQQ",
+      "total_stock": 5,
+      "sizes": [
+        {
+          "size": "34(134)",
+          "color": "",
+          "stock": 1
+        },
+        {
+          "size": "36(140)",
+          "color": "",
+          "stock": 1
+        },
+        {
+          "size": "38(146)",
+          "color": "",
+          "stock": 1
+        },
+        {
+          "size": "40(152)",
+          "color": "",
+          "stock": 1
+        },
+        {
+          "size": "42(158)",
           "color": "",
           "stock": 1
         }
