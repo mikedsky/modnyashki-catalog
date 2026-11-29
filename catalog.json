@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 21:26:22",
+  "updated_at": "2026-11-29 21:57:00",
   "bot_username": "Clothesshopua_bot",
   "total_products": 734,
   "categories": [
@@ -23413,12 +23413,12 @@
       "description": "Тканина- атлас.",
       "photo": "photos/DR122.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItUGsEEmPGRwZj9wSooznq3MYhOeQMAALzH2sbQsIgSIiSLXeWggXCAQADAgADeQADPQQ",
-      "total_stock": 7,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 2
+          "stock": 1
         },
         {
           "size": "152",
@@ -23593,7 +23593,7 @@
       "description": "Тканина- атлас.\nКолір - бургунді.",
       "photo": "photos/DR127.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIx32sGyohG4-3AmMP_SmNTT5PzaipKAAJ9HWsbAo05SIOCInxvE22yAQADAgADeQADPQQ",
-      "total_stock": 7,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "122",
@@ -23603,7 +23603,7 @@
         {
           "size": "128",
           "color": "",
-          "stock": 3
+          "stock": 2
         },
         {
           "size": "134",
