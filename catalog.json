@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 09:40:58",
+  "updated_at": "2026-11-29 10:11:36",
   "bot_username": "Clothesshopua_bot",
   "total_products": 731,
   "categories": [
@@ -5372,12 +5372,12 @@
       "description": "Застібається на блискавку. Є дві кишені.\nКапюшон незйомний.\nТканина: плащівка, наповнювач - екопух.\nКолір - шоколад.\nЦіна: 1500грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/OUT030.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhSGr8sem0Wlfv8HIIurzDXlhyMUS0AALgGWsbk-_oS1xbbnPcVUNCAQADAgADeQADPQQ",
-      "total_stock": 0,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "152",
           "color": "",
-          "stock": 0
+          "stock": 1
         },
         {
           "size": "158",
@@ -23341,7 +23341,7 @@
       "description": "Тканина - тринитка на флісі.",
       "photo": "photos/GEN170.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIsJWsC3kKlPMb_DKMNaJyUiNXKr_bVAAJtH2sbCUsRSBJms4YESse_AQADAgADeQADPQQ",
-      "total_stock": 15,
+      "total_stock": 18,
       "sizes": [
         {
           "size": "146",
@@ -23351,7 +23351,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 7
+          "stock": 9
         },
         {
           "size": "158",
@@ -23361,7 +23361,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 0
+          "stock": 1
         }
       ]
     },
@@ -23557,12 +23557,12 @@
       "description": "Тканина- атлас.\nКолір - шоколад.",
       "photo": "photos/DR125.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIx3WsGyoZVn7Q5n48nejFWnELCzgpEAAJ7HWsbAo05SNemphfIu-VPAQADAgADeQADPQQ",
-      "total_stock": 15,
+      "total_stock": 14,
       "sizes": [
         {
           "size": "122",
           "color": "",
-          "stock": 4
+          "stock": 3
         },
         {
           "size": "128",
