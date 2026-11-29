@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 19:48:57",
+  "updated_at": "2026-11-29 19:54:14",
   "bot_username": "Clothesshopua_bot",
   "total_products": 731,
   "categories": [
@@ -2850,7 +2850,7 @@
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - марсал.\nЦіна: 840грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR083.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhBGr8sGEOckHrr1jxpWOtg6Ch1t9bAAKYGWsbk-_oS5sP7fCwqCG4AQADAgADeAADPQQ",
-      "total_stock": 1,
+      "total_stock": 0,
       "sizes": [
         {
           "size": "146",
@@ -2865,7 +2865,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1
+          "stock": 0
         },
         {
           "size": "152",
@@ -23774,7 +23774,7 @@
       "category_name": "Загальна наявність",
       "price": 620.0,
       "manual_discount": 0,
-      "is_new": 0,
+      "is_new": 1,
       "description": "Пояс на широкій резинці. Колір - чорний.\nТканина -турецька тринитка пеньє на байці.",
       "photo": "photos/GEN175.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI-XGsMZKBdvmCBKYs-AbDXiad0Bq1yAAJjJWsbFJthSNLO9HkG68qsAQADAgADeAADPQQ",
