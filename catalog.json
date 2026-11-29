@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 19:23:32",
+  "updated_at": "2026-11-29 19:48:57",
   "bot_username": "Clothesshopua_bot",
   "total_products": 731,
   "categories": [
@@ -6319,7 +6319,7 @@
       "category_name": "Загальна наявність",
       "price": 510.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "description": "Рукав з отвором для пальчика\nТканина - бархат з напиленням\nЦіна: 510грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN019.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIflmr8VxBUV1mmJzhSLE67roXVfG_NAAJIHmsbk-_gS_twjdv1vYv5AQADAgADeAADPQQ",
@@ -6355,7 +6355,7 @@
       "category_name": "Загальна наявність",
       "price": 510.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "description": "Рукав з отвором для пальчика\nТканина - бархат з напиленням\nЦіна: 510грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN020.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIfl2r8VxFp1eaOOQjJeCFL492HOJM6AAJJHmsbk-_gS4wCrhasDyziAQADAgADeQADPQQ",
@@ -6391,7 +6391,7 @@
       "category_name": "Загальна наявність",
       "price": 510.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "description": "Рукав з отвором для пальчика\nТканина - бархат з напиленням\nЦіна: 510грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN021.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIfmGr8VxLguvNrzHgh9gkn4AKaqv7yAAJKHmsbk-_gSzvoAhky5jNTAQADAgADeAADPQQ",
@@ -9384,42 +9384,6 @@
       ]
     },
     {
-      "id": 286,
-      "article": "GEN106",
-      "name": "Теплі штани для дівчат!",
-      "category_id": 4,
-      "category_name": "Загальна наявність",
-      "price": 620.0,
-      "manual_discount": 0,
-      "is_new": 0,
-      "description": "Пояс на широкій резинці. Колір - чорний.\nТканина -турецька тринитка пеньє на байці.\nЦіна: 620грн.\nЗаміри:\nРозміри в наявності:",
-      "photo": "photos/GEN106.jpg",
-      "photo_file_id": "AgACAgIAAxkDAAIf7Wr8V2WNGDHe6saXrfslUzaJyJzJAAKfHmsbk-_gS5EM2JGiPegqAQADAgADeQADPQQ",
-      "total_stock": 3,
-      "sizes": [
-        {
-          "size": "146",
-          "color": "",
-          "stock": 3
-        },
-        {
-          "size": "152",
-          "color": "",
-          "stock": 0
-        },
-        {
-          "size": "158",
-          "color": "",
-          "stock": 0
-        },
-        {
-          "size": "164",
-          "color": "",
-          "stock": 0
-        }
-      ]
-    },
-    {
       "id": 287,
       "article": "GEN107",
       "name": "Легінси утеплені зі штрипками Ідеально сідають по фігурі та забезпечують свободу рухів. Штрипки додають особливого акценту, підкреслюючи сучасний стиль.",
@@ -11054,7 +11018,7 @@
       "category_name": "Загальна наявність",
       "price": 510.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "description": "Тканина - термотрикотаж Пума.\nЦіна: 510грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN152.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgG2r8V48NePS_Qbv_i2Wl0T177YDSAALNHmsbk-_gSzu4VoaGUvGaAQADAgADdwADPQQ",
@@ -11145,16 +11109,16 @@
       "category_name": "Загальна наявність",
       "price": 510.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "description": "Тканина - термотрикотаж Пума.\nЦіна: 510грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN153.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgHGr8V5Ah9SK4oLAz0XMSv4iHdknzAALOHmsbk-_gS9so-mtB8BzQAQADAgADeQADPQQ",
-      "total_stock": 6,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "140",
           "color": "Молочний",
-          "stock": 1
+          "stock": 0
         },
         {
           "size": "146",
@@ -22797,7 +22761,7 @@
       "category_name": "Загальна наявність",
       "price": 670.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "description": "Пояс на резинці. Є кишені.\nПояс та низ штанів на кулісці.\nТканина - турецька тринитка на флісі.\nЦіна: 670грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN160.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhrmr9fcm-NffyjwY8SLFXpMKXOxBEAALcHGsbk-_oS4lmDnGf87fCAQADAgADeAADPQQ",
@@ -22833,7 +22797,7 @@
       "category_name": "Загальна наявність",
       "price": 670.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "description": "Пояс на резинці. Є кишені.\nПояс та низ штанів на кулісці.\nТканина - турецька тринитка на флісі.\nЦіна: 670грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN161.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIihWr9kr24-ocuuiyLV08wtlJBmqExAAIgG2sbTAfoSxLcgCFfaTqCAQADAgADeQADPQQ",
@@ -22869,7 +22833,7 @@
       "category_name": "Загальна наявність",
       "price": 1500.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "description": "Тканина — турецька тринитка на флісі\nЦіна: 1500грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN162.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIjRWr9pfGQ-u_N2CKS_E83VpLdyU7-AAIjHmsbk-_oS0X7ep512NSeAQADAgADeQADPQQ",
@@ -22890,7 +22854,7 @@
       "category_name": "Загальна наявність",
       "price": 1500.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "description": "Тканина — турецька тринитка на флісі\nЦіна: 1500грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN163.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIjRmr9pfKSbRZ6bwoath-IH_wVIQ1wAAIkHmsbk-_oS94FXwABFPEQsgEAAwIAA3kAAz0E",
@@ -22926,7 +22890,7 @@
       "category_name": "Загальна наявність",
       "price": 1500.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "description": "Тканина — турецька тринитка на флісі\nЦіна: 1500грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN164.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIjR2r9pfPWL8-cjYFr35MOqaa-BUuxAAIlHmsbk-_oS879wc0M0WTBAQADAgADeQADPQQ",
@@ -22998,7 +22962,7 @@
       "category_name": "Загальна наявність",
       "price": 750.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "description": "Пояс по спинці на резинці.\nТканина - трикотаж кашемір зі стразами.\nКолір - сірий.",
       "photo": "photos/GEN166.jpg",
       "photo_file_id": "AgACAgIAAxkDAAInW2sAAUr3IYf1efQAAX-HpwYxj3HIGDkAAmMiaxvQLQhIVQ2HvYocXisBAAMCAAN3AAM9BA",
@@ -23799,6 +23763,42 @@
           "size": "164",
           "color": "",
           "stock": 1
+        }
+      ]
+    },
+    {
+      "id": 764,
+      "article": "GEN175",
+      "name": "Теплі штани для дівчат!",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 620.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "description": "Пояс на широкій резинці. Колір - чорний.\nТканина -турецька тринитка пеньє на байці.",
+      "photo": "photos/GEN175.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAI-XGsMZKBdvmCBKYs-AbDXiad0Bq1yAAJjJWsbFJthSNLO9HkG68qsAQADAgADeAADPQQ",
+      "total_stock": 20,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 8
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 4
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 4
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 4
         }
       ]
     }
