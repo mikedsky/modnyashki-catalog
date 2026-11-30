@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 10:08:10",
+  "updated_at": "2026-11-30 10:38:45",
   "bot_username": "Clothesshopua_bot",
   "total_products": 735,
   "categories": [
@@ -9141,12 +9141,12 @@
       "description": "Пояс на резинці, є кишені.\nТканина - турецька двонитка.\nЦіна: 740грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN097.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIf5Gr8V10E-bve_wjT9xGLmkozGxEWAAKWHmsbk-_gS_zMB1gpu9a4AQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "152",
           "color": "",
-          "stock": 2
+          "stock": 1
         },
         {
           "size": "158",
