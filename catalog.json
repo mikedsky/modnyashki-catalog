@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 17:48:33",
+  "updated_at": "2026-11-30 18:19:14",
   "bot_username": "Clothesshopua_bot",
   "total_products": 735,
   "categories": [
@@ -10874,7 +10874,7 @@
       "description": "Тканина — еластичний біфлекс на м’якому флісі.\nЦіна: 595грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN149.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgGGr8V4yDVpbSSmBCnSvLsI-IkziwAALKHmsbk-_gSyY7kwlEfpCVAQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "146",
@@ -10894,7 +10894,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1
+          "stock": 2
         },
         {
           "size": "140",
@@ -22765,7 +22765,7 @@
       "description": "Пояс на резинці. Є кишені.\nПояс та низ штанів на кулісці.\nТканина - турецька тринитка на флісі.\nЦіна: 670грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN160.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhrmr9fcm-NffyjwY8SLFXpMKXOxBEAALcHGsbk-_oS4lmDnGf87fCAQADAgADeAADPQQ",
-      "total_stock": 11,
+      "total_stock": 12,
       "sizes": [
         {
           "size": "146",
@@ -22785,7 +22785,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 2
+          "stock": 3
         }
       ]
     },
@@ -23850,7 +23850,7 @@
       "description": "Пояс штанів на резинці. Знизу із затяжками. Є кишені.\nТканина - альпака.",
       "photo": "photos/GEN177.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI-nGsMZyAPTQABQ6BnarlVHMuhyDdqBAACdCVrGxSbYUj1_OnLQxoCDwEAAwIAA3cAAz0E",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "146",
@@ -23870,7 +23870,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1
+          "stock": 0
         }
       ]
     },
@@ -23922,7 +23922,7 @@
       "description": "Пояс спідниці на резинці.\nТканина: трикотажний люрекс.",
       "photo": "photos/GEN179.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI_UmsMjLlBPxzaVsTCC0c7xQnAky0FAAJUJmsbFJthSCMdSOgkewVmAQADAgADeQADPQQ",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "34(134)",
@@ -23937,7 +23937,7 @@
         {
           "size": "38(146)",
           "color": "",
-          "stock": 1
+          "stock": 0
         },
         {
           "size": "40(152)",
