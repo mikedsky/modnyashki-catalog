@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 11:09:29",
+  "updated_at": "2026-11-30 11:40:11",
   "bot_username": "Clothesshopua_bot",
   "total_products": 735,
   "categories": [
@@ -9862,7 +9862,7 @@
       "description": "Пояс на широкій резинці, діюча шнурівка (колір шнурка-чорний), є кишені.\nТканина - турецька тинитка на флісі.\nЦіна: 750грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN119.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIf-mr8V3Buu9O3DLFFFU_ZioY4f4YpAAKsHmsbk-_gSx-mhVnj0PY2AQADAgADeQADPQQ",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "146",
@@ -9877,7 +9877,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1
+          "stock": 0
         },
         {
           "size": "164",
@@ -9981,12 +9981,12 @@
       "description": "Тканина-рубчик на флісі,мягенькі і гарно тягнуться.\nКолір - чорний.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN123.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIf_mr8V3RZg162mWj8tmF_mBxXx-sIAAKwHmsbk-_gS2KQNNd9pooJAQADAgADeAADPQQ",
-      "total_stock": 1,
+      "total_stock": 0,
       "sizes": [
         {
           "size": "140",
           "color": "",
-          "stock": 1
+          "stock": 0
         }
       ]
     },
@@ -23305,7 +23305,7 @@
       "description": "Тканина - тринитка на флісі.",
       "photo": "photos/GEN170.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIsJWsC3kKlPMb_DKMNaJyUiNXKr_bVAAJtH2sbCUsRSBJms4YESse_AQADAgADeQADPQQ",
-      "total_stock": 17,
+      "total_stock": 16,
       "sizes": [
         {
           "size": "146",
@@ -23325,7 +23325,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1
+          "stock": 0
         }
       ]
     },
