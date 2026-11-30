@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 13:12:15",
+  "updated_at": "2026-11-30 13:42:57",
   "bot_username": "Clothesshopua_bot",
   "total_products": 735,
   "categories": [
@@ -23521,7 +23521,7 @@
       "description": "Тканина- атлас.\nКолір - шоколад.",
       "photo": "photos/DR125.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIx3WsGyoZVn7Q5n48nejFWnELCzgpEAAJ7HWsbAo05SNemphfIu-VPAQADAgADeQADPQQ",
-      "total_stock": 14,
+      "total_stock": 13,
       "sizes": [
         {
           "size": "122",
@@ -23541,7 +23541,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 4
+          "stock": 3
         }
       ]
     },
@@ -23850,7 +23850,7 @@
       "description": "Пояс штанів на резинці. Знизу із затяжками. Є кишені.\nТканина - альпака.",
       "photo": "photos/GEN177.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI-nGsMZyAPTQABQ6BnarlVHMuhyDdqBAACdCVrGxSbYUj1_OnLQxoCDwEAAwIAA3cAAz0E",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "146",
@@ -23870,7 +23870,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1
+          "stock": 0
         }
       ]
     },
