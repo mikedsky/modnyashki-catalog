@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 15:14:59",
+  "updated_at": "2026-11-30 15:45:41",
   "bot_username": "Clothesshopua_bot",
   "total_products": 735,
   "categories": [
@@ -9369,12 +9369,12 @@
       "description": "Пояс на широкій резинці. Колір - чорний.\nТканина -турецька тринитка пеньє на байці.\nЦіна: 530грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN105.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIf7Gr8V2TTUqyjA2JE1SIFUJg-tCToAAKeHmsbk-_gSxPWAAGH4DSg-wEAAwIAA3kAAz0E",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "134",
           "color": "",
-          "stock": 3
+          "stock": 2
         },
         {
           "size": "140",
@@ -10347,7 +10347,7 @@
       "description": "Тканина: турецька тринитка на флісі, тепла, м’яка та комфортна.\nЦіна: 745грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN134.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgCWr8V3_JJGyNE6nhIEIAARR6Tq0FowACux5rG5Pv4Eu5tQABjcNpWaABAAMCAAN3AAM9BA",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "152",
@@ -10367,7 +10367,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 2
+          "stock": 1
         },
         {
           "size": "146",
@@ -23922,7 +23922,7 @@
       "description": "Пояс спідниці на резинці.\nТканина: трикотажний люрекс.",
       "photo": "photos/GEN179.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI_UmsMjLlBPxzaVsTCC0c7xQnAky0FAAJUJmsbFJthSCMdSOgkewVmAQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "34(134)",
@@ -23942,7 +23942,7 @@
         {
           "size": "40(152)",
           "color": "",
-          "stock": 1
+          "stock": 0
         },
         {
           "size": "42(158)",
