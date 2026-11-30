@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 14:44:19",
+  "updated_at": "2026-11-30 15:14:59",
   "bot_username": "Clothesshopua_bot",
   "total_products": 735,
   "categories": [
@@ -3724,7 +3724,7 @@
       "description": "Тканина - королівський атлас, євросітка.\nРозміри 122-134 Ціна - 760грн.\nРозміри 140-146 Ціна - 780грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR112.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhIWr8sHx0gSB8Y-4HyMlR7qaLsDQCAAK1GWsbk-_oS4KmuWk_YAHuAQADAgADeAADPQQ",
-      "total_stock": 3,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "128",
@@ -3739,12 +3739,12 @@
         {
           "size": "140",
           "color": "",
-          "stock": 0
+          "stock": 3
         },
         {
           "size": "146",
           "color": "",
-          "stock": 0
+          "stock": 2
         },
         {
           "size": "122",
@@ -23922,7 +23922,7 @@
       "description": "Пояс спідниці на резинці.\nТканина: трикотажний люрекс.",
       "photo": "photos/GEN179.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI_UmsMjLlBPxzaVsTCC0c7xQnAky0FAAJUJmsbFJthSCMdSOgkewVmAQADAgADeQADPQQ",
-      "total_stock": 3,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "34(134)",
@@ -23942,7 +23942,7 @@
         {
           "size": "40(152)",
           "color": "",
-          "stock": 0
+          "stock": 1
         },
         {
           "size": "42(158)",
