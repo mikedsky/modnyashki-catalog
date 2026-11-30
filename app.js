@@ -181,6 +181,16 @@ function applyFilters() {
     return true;
   });
 
+  // Коли увімкнено фільтр «Новинки» — показуємо спочатку найсвіжіші додані/оновлені у новинках!
+  if (onlyNew) {
+    filteredProducts.sort((a, b) => {
+      const ta = String(a.new_added_at || "");
+      const tb = String(b.new_added_at || "");
+      if (tb !== ta) return tb.localeCompare(ta);
+      return (b.id || 0) - (a.id || 0);
+    });
+  }
+
   totalCountBadge.textContent = `${filteredProducts.length} шт.`;
   productsGrid.innerHTML = "";
   displayedCount = 0;
@@ -216,11 +226,30 @@ function loadMoreProducts() {
       badgesHtml += `<span class="badge badge-out">Немає</span>`;
     }
 
-    // Ціна
+    // Ціна (підтримка діапазону цін, якщо розміри мають різну ціну)
+    const minBaseP = Number(prod.price || 0);
+    const maxBaseP = Number(prod.max_price && prod.max_price > minBaseP ? prod.max_price : minBaseP);
+    const hasPriceRange = Math.round(maxBaseP) > Math.round(minBaseP);
+    const discFrac = prod.manual_discount && prod.manual_discount > 0 ? Math.min(prod.manual_discount, 99) / 100 : 0;
+
+    let priceLabel = hasPriceRange
+      ? `${Math.round(minBaseP * (1 - discFrac))} – ${Math.round(maxBaseP * (1 - discFrac))} грн`
+      : `${Math.round(minBaseP * (1 - discFrac))} грн`;
+
     let oldPriceHtml = "";
-    if (prod.manual_discount && prod.manual_discount > 0) {
-      const oldP = Math.round(prod.price / (1 - prod.manual_discount / 100));
-      oldPriceHtml = `<span class="card-old-price">${oldP} грн</span>`;
+    if (discFrac > 0) {
+      // Якщо в базі prod.price вже зі знижкою або базовий: відштовхуємося від поточної формули вітрини
+      const oldMin = Math.round(minBaseP / (1 - discFrac));
+      const oldMax = Math.round(maxBaseP / (1 - discFrac));
+      const oldStr = hasPriceRange ? `${oldMin}–${oldMax} грн` : `${oldMin} грн`;
+      priceLabel = hasPriceRange
+        ? `${Math.round(minBaseP)} – ${Math.round(maxBaseP)} грн`
+        : `${Math.round(minBaseP)} грн`;
+      oldPriceHtml = `<span class="card-old-price">${oldStr}</span>`;
+    } else {
+      priceLabel = hasPriceRange
+        ? `${Math.round(minBaseP)} – ${Math.round(maxBaseP)} грн`
+        : `${Math.round(minBaseP)} грн`;
     }
 
     // Розміри
@@ -247,7 +276,7 @@ function loadMoreProducts() {
       <div class="card-info">
         <div class="card-title">${prod.name || prod.article}</div>
         <div class="card-price-row">
-          <span class="card-price">${Math.round(prod.price)} грн</span>
+          <span class="card-price">${priceLabel}</span>
           ${oldPriceHtml}
         </div>
         <div class="card-sizes">${sizesHtml}</div>
@@ -279,11 +308,17 @@ function openModal(prod) {
   modalArticle.textContent = `Арт: ${prod.article || "—"}`;
   modalTitle.textContent = prod.name || prod.article;
 
-  // Ціни
-  modalPrice.textContent = `${Math.round(prod.price)} грн`;
+  // Ціни (включно з діапазоном для різноцінових ростовок)
+  const mMinP = Number(prod.price || 0);
+  const mMaxP = Number(prod.max_price && prod.max_price > mMinP ? prod.max_price : mMinP);
+  const mHasRange = Math.round(mMaxP) > Math.round(mMinP);
+  modalPrice.textContent = mHasRange
+    ? `${Math.round(mMinP)} – ${Math.round(mMaxP)} грн`
+    : `${Math.round(mMinP)} грн`;
   if (prod.manual_discount && prod.manual_discount > 0) {
-    const oldP = Math.round(prod.price / (1 - prod.manual_discount / 100));
-    modalOldPrice.textContent = `${oldP} грн`;
+    const oldMin = Math.round(mMinP / (1 - prod.manual_discount / 100));
+    const oldMax = Math.round(mMaxP / (1 - prod.manual_discount / 100));
+    modalOldPrice.textContent = mHasRange ? `${oldMin}–${oldMax} грн` : `${oldMin} грн`;
     modalOldPrice.style.display = "inline";
     modalDiscountTag.textContent = `Знижка -${Math.round(prod.manual_discount)}%`;
     modalDiscountTag.style.display = "inline";
@@ -295,12 +330,18 @@ function openModal(prod) {
   // Розміри
   modalSizesGrid.innerHTML = "";
   if (prod.sizes && prod.sizes.length > 0) {
+    const uniqSzPrices = new Set(
+      prod.sizes.map((s) => Math.round(Number(s.price || mMinP))).filter((v) => v > 0)
+    );
+    const showPerSizePrice = uniqSzPrices.size >= 2;
     prod.sizes.forEach((s) => {
       const item = document.createElement("div");
       const isOut = s.stock <= 0;
+      const sp = Math.round(Number(s.price || mMinP));
+      const spSuffix = showPerSizePrice && sp > 0 ? ` — <b>${sp} грн</b>` : "";
       item.className = `size-item-card ${isOut ? "out" : ""}`;
       item.innerHTML = `
-        <span>р. ${s.size} ${s.color ? `(${s.color})` : ""}</span>
+        <span>р. ${s.size} ${s.color ? `(${s.color})` : ""}${spSuffix}</span>
         <span class="size-stock-badge ${isOut ? "zero" : ""}">${isOut ? "Немає" : `${s.stock} шт.`}</span>
       `;
       modalSizesGrid.appendChild(item);
