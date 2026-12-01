@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 07:43:47",
+  "updated_at": "2026-12-01 08:14:29",
   "bot_username": "Clothesshopua_bot",
   "total_products": 735,
   "categories": [
@@ -27301,7 +27301,7 @@
       "description": "Тканина- атлас.",
       "photo": "photos/DR124.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItUmsEEmWNEdl9QM5LOT6qJuHrLuG0AAL1H2sbQsIgSPHPBwWB0k1UAQADAgADeQADPQQ",
-      "total_stock": 9,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "146",
@@ -27312,7 +27312,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 920.0
         },
         {
@@ -27553,7 +27553,7 @@
       "description": "Тканина: сорочка - льон, манішка - костюмка барбі.\nКолір сорочки - молочний.",
       "photo": "photos/GEN173.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI0OWsH6HQc8THiFdLIe2vzATAy3-6GAAJYG2sbwF5BSDFJw-Zlfi2bAQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "128",
@@ -27576,7 +27576,7 @@
         {
           "size": "146",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 800.0
         }
       ]
