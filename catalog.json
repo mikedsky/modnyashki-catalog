@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 12:20:30",
+  "updated_at": "2026-12-01 12:51:15",
   "bot_username": "Clothesshopua_bot",
   "total_products": 744,
   "categories": [
@@ -3259,12 +3259,12 @@
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - марсал.\nЦіна: 840грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR083.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhBGr8sGEOckHrr1jxpWOtg6Ch1t9bAAKYGWsbk-_oS5sP7fCwqCG4AQADAgADeAADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 860.0
         },
         {
@@ -3883,7 +3883,7 @@
       "description": "Тканина - королівський атлас, євросітка.\nКолір - шоколад.\nРозміри 122-134 Ціна - 760грн.\nРозміри 140-146 Ціна - 780грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR103.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhGGr8sHKuxqblZRGepQwxtjuAyDkOAAKsGWsbk-_oSxTmJt6R8d8cAQADAgADdwADPQQ",
-      "total_stock": 7,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "146",
@@ -3912,7 +3912,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "price": 780.0
         }
       ]
@@ -4279,7 +4279,7 @@
       "description": "Тканина - королівський атлас, євросітка.\nРозміри 122-134 Ціна - 760грн.\nРозміри 140-146 Ціна - 780грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR112.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhIWr8sHx0gSB8Y-4HyMlR7qaLsDQCAAK1GWsbk-_oS4KmuWk_YAHuAQADAgADeAADPQQ",
-      "total_stock": 6,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "128",
@@ -4302,7 +4302,7 @@
         {
           "size": "146",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "price": 780.0
         },
         {
@@ -26413,7 +26413,7 @@
       "description": "Пояс на резинці. Є кишені.\nПояс та низ штанів на кулісці.\nТканина - турецька тринитка на флісі.\nЦіна: 670грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN160.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhrmr9fcm-NffyjwY8SLFXpMKXOxBEAALcHGsbk-_oS4lmDnGf87fCAQADAgADeAADPQQ",
-      "total_stock": 10,
+      "total_stock": 9,
       "sizes": [
         {
           "size": "146",
@@ -26436,7 +26436,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "price": 670.0
         }
       ]
@@ -26911,7 +26911,7 @@
       "description": "Рукав з вирізом для пальчику.\nТканина - верх - трикотаж Алекс, низ - костюмка.\nКолір - шоколад і чорний.",
       "photo": "photos/DR119.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIonGsAAbjzh0AnIzB7aN_gv6rIoJCeGwACPCVrG9AtCEjq5wdrEKYPVQEAAwIAA3kAAz0E",
-      "total_stock": 12,
+      "total_stock": 11,
       "sizes": [
         {
           "size": "32(128)",
@@ -26952,7 +26952,7 @@
         {
           "size": "32(128)",
           "color": "Шоколад",
-          "stock": 2,
+          "stock": 1,
           "price": 870.0
         },
         {
@@ -27127,7 +27127,7 @@
       "description": "Тканина- атлас.",
       "photo": "photos/DR121.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItT2sEEmJosOF0ZpbfSthxCVUurCzsAALyH2sbQsIgSJAe4WlRO7iTAQADAgADeQADPQQ",
-      "total_stock": 9,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "146",
@@ -27144,7 +27144,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 920.0
         },
         {
@@ -27253,7 +27253,7 @@
       "description": "Тканина- атлас.",
       "photo": "photos/DR124.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItUmsEEmWNEdl9QM5LOT6qJuHrLuG0AAL1H2sbQsIgSPHPBwWB0k1UAQADAgADeQADPQQ",
-      "total_stock": 9,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "146",
@@ -27270,7 +27270,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 4,
+          "stock": 3,
           "price": 920.0
         },
         {
