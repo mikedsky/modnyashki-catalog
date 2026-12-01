@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 10:23:32",
+  "updated_at": "2026-12-01 10:48:17",
   "bot_username": "Clothesshopua_bot",
   "total_products": 736,
   "categories": [
@@ -3301,7 +3301,7 @@
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - бежевий.\nЦіна: 840грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR084.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhBWr8sGHz7F3me0JYFkpGGLhJ2rZrAAKZGWsbk-_oS8_2wIbMPYfNAQADAgADeAADPQQ",
-      "total_stock": 4,
+      "total_stock": 7,
       "sizes": [
         {
           "size": "146",
@@ -3312,19 +3312,19 @@
         {
           "size": "152",
           "color": "",
-          "stock": 1,
+          "stock": 2,
           "price": 860.0
         },
         {
           "size": "158",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 860.0
         },
         {
           "size": "164",
           "color": "",
-          "stock": 3,
+          "stock": 4,
           "price": 860.0
         }
       ]
@@ -27081,7 +27081,7 @@
       "max_price": 920.0,
       "manual_discount": 0,
       "is_new": 1,
-      "new_added_at": "2026-11-23 12:16:38",
+      "new_added_at": "2026-12-01 10:48:07.747483",
       "description": "Тканина- атлас.",
       "photo": "photos/DR120.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItTmsEEmKKCiB6RQX6AdYBAAEkhYLYjQAC8R9rG0LCIEi5AAHLlTy7sp4BAAMCAAN5AAM9BA",
@@ -27122,7 +27122,7 @@
       "price": 920.0,
       "max_price": 920.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "new_added_at": "2026-11-23 12:16:38",
       "description": "Тканина- атлас.",
       "photo": "photos/DR121.jpg",
@@ -27164,7 +27164,7 @@
       "price": 920.0,
       "max_price": 920.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "new_added_at": "2026-11-23 12:16:38",
       "description": "Тканина- атлас.",
       "photo": "photos/DR122.jpg",
@@ -27206,7 +27206,7 @@
       "price": 920.0,
       "max_price": 920.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "new_added_at": "2026-11-23 12:16:38",
       "description": "Тканина- атлас.",
       "photo": "photos/DR123.jpg",
@@ -27248,7 +27248,7 @@
       "price": 920.0,
       "max_price": 920.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "new_added_at": "2026-11-23 12:16:38",
       "description": "Тканина- атлас.",
       "photo": "photos/DR124.jpg",
@@ -27290,7 +27290,7 @@
       "price": 890.0,
       "max_price": 890.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "new_added_at": "2026-11-25 13:46:49",
       "description": "Тканина- атлас.\nКолір - шоколад.",
       "photo": "photos/DR125.jpg",
@@ -27332,7 +27332,7 @@
       "price": 890.0,
       "max_price": 890.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "new_added_at": "2026-11-25 13:46:49",
       "description": "Тканина- атлас.\nКолір - молочний.",
       "photo": "photos/DR126.jpg",
@@ -27374,7 +27374,7 @@
       "price": 890.0,
       "max_price": 890.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "new_added_at": "2026-11-25 13:46:49",
       "description": "Тканина- атлас.\nКолір - бургунді.",
       "photo": "photos/DR127.jpg",
@@ -27505,7 +27505,7 @@
       "description": "Тканина: сорочка - льон, манішка - костюмка барбі.\nКолір сорочки - молочний.",
       "photo": "photos/GEN173.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI0OWsH6HQc8THiFdLIe2vzATAy3-6GAAJYG2sbwF5BSDFJw-Zlfi2bAQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "128",
@@ -27528,7 +27528,7 @@
         {
           "size": "146",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 800.0
         }
       ]
