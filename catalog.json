@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-01 08:45:18",
+  "updated_at": "2026-12-01 09:15:58",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 735,
+  "total_products": 734,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 735
+      "count": 734
     },
     {
       "id": 1,
       "name": "Сукні",
       "emoji": "👗",
-      "count": 122
+      "count": 121
     },
     {
       "id": 2,
@@ -2844,54 +2844,6 @@
       ]
     },
     {
-      "id": 72,
-      "article": "DR072",
-      "name": "Сукня для принцес!",
-      "category_id": 1,
-      "category_name": "Сукні",
-      "price": 720.0,
-      "max_price": 740.0,
-      "manual_discount": 0,
-      "is_new": 0,
-      "new_added_at": "2026-11-15 19:46:38",
-      "description": "Тканина - королівський атлас, євросітка.\nКолір - БЛАКИТНИЙ, поясок - білий.\nРозміри 122-134 Ціна - 720грн.\nРозміри 140-146 Ціна - 740грн.\nЗаміри:\nРозміри в наявності:",
-      "photo": "photos/DR072.jpg",
-      "photo_file_id": "AgACAgIAAxkDAAIg-Wr8sFcU4xXne4C9u2bSDdPfIjYWAAKNGWsbk-_oS2jhBzgfapkIAQADAgADdwADPQQ",
-      "total_stock": 4,
-      "sizes": [
-        {
-          "size": "146",
-          "color": "",
-          "stock": 0,
-          "price": 740.0
-        },
-        {
-          "size": "122",
-          "color": "",
-          "stock": 2,
-          "price": 720.0
-        },
-        {
-          "size": "128",
-          "color": "",
-          "stock": 2,
-          "price": 720.0
-        },
-        {
-          "size": "134",
-          "color": "",
-          "stock": 0,
-          "price": 720.0
-        },
-        {
-          "size": "140",
-          "color": "",
-          "stock": 0,
-          "price": 740.0
-        }
-      ]
-    },
-    {
       "id": 73,
       "article": "DR073",
       "name": "Шикарна святкова сукня для принцес!",
@@ -3931,12 +3883,12 @@
       "description": "Тканина - королівський атлас, євросітка.\nКолір - шоколад.\nРозміри 122-134 Ціна - 760грн.\nРозміри 140-146 Ціна - 780грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR103.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhGGr8sHKuxqblZRGepQwxtjuAyDkOAAKsGWsbk-_oSxTmJt6R8d8cAQADAgADdwADPQQ",
-      "total_stock": 2,
+      "total_stock": 7,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 0,
+          "stock": 3,
           "price": 780.0
         },
         {
@@ -3960,7 +3912,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 0,
+          "stock": 2,
           "price": 780.0
         }
       ]
