@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 10:48:17",
+  "updated_at": "2026-12-01 11:18:59",
   "bot_username": "Clothesshopua_bot",
   "total_products": 736,
   "categories": [
@@ -26762,7 +26762,7 @@
       "price": 750.0,
       "max_price": 750.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "new_added_at": "2026-11-20 23:18:09",
       "description": "Тканина - креп-дайвінг",
       "photo": "photos/DR115.jpg",
@@ -26798,7 +26798,7 @@
       "price": 750.0,
       "max_price": 750.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "new_added_at": "2026-11-20 23:18:09",
       "description": "Тканина - креп-дайвінг",
       "photo": "photos/DR116.jpg",
@@ -26834,7 +26834,7 @@
       "price": 900.0,
       "max_price": 900.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "new_added_at": "2026-11-20 23:18:09",
       "description": "Тканина - креп-дайвінг",
       "photo": "photos/DR117.jpg",
@@ -26870,7 +26870,7 @@
       "price": 870.0,
       "max_price": 870.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "new_added_at": "2026-11-20 23:18:10",
       "description": "Тканина - трикотаж-дайвінг+гіпюр.",
       "photo": "photos/DR118.jpg",
@@ -26906,29 +26906,29 @@
       "price": 870.0,
       "max_price": 870.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "new_added_at": "2026-11-20 23:18:10",
       "description": "Рукав з вирізом для пальчику.\nТканина - верх - трикотаж Алекс, низ - костюмка.\nКолір - шоколад і чорний.",
       "photo": "photos/DR119.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIonGsAAbjzh0AnIzB7aN_gv6rIoJCeGwACPCVrG9AtCEjq5wdrEKYPVQEAAwIAA3kAAz0E",
-      "total_stock": 2,
+      "total_stock": 12,
       "sizes": [
         {
           "size": "32(128)",
           "color": "Чорний",
-          "stock": 0,
+          "stock": 1,
           "price": 870.0
         },
         {
           "size": "34(134)",
           "color": "Чорний",
-          "stock": 1,
+          "stock": 2,
           "price": 870.0
         },
         {
           "size": "36(140)",
           "color": "Чорний",
-          "stock": 0,
+          "stock": 1,
           "price": 870.0
         },
         {
@@ -26940,37 +26940,37 @@
         {
           "size": "40(152)",
           "color": "Чорний",
-          "stock": 0,
+          "stock": 1,
           "price": 870.0
         },
         {
           "size": "40(158)",
           "color": "Чорний",
-          "stock": 0,
+          "stock": 1,
           "price": 870.0
         },
         {
           "size": "32(128)",
           "color": "Шоколад",
-          "stock": 1,
+          "stock": 2,
           "price": 870.0
         },
         {
           "size": "34(134)",
           "color": "Шоколад",
-          "stock": 0,
+          "stock": 1,
           "price": 870.0
         },
         {
           "size": "36(140)",
           "color": "Шоколад",
-          "stock": 0,
+          "stock": 1,
           "price": 870.0
         },
         {
           "size": "38(146)",
           "color": "Шоколад",
-          "stock": 0,
+          "stock": 1,
           "price": 870.0
         },
         {
@@ -26982,7 +26982,7 @@
         {
           "size": "40(158)",
           "color": "Шоколад",
-          "stock": 0,
+          "stock": 1,
           "price": 870.0
         }
       ]
@@ -27080,8 +27080,8 @@
       "price": 920.0,
       "max_price": 920.0,
       "manual_discount": 0,
-      "is_new": 1,
-      "new_added_at": "2026-12-01 10:48:07.747483",
+      "is_new": 0,
+      "new_added_at": "2026-11-23 12:16:38",
       "description": "Тканина- атлас.",
       "photo": "photos/DR120.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItTmsEEmKKCiB6RQX6AdYBAAEkhYLYjQAC8R9rG0LCIEi5AAHLlTy7sp4BAAMCAAN5AAM9BA",
