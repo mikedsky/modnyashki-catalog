@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 19:00:49",
+  "updated_at": "2026-12-01 19:31:33",
   "bot_username": "Clothesshopua_bot",
   "total_products": 744,
   "categories": [
@@ -3343,7 +3343,7 @@
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - молочний.\nЦіна: 840грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR085.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhBmr8sGJU52-G04whJ-9JQ7qAlDCYAAKaGWsbk-_oS7MrnOe4TjQlAQADAgADeAADPQQ",
-      "total_stock": 8,
+      "total_stock": 7,
       "sizes": [
         {
           "size": "140",
@@ -3360,7 +3360,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "price": 840.0
         },
         {
@@ -3619,7 +3619,7 @@
       "description": "Пояс попереду декорований.\nТканина - костюмка. Колір - молочний.\nЦіна: 800грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR097.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhEmr8sG1JfZUL2bsctq6u6-ZAiLFOAAKmGWsbk-_oSw-9CGd3dAl9AQADAgADeQADPQQ",
-      "total_stock": 5,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "140",
@@ -3648,7 +3648,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 800.0
         },
         {
@@ -27463,7 +27463,7 @@
       "description": "Тканина: сорочка - льон, манішка - костюмка барбі.\nКолір сорочки - топлене молоко.",
       "photo": "photos/GEN172.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI0OGsH6HOoTPq7TedSNNPVHDO_zlhGAAJXG2sbwF5BSKw-AmlGcnU0AQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "128",
@@ -27480,7 +27480,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 800.0
         },
         {
