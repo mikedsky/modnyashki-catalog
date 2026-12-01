@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-01 09:57:10",
+  "updated_at": "2026-12-01 10:03:02",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 734,
+  "total_products": 736,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 734
+      "count": 736
     },
     {
       "id": 1,
       "name": "Сукні",
       "emoji": "👗",
-      "count": 121
+      "count": 123
     },
     {
       "id": 2,
@@ -12901,7 +12901,7 @@
       "description": "Тканина - термотрикотаж Пума.\nЦіна: 510грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN153.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgHGr8V5Ah9SK4oLAz0XMSv4iHdknzAALOHmsbk-_gS9so-mtB8BzQAQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "140",
@@ -12936,7 +12936,7 @@
         {
           "size": "134",
           "color": "Чорний",
-          "stock": 0,
+          "stock": 1,
           "price": 510.0
         },
         {
@@ -27001,7 +27001,7 @@
       "description": "Штани + зіпка оверсайз\nХуді з капюшоном застібається на блискавку. Спинка оздоблена камінчиками.\nШтани палаццо знизу стягуються куліскою, пояс на резинці, є кишені.\nСпинка худі та штани оздоблені камінчиками.\nТканина - тринитка на флісі.",
       "photo": "photos/GEN169.jpg",
       "photo_file_id": "AgACAgIAAxkBAAIpAmsBTBZ8-Om0AyCysU1JkQrBwpxYAAKPG2sb0C0QSGKzEHia-kAzAQADAgADeQADPQQ",
-      "total_stock": 8,
+      "total_stock": 9,
       "sizes": [
         {
           "size": "146",
@@ -27024,7 +27024,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 2,
           "price": 1400.0
         }
       ]
@@ -27127,7 +27127,7 @@
       "description": "Тканина- атлас.",
       "photo": "photos/DR121.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItT2sEEmJosOF0ZpbfSthxCVUurCzsAALyH2sbQsIgSJAe4WlRO7iTAQADAgADeQADPQQ",
-      "total_stock": 8,
+      "total_stock": 9,
       "sizes": [
         {
           "size": "146",
@@ -27144,7 +27144,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 920.0
         },
         {
@@ -27169,7 +27169,7 @@
       "description": "Тканина- атлас.",
       "photo": "photos/DR122.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItUGsEEmPGRwZj9wSooznq3MYhOeQMAALzH2sbQsIgSIiSLXeWggXCAQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "146",
@@ -27192,7 +27192,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 2,
+          "stock": 3,
           "price": 920.0
         }
       ]
@@ -27253,7 +27253,7 @@
       "description": "Тканина- атлас.",
       "photo": "photos/DR124.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItUmsEEmWNEdl9QM5LOT6qJuHrLuG0AAL1H2sbQsIgSPHPBwWB0k1UAQADAgADeQADPQQ",
-      "total_stock": 8,
+      "total_stock": 9,
       "sizes": [
         {
           "size": "146",
@@ -27270,7 +27270,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 3,
+          "stock": 4,
           "price": 920.0
         },
         {
@@ -27637,7 +27637,7 @@
       "description": "Пояс штанів на резинці. Знизу із затяжками. Є кишені.\nТканина - альпака.",
       "photo": "photos/GEN176.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI-m2sMZx8oLpyNlZ6iVfATCLJRJPapAAJzJWsbFJthSFB23MG9jpWpAQADAgADdwADPQQ",
-      "total_stock": 2,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "146",
@@ -27654,7 +27654,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 1220.0
         },
         {
@@ -27794,6 +27794,96 @@
           "color": "",
           "stock": 0,
           "price": 985.0
+        }
+      ]
+    },
+    {
+      "id": 769,
+      "article": "DR128",
+      "name": "Сукня для принцес!",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 760.0,
+      "max_price": 780.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "new_added_at": "2026-12-01 10:02:03",
+      "description": "Тканина - королівський атлас, євросітка.\nКолір - БЛАКИТНИЙ, поясок - білий.\nРозміри 122-134 Ціна - 760грн.\nРозміри 140-146 Ціна - 780грн.",
+      "photo": "photos/DR128.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJFN2sOfuFC55Kk4ouF8jXu7q-nctQSAALcJWsbGY94SDHJFYtlFZyjAQADAgADdwADPQQ",
+      "total_stock": 9,
+      "sizes": [
+        {
+          "size": "122",
+          "color": "",
+          "stock": 2,
+          "price": 760.0
+        },
+        {
+          "size": "128",
+          "color": "",
+          "stock": 2,
+          "price": 760.0
+        },
+        {
+          "size": "134",
+          "color": "",
+          "stock": 0,
+          "price": 760.0
+        },
+        {
+          "size": "140",
+          "color": "",
+          "stock": 2,
+          "price": 780.0
+        },
+        {
+          "size": "146",
+          "color": "",
+          "stock": 3,
+          "price": 780.0
+        }
+      ]
+    },
+    {
+      "id": 770,
+      "article": "DR129",
+      "name": "Сукня на запах",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 860.0,
+      "max_price": 860.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "new_added_at": "2026-12-01 10:02:03",
+      "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - рожева.",
+      "photo": "photos/DR129.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJFOGsOfuIvAAGbtWFgjDbXJNiDhpmE2QAC3SVrGxmPeEi5eQ_11ec0yQEAAwIAA3gAAz0E",
+      "total_stock": 4,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 1,
+          "price": 860.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 1,
+          "price": 860.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 1,
+          "price": 860.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 1,
+          "price": 860.0
         }
       ]
     }
