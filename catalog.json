@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 21:04:00",
+  "updated_at": "2026-12-01 21:34:43",
   "bot_username": "Clothesshopua_bot",
   "total_products": 744,
   "categories": [
@@ -3841,12 +3841,12 @@
       "description": "Рукав знизу зібрано під резиночки.\nПояс зібрано під резиночки, гарно тянеться.\nТканина - легка костюмка.\nЦіна: 850грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR102.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhF2r8sHGWEpqMCapAA9NrMyno6Z3DAAKrGWsbk-_oS5JFpgGoHiqrAQADAgADeQADPQQ",
-      "total_stock": 0,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 850.0
         },
         {
@@ -12901,7 +12901,7 @@
       "description": "Тканина - термотрикотаж Пума.\nЦіна: 510грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN153.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgHGr8V5Ah9SK4oLAz0XMSv4iHdknzAALOHmsbk-_gS9so-mtB8BzQAQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "140",
@@ -12924,7 +12924,7 @@
         {
           "size": "158",
           "color": "Молочний",
-          "stock": 0,
+          "stock": 1,
           "price": 510.0
         },
         {
@@ -26455,7 +26455,7 @@
       "description": "Пояс на резинці. Є кишені.\nПояс та низ штанів на кулісці.\nТканина - турецька тринитка на флісі.\nЦіна: 670грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN161.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIihWr9kr24-ocuuiyLV08wtlJBmqExAAIgG2sbTAfoSxLcgCFfaTqCAQADAgADeQADPQQ",
-      "total_stock": 1,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "146",
@@ -26466,7 +26466,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 670.0
         },
         {
@@ -27169,7 +27169,7 @@
       "description": "Тканина- атлас.",
       "photo": "photos/DR122.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItUGsEEmPGRwZj9wSooznq3MYhOeQMAALzH2sbQsIgSIiSLXeWggXCAQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "146",
@@ -27192,7 +27192,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 2,
+          "stock": 3,
           "price": 920.0
         }
       ]
