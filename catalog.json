@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-01 11:18:59",
+  "updated_at": "2026-12-01 11:30:53",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 736,
+  "total_products": 743,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 736
+      "count": 743
     },
     {
       "id": 1,
       "name": "Сукні",
       "emoji": "👗",
-      "count": 123
+      "count": 130
     },
     {
       "id": 2,
@@ -2857,7 +2857,7 @@
       "description": "Тканина - королівський атлас, євросітка.\nПояс позаду зав'язується на великий бант.\nЦіна - 900грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR073.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIg-mr8sFg_hswEq3eHkO2uko02tHzxAAKOGWsbk-_oS1x9uShGToO9AQADAgADdwADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "146",
@@ -2874,7 +2874,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "price": 900.0
         }
       ]
@@ -26690,7 +26690,7 @@
       "price": 1300.0,
       "max_price": 1300.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "new_added_at": "2026-11-20 15:28:49",
       "description": "Пояс штанів на резинці\nТканина - мікродайвінг, гарно тянеться.",
       "photo": "photos/GEN167.jpg",
@@ -26726,7 +26726,7 @@
       "price": 1300.0,
       "max_price": 1300.0,
       "manual_discount": 0,
-      "is_new": 1,
+      "is_new": 0,
       "new_added_at": "2026-11-20 15:28:49",
       "description": "Пояс штанів на резинці\nТканина - мікродайвінг, гарно тянеться.",
       "photo": "photos/GEN168.jpg",
@@ -27884,6 +27884,300 @@
           "color": "",
           "stock": 1,
           "price": 860.0
+        }
+      ]
+    },
+    {
+      "id": 771,
+      "article": "DR130",
+      "name": "Сукня на запах",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 860.0,
+      "max_price": 860.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "new_added_at": "2026-12-01 11:29:08",
+      "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - мокко.",
+      "photo": "photos/DR130.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJGImsOkz8FcR1sbsWok2BmM3_mOaldAAKYJmsbGY94SKUjkj4KeOxlAQADAgADeAADPQQ",
+      "total_stock": 4,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 1,
+          "price": 860.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 1,
+          "price": 860.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 1,
+          "price": 860.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 1,
+          "price": 860.0
+        }
+      ]
+    },
+    {
+      "id": 772,
+      "article": "DR131",
+      "name": "Сукня на запах",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 860.0,
+      "max_price": 860.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "new_added_at": "2026-12-01 11:29:08",
+      "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - шоколад.",
+      "photo": "photos/DR131.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJGI2sOk0Dt6R13YVpSClxds-RoRzOPAAKZJmsbGY94SKsvNmWBxi1EAQADAgADeAADPQQ",
+      "total_stock": 4,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 1,
+          "price": 860.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 1,
+          "price": 860.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 1,
+          "price": 860.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 1,
+          "price": 860.0
+        }
+      ]
+    },
+    {
+      "id": 773,
+      "article": "DR132",
+      "name": "Стильна крута сукня В поясі по спинці зібрана під резиночки.",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 850.0,
+      "max_price": 850.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "new_added_at": "2026-12-01 11:29:08",
+      "description": "Гудзики декоративні.\nТканина - костюмна.",
+      "photo": "photos/DR132.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJGJGsOk0DO-0lqmTl_JxxoLVeL1UByAAKaJmsbGY94SN_CCFR48u8LAQADAgADeQADPQQ",
+      "total_stock": 4,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 1,
+          "price": 850.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 1,
+          "price": 850.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 1,
+          "price": 850.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 1,
+          "price": 850.0
+        }
+      ]
+    },
+    {
+      "id": 774,
+      "article": "DR133",
+      "name": "Сукня на запах з пояском В поясі під резиночку.",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 850.0,
+      "max_price": 850.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "new_added_at": "2026-12-01 11:29:08",
+      "description": "Поясок з пряжкою в комплекті.\nТканина - костюмна. Колір - блакитний..",
+      "photo": "photos/DR133.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJGJWsOk0E4JsADlC6G_tYAAa83KLU3ggACmyZrGxmPeEgShqrf0GQkFAEAAwIAA3kAAz0E",
+      "total_stock": 4,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 1,
+          "price": 850.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 1,
+          "price": 850.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 1,
+          "price": 850.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 1,
+          "price": 850.0
+        }
+      ]
+    },
+    {
+      "id": 775,
+      "article": "DR134",
+      "name": "Сукня на запах з блистківками",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 1050.0,
+      "max_price": 1050.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "new_added_at": "2026-12-01 11:29:08",
+      "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна.",
+      "photo": "photos/DR134.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJGJmsOk0Lfrwmgh-1pIbBZQ17eVcVvAAKcJmsbGY94SPzDND-v7-PwAQADAgADdwADPQQ",
+      "total_stock": 3,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 1,
+          "price": 1050.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 1,
+          "price": 1050.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 0,
+          "price": 1050.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 1,
+          "price": 1050.0
+        }
+      ]
+    },
+    {
+      "id": 776,
+      "article": "DR135",
+      "name": "Сукня на запах з блистківками",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 1050.0,
+      "max_price": 1050.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "new_added_at": "2026-12-01 11:29:08",
+      "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна.",
+      "photo": "photos/DR135.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJGJ2sOk0O006MJxSjvz4xqe2EHDiJuAAKdJmsbGY94SFsAASv1xtHgBAEAAwIAA3kAAz0E",
+      "total_stock": 4,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 1,
+          "price": 1050.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 1,
+          "price": 1050.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 1,
+          "price": 1050.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 1,
+          "price": 1050.0
+        }
+      ]
+    },
+    {
+      "id": 777,
+      "article": "DR136",
+      "name": "Сукня на запах з блистківками",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 1050.0,
+      "max_price": 1050.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "new_added_at": "2026-12-01 11:29:08",
+      "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна.",
+      "photo": "photos/DR136.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJGKGsOk0Tnkvzt-mcnHGYn5sKMrmWaAAKeJmsbGY94SHM3Zl75pnSBAQADAgADeAADPQQ",
+      "total_stock": 4,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 1,
+          "price": 1050.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 1,
+          "price": 1050.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 1,
+          "price": 1050.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 1,
+          "price": 1050.0
         }
       ]
     }
