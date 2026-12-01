@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 10:03:02",
+  "updated_at": "2026-12-01 10:17:31",
   "bot_username": "Clothesshopua_bot",
   "total_products": 736,
   "categories": [
@@ -27505,7 +27505,7 @@
       "description": "Тканина: сорочка - льон, манішка - костюмка барбі.\nКолір сорочки - молочний.",
       "photo": "photos/GEN173.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI0OWsH6HQc8THiFdLIe2vzATAy3-6GAAJYG2sbwF5BSDFJw-Zlfi2bAQADAgADeQADPQQ",
-      "total_stock": 3,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "128",
@@ -27528,7 +27528,7 @@
         {
           "size": "146",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 800.0
         }
       ]
