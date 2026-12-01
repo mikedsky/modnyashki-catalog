@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 11:49:45",
+  "updated_at": "2026-12-01 12:20:30",
   "bot_username": "Clothesshopua_bot",
   "total_products": 744,
   "categories": [
@@ -4274,12 +4274,12 @@
       "price": 760.0,
       "max_price": 780.0,
       "manual_discount": 0,
-      "is_new": 0,
-      "new_added_at": "2026-11-15 19:46:39",
+      "is_new": 1,
+      "new_added_at": "2026-12-01 11:51:55.006025",
       "description": "Тканина - королівський атлас, євросітка.\nРозміри 122-134 Ціна - 760грн.\nРозміри 140-146 Ціна - 780грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR112.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhIWr8sHx0gSB8Y-4HyMlR7qaLsDQCAAK1GWsbk-_oS4KmuWk_YAHuAQADAgADeAADPQQ",
-      "total_stock": 8,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "128",
@@ -4296,7 +4296,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 3,
+          "stock": 1,
           "price": 780.0
         },
         {
@@ -27763,36 +27763,36 @@
       "description": "Пояс спідниці на резинці.\nТканина: трикотажний люрекс.",
       "photo": "photos/GEN179.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI_UmsMjLlBPxzaVsTCC0c7xQnAky0FAAJUJmsbFJthSCMdSOgkewVmAQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 11,
       "sizes": [
         {
           "size": "34(134)",
           "color": "",
-          "stock": 1,
+          "stock": 3,
           "price": 985.0
         },
         {
           "size": "36(140)",
           "color": "",
-          "stock": 1,
+          "stock": 3,
           "price": 985.0
         },
         {
           "size": "38(146)",
           "color": "",
-          "stock": 0,
+          "stock": 2,
           "price": 985.0
         },
         {
           "size": "40(152)",
           "color": "",
-          "stock": 0,
+          "stock": 2,
           "price": 985.0
         },
         {
           "size": "42(158)",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 985.0
         }
       ]
