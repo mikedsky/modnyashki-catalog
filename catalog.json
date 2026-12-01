@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 10:17:31",
+  "updated_at": "2026-12-01 10:23:32",
   "bot_username": "Clothesshopua_bot",
   "total_products": 736,
   "categories": [
@@ -739,12 +739,12 @@
       "description": "Тканина - діско.\nЯкість гарна!\nЦіна: 590грн.-150=440грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR018.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgw2r8sB-eIG-xaw7O82QqdpAUreN0AAJXGWsbk-_oSzLgI86e8-2OAQADAgADeAADPQQ",
-      "total_stock": 1,
+      "total_stock": 0,
       "sizes": [
         {
           "size": "140",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 440.0
         }
       ]
@@ -3293,8 +3293,8 @@
       "name": "Сукня на запах",
       "category_id": 1,
       "category_name": "Сукні",
-      "price": 840.0,
-      "max_price": 840.0,
+      "price": 860.0,
+      "max_price": 860.0,
       "manual_discount": 0,
       "is_new": 0,
       "new_added_at": "2026-11-15 19:46:38",
@@ -3307,25 +3307,25 @@
           "size": "146",
           "color": "",
           "stock": 0,
-          "price": 840.0
+          "price": 860.0
         },
         {
           "size": "152",
           "color": "",
           "stock": 1,
-          "price": 840.0
+          "price": 860.0
         },
         {
           "size": "158",
           "color": "",
           "stock": 0,
-          "price": 840.0
+          "price": 860.0
         },
         {
           "size": "164",
           "color": "",
           "stock": 3,
-          "price": 840.0
+          "price": 860.0
         }
       ]
     },
