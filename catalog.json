@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 05:41:01",
+  "updated_at": "2026-12-01 06:11:42",
   "bot_username": "Clothesshopua_bot",
   "total_products": 735,
   "categories": [
@@ -27685,7 +27685,7 @@
       "description": "Пояс штанів на резинці. Знизу із затяжками. Є кишені.\nТканина - альпака.",
       "photo": "photos/GEN176.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI-m2sMZx8oLpyNlZ6iVfATCLJRJPapAAJzJWsbFJthSFB23MG9jpWpAQADAgADdwADPQQ",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "146",
@@ -27702,7 +27702,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 1220.0
         },
         {
