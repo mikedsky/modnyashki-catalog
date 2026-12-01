@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 19:31:33",
+  "updated_at": "2026-12-01 20:02:18",
   "bot_username": "Clothesshopua_bot",
   "total_products": 744,
   "categories": [
@@ -26455,7 +26455,7 @@
       "description": "Пояс на резинці. Є кишені.\nПояс та низ штанів на кулісці.\nТканина - турецька тринитка на флісі.\nЦіна: 670грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN161.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIihWr9kr24-ocuuiyLV08wtlJBmqExAAIgG2sbTAfoSxLcgCFfaTqCAQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "146",
@@ -26472,7 +26472,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 670.0
         },
         {
