@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 18:29:59",
+  "updated_at": "2026-12-01 19:00:49",
   "bot_username": "Clothesshopua_bot",
   "total_products": 744,
   "categories": [
@@ -2857,7 +2857,7 @@
       "description": "Тканина - королівський атлас, євросітка.\nПояс позаду зав'язується на великий бант.\nЦіна - 900грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR073.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIg-mr8sFg_hswEq3eHkO2uko02tHzxAAKOGWsbk-_oS1x9uShGToO9AQADAgADdwADPQQ",
-      "total_stock": 1,
+      "total_stock": 0,
       "sizes": [
         {
           "size": "146",
@@ -2874,7 +2874,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 900.0
         }
       ]
@@ -27295,7 +27295,7 @@
       "description": "Тканина- атлас.\nКолір - шоколад.",
       "photo": "photos/DR125.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIx3WsGyoZVn7Q5n48nejFWnELCzgpEAAJ7HWsbAo05SNemphfIu-VPAQADAgADeQADPQQ",
-      "total_stock": 13,
+      "total_stock": 12,
       "sizes": [
         {
           "size": "122",
@@ -27318,7 +27318,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "price": 890.0
         }
       ]
