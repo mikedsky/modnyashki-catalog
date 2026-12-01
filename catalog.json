@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 13:52:42",
+  "updated_at": "2026-12-01 14:54:40",
   "bot_username": "Clothesshopua_bot",
   "total_products": 744,
   "categories": [
@@ -12793,7 +12793,7 @@
       "description": "Тканина - термотрикотаж Пума.\nЦіна: 510грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN152.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgG2r8V48NePS_Qbv_i2Wl0T177YDSAALNHmsbk-_gSzu4VoaGUvGaAQADAgADdwADPQQ",
-      "total_stock": 7,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "140",
@@ -12834,7 +12834,7 @@
         {
           "size": "146",
           "color": "Гіркий шоколад",
-          "stock": 1,
+          "stock": 0,
           "price": 510.0
         },
         {
@@ -12901,7 +12901,7 @@
       "description": "Тканина - термотрикотаж Пума.\nЦіна: 510грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN153.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgHGr8V5Ah9SK4oLAz0XMSv4iHdknzAALOHmsbk-_gS9so-mtB8BzQAQADAgADeQADPQQ",
-      "total_stock": 5,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "140",
@@ -12936,7 +12936,7 @@
         {
           "size": "134",
           "color": "Чорний",
-          "stock": 1,
+          "stock": 0,
           "price": 510.0
         },
         {
