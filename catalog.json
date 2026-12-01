@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 17:28:27",
+  "updated_at": "2026-12-01 17:59:12",
   "bot_username": "Clothesshopua_bot",
   "total_products": 744,
   "categories": [
@@ -27595,7 +27595,7 @@
       "description": "Пояс на широкій резинці. Колір - чорний.\nТканина -турецька тринитка пеньє на байці.",
       "photo": "photos/GEN175.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI-XGsMZKBdvmCBKYs-AbDXiad0Bq1yAAJjJWsbFJthSNLO9HkG68qsAQADAgADeAADPQQ",
-      "total_stock": 19,
+      "total_stock": 18,
       "sizes": [
         {
           "size": "146",
@@ -27606,7 +27606,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 4,
+          "stock": 3,
           "price": 620.0
         },
         {
