@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 17:11:56",
+  "updated_at": "2026-12-02 17:42:41",
   "bot_username": "Clothesshopua_bot",
   "total_products": 744,
   "categories": [
@@ -3883,7 +3883,7 @@
       "description": "Тканина - королівський атлас, євросітка.\nКолір - шоколад.\nРозміри 122-134 Ціна - 760грн.\nРозміри 140-146 Ціна - 780грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR103.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhGGr8sHKuxqblZRGepQwxtjuAyDkOAAKsGWsbk-_oSxTmJt6R8d8cAQADAgADdwADPQQ",
-      "total_stock": 6,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "146",
@@ -3912,7 +3912,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 780.0
         }
       ]
@@ -26911,7 +26911,7 @@
       "description": "Рукав з вирізом для пальчику.\nТканина - верх - трикотаж Алекс, низ - костюмка.\nКолір - шоколад і чорний.",
       "photo": "photos/DR119.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIonGsAAbjzh0AnIzB7aN_gv6rIoJCeGwACPCVrG9AtCEjq5wdrEKYPVQEAAwIAA3kAAz0E",
-      "total_stock": 9,
+      "total_stock": 7,
       "sizes": [
         {
           "size": "32(128)",
@@ -26940,7 +26940,7 @@
         {
           "size": "40(152)",
           "color": "Чорний",
-          "stock": 1,
+          "stock": 0,
           "price": 870.0
         },
         {
@@ -26982,7 +26982,7 @@
         {
           "size": "40(158)",
           "color": "Шоколад",
-          "stock": 1,
+          "stock": 0,
           "price": 870.0
         }
       ]
@@ -27595,7 +27595,7 @@
       "description": "Пояс на широкій резинці. Колір - чорний.\nТканина -турецька тринитка пеньє на байці.",
       "photo": "photos/GEN175.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI-XGsMZKBdvmCBKYs-AbDXiad0Bq1yAAJjJWsbFJthSNLO9HkG68qsAQADAgADeAADPQQ",
-      "total_stock": 15,
+      "total_stock": 14,
       "sizes": [
         {
           "size": "146",
@@ -27618,7 +27618,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 620.0
         }
       ]
