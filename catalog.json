@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 20:47:29",
+  "updated_at": "2026-12-02 21:18:15",
   "bot_username": "Clothesshopua_bot",
   "total_products": 744,
   "categories": [
@@ -20953,7 +20953,7 @@
       "description": "Пояс штанів по спинці на резинці, збоку застібається на блискавку.\nТканина - костюмна. Колір-блакитний.\nЦіна: 1060грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/SCH084.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIN_2rIsWmZpILVKdQ8uHrhVf26onpbAAJUIGsb9i5ISmvqOr6LkX8gAQADAgADeAADPQQ",
-      "total_stock": 0,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "146",
@@ -20970,7 +20970,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 1060.0
         }
       ]
@@ -27043,12 +27043,12 @@
       "description": "Тканина - тринитка на флісі.",
       "photo": "photos/GEN170.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIsJWsC3kKlPMb_DKMNaJyUiNXKr_bVAAJtH2sbCUsRSBJms4YESse_AQADAgADeQADPQQ",
-      "total_stock": 12,
+      "total_stock": 11,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 7,
+          "stock": 6,
           "price": 1400.0
         },
         {
@@ -27612,13 +27612,13 @@
         {
           "size": "158",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "price": 620.0
         },
         {
           "size": "164",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 620.0
         }
       ]
@@ -28111,7 +28111,7 @@
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна.",
       "photo": "photos/DR135.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJGJ2sOk0O006MJxSjvz4xqe2EHDiJuAAKdJmsbGY94SFsAASv1xtHgBAEAAwIAA3kAAz0E",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "146",
@@ -28122,7 +28122,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 1050.0
         },
         {
