@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 14:07:11",
+  "updated_at": "2026-12-02 14:37:54",
   "bot_username": "Clothesshopua_bot",
   "total_products": 744,
   "categories": [
@@ -10231,7 +10231,7 @@
       "description": "Тканина - двонитка - пеньє.\nЦіна: 1100грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN090.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIf3Wr8V1TI8UGzwWG3grOSMeTpdgQrAAKPHmsbk-_gS1vPH-rRFAcPAQADAgADeAADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "152",
@@ -10254,7 +10254,7 @@
         {
           "size": "146",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 1100.0
         }
       ]
