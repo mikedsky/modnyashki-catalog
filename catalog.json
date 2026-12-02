@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 09:30:54",
+  "updated_at": "2026-12-02 10:01:30",
   "bot_username": "Clothesshopua_bot",
   "total_products": 744,
   "categories": [
@@ -3343,7 +3343,7 @@
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - молочний.\nЦіна: 840грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR085.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhBmr8sGJU52-G04whJ-9JQ7qAlDCYAAKaGWsbk-_oS7MrnOe4TjQlAQADAgADeAADPQQ",
-      "total_stock": 7,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "140",
@@ -3360,7 +3360,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 2,
+          "stock": 3,
           "price": 840.0
         },
         {
@@ -27001,7 +27001,7 @@
       "description": "Штани + зіпка оверсайз\nХуді з капюшоном застібається на блискавку. Спинка оздоблена камінчиками.\nШтани палаццо знизу стягуються куліскою, пояс на резинці, є кишені.\nСпинка худі та штани оздоблені камінчиками.\nТканина - тринитка на флісі.",
       "photo": "photos/GEN169.jpg",
       "photo_file_id": "AgACAgIAAxkBAAIpAmsBTBZ8-Om0AyCysU1JkQrBwpxYAAKPG2sb0C0QSGKzEHia-kAzAQADAgADeQADPQQ",
-      "total_stock": 7,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "146",
@@ -27024,7 +27024,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 2,
           "price": 1400.0
         }
       ]
