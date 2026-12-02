@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 13:36:29",
+  "updated_at": "2026-12-02 14:07:11",
   "bot_username": "Clothesshopua_bot",
   "total_products": 744,
   "categories": [
@@ -27379,12 +27379,12 @@
       "description": "Тканина- атлас.\nКолір - бургунді.",
       "photo": "photos/DR127.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIx32sGyohG4-3AmMP_SmNTT5PzaipKAAJ9HWsbAo05SIOCInxvE22yAQADAgADeQADPQQ",
-      "total_stock": 6,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "122",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "price": 890.0
         },
         {
