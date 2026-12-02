@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 11:02:55",
+  "updated_at": "2026-12-02 11:33:38",
   "bot_username": "Clothesshopua_bot",
   "total_products": 744,
   "categories": [
@@ -27001,12 +27001,12 @@
       "description": "Штани + зіпка оверсайз\nХуді з капюшоном застібається на блискавку. Спинка оздоблена камінчиками.\nШтани палаццо знизу стягуються куліскою, пояс на резинці, є кишені.\nСпинка худі та штани оздоблені камінчиками.\nТканина - тринитка на флісі.",
       "photo": "photos/GEN169.jpg",
       "photo_file_id": "AgACAgIAAxkBAAIpAmsBTBZ8-Om0AyCysU1JkQrBwpxYAAKPG2sb0C0QSGKzEHia-kAzAQADAgADeQADPQQ",
-      "total_stock": 8,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "price": 1400.0
         },
         {
@@ -27024,7 +27024,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "price": 1400.0
         }
       ]
@@ -27043,18 +27043,18 @@
       "description": "Тканина - тринитка на флісі.",
       "photo": "photos/GEN170.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIsJWsC3kKlPMb_DKMNaJyUiNXKr_bVAAJtH2sbCUsRSBJms4YESse_AQADAgADeQADPQQ",
-      "total_stock": 16,
+      "total_stock": 14,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 8,
+          "stock": 7,
           "price": 1400.0
         },
         {
           "size": "152",
           "color": "",
-          "stock": 8,
+          "stock": 7,
           "price": 1400.0
         },
         {
@@ -27595,7 +27595,7 @@
       "description": "Пояс на широкій резинці. Колір - чорний.\nТканина -турецька тринитка пеньє на байці.",
       "photo": "photos/GEN175.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI-XGsMZKBdvmCBKYs-AbDXiad0Bq1yAAJjJWsbFJthSNLO9HkG68qsAQADAgADeAADPQQ",
-      "total_stock": 18,
+      "total_stock": 17,
       "sizes": [
         {
           "size": "146",
@@ -27612,7 +27612,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 4,
+          "stock": 3,
           "price": 620.0
         },
         {
