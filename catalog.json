@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 16:10:25",
+  "updated_at": "2026-12-02 16:41:08",
   "bot_username": "Clothesshopua_bot",
   "total_products": 744,
   "categories": [
@@ -27043,7 +27043,7 @@
       "description": "Тканина - тринитка на флісі.",
       "photo": "photos/GEN170.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIsJWsC3kKlPMb_DKMNaJyUiNXKr_bVAAJtH2sbCUsRSBJms4YESse_AQADAgADeQADPQQ",
-      "total_stock": 14,
+      "total_stock": 13,
       "sizes": [
         {
           "size": "146",
@@ -27054,7 +27054,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 7,
+          "stock": 6,
           "price": 1400.0
         },
         {
@@ -27679,7 +27679,7 @@
       "description": "Пояс штанів на резинці. Знизу із затяжками. Є кишені.\nТканина - альпака.",
       "photo": "photos/GEN177.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI-nGsMZyAPTQABQ6BnarlVHMuhyDdqBAACdCVrGxSbYUj1_OnLQxoCDwEAAwIAA3cAAz0E",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "146",
@@ -27696,7 +27696,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 1220.0
         },
         {
