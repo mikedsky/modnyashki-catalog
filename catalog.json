@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-02 22:37:40",
+  "updated_at": "2026-12-02 23:14:38",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 744,
+  "total_products": 745,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 744
+      "count": 745
     },
     {
       "id": 1,
@@ -31,7 +31,7 @@
       "id": 4,
       "name": "Загальна наявність",
       "emoji": "✨",
-      "count": 175
+      "count": 176
     },
     {
       "id": 5,
@@ -3547,12 +3547,12 @@
       "description": "Тканина - шифон.\nЦіна: 900грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR090.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhC2r8sGY48mC2BPjbKup-ivvGt-1UAAKfGWsbk-_oS6amJnEYEVHnAQADAgADeQADPQQ",
-      "total_stock": 1,
+      "total_stock": 0,
       "sizes": [
         {
           "size": "140",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 900.0
         }
       ]
@@ -28214,6 +28214,54 @@
           "color": "",
           "stock": 1,
           "price": 800.0
+        }
+      ]
+    },
+    {
+      "id": 779,
+      "article": "GEN180",
+      "name": "Стильний костюм двійка Укорочена кофта на блискавці + штани вільного крою. Манжети подовжені з вирізом під пальчик. Кофта зі спущеним плечем та фіксаторами знизу.",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 1400.0,
+      "max_price": 1400.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "new_added_at": "2026-12-02 22:46:15",
+      "description": "Пояс штанів на резинці, знизу затяжки з фіксаторами.\nТканина: турецька тринитка на флісі.",
+      "photo": "photos/GEN180.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJODWsQg3bDs3a7TEc429un87esKP4zAAJGLmsb_TOISEEt-4m9vLCyAQADAgADeQADPQQ",
+      "total_stock": 5,
+      "sizes": [
+        {
+          "size": "140",
+          "color": "",
+          "stock": 1,
+          "price": 1400.0
+        },
+        {
+          "size": "146",
+          "color": "",
+          "stock": 1,
+          "price": 1400.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 1,
+          "price": 1400.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 1,
+          "price": 1400.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 1,
+          "price": 1400.0
         }
       ]
     }
