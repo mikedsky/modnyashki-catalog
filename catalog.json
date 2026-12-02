@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 16:41:08",
+  "updated_at": "2026-12-02 17:11:56",
   "bot_username": "Clothesshopua_bot",
   "total_products": 744,
   "categories": [
@@ -12571,7 +12571,7 @@
       "description": "Тканина — еластичний дайвінг на теплому м’якому хутрі,\nЦіна: 565 грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN148.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgF2r8V4t0u20gfZhyu60jX-jhzfgSAALJHmsbk-_gS3w7qx7toj3vAQADAgADeAADPQQ",
-      "total_stock": 1,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "140",
@@ -12582,7 +12582,7 @@
         {
           "size": "146",
           "color": "",
-          "stock": 1,
+          "stock": 2,
           "price": 565.0
         },
         {
@@ -12600,7 +12600,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 0,
+          "stock": 2,
           "price": 565.0
         }
       ]
@@ -20953,7 +20953,7 @@
       "description": "Пояс штанів по спинці на резинці, збоку застібається на блискавку.\nТканина - костюмна. Колір-блакитний.\nЦіна: 1060грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/SCH084.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIN_2rIsWmZpILVKdQ8uHrhVf26onpbAAJUIGsb9i5ISmvqOr6LkX8gAQADAgADeAADPQQ",
-      "total_stock": 1,
+      "total_stock": 0,
       "sizes": [
         {
           "size": "146",
@@ -20970,7 +20970,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 1060.0
         }
       ]
@@ -26516,35 +26516,35 @@
       "price": 1500.0,
       "max_price": 1500.0,
       "manual_discount": 0,
-      "is_new": 0,
-      "new_added_at": "2026-11-18 15:20:12",
+      "is_new": 1,
+      "new_added_at": "2026-12-02 16:55:29.448627",
       "description": "Тканина — турецька тринитка на флісі\nЦіна: 1500грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN163.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIjRmr9pfKSbRZ6bwoath-IH_wVIQ1wAAIkHmsbk-_oS94FXwABFPEQsgEAAwIAA3kAAz0E",
-      "total_stock": 0,
+      "total_stock": 7,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 0,
+          "stock": 2,
           "price": 1500.0
         },
         {
           "size": "152",
           "color": "",
-          "stock": 0,
+          "stock": 2,
           "price": 1500.0
         },
         {
           "size": "158",
           "color": "",
-          "stock": 0,
+          "stock": 2,
           "price": 1500.0
         },
         {
           "size": "164",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 1500.0
         }
       ]
@@ -27001,12 +27001,12 @@
       "description": "Штани + зіпка оверсайз\nХуді з капюшоном застібається на блискавку. Спинка оздоблена камінчиками.\nШтани палаццо знизу стягуються куліскою, пояс на резинці, є кишені.\nСпинка худі та штани оздоблені камінчиками.\nТканина - тринитка на флісі.",
       "photo": "photos/GEN169.jpg",
       "photo_file_id": "AgACAgIAAxkBAAIpAmsBTBZ8-Om0AyCysU1JkQrBwpxYAAKPG2sb0C0QSGKzEHia-kAzAQADAgADeQADPQQ",
-      "total_stock": 5,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "price": 1400.0
         },
         {
@@ -27595,7 +27595,7 @@
       "description": "Пояс на широкій резинці. Колір - чорний.\nТканина -турецька тринитка пеньє на байці.",
       "photo": "photos/GEN175.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI-XGsMZKBdvmCBKYs-AbDXiad0Bq1yAAJjJWsbFJthSNLO9HkG68qsAQADAgADeAADPQQ",
-      "total_stock": 17,
+      "total_stock": 15,
       "sizes": [
         {
           "size": "146",
@@ -27618,7 +27618,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 3,
+          "stock": 1,
           "price": 620.0
         }
       ]
