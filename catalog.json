@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 19:15:07",
+  "updated_at": "2026-12-02 19:45:55",
   "bot_username": "Clothesshopua_bot",
   "total_products": 744,
   "categories": [
@@ -27043,7 +27043,7 @@
       "description": "Тканина - тринитка на флісі.",
       "photo": "photos/GEN170.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIsJWsC3kKlPMb_DKMNaJyUiNXKr_bVAAJtH2sbCUsRSBJms4YESse_AQADAgADeQADPQQ",
-      "total_stock": 13,
+      "total_stock": 12,
       "sizes": [
         {
           "size": "146",
@@ -27054,7 +27054,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 6,
+          "stock": 5,
           "price": 1400.0
         },
         {
