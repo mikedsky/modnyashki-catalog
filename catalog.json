@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 21:19:40",
+  "updated_at": "2026-12-03 21:50:26",
   "bot_username": "Clothesshopua_bot",
   "total_products": 751,
   "categories": [
@@ -4159,7 +4159,7 @@
       "description": "Тканина - королівський атлас, євросітка.\nКолір - чорний.\nРозміри 122-134 Ціна - 760грн.\nРозміри 140-146 Ціна - 780грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR110.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhH2r8sHps_Q9POHtLhDz2lw14FzxgAAKzGWsbk-_oSzN_yv9dpIYzAQADAgADdwADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "122",
@@ -4182,7 +4182,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 780.0
         },
         {
@@ -4303,7 +4303,7 @@
       "description": "Рукав - 3/4\nТканина - мереживо+євросітка+атлас.\nКолір-білий.\nРозміри: 122-134 Ціна: 870грн.\nРозміри: 140-152 Ціна: 900грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR113.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhImr8sH2O73OXfPghi_9Jj_xTBXvpAAK2GWsbk-_oS5weeF8hrOEgAQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "128",
@@ -4314,7 +4314,7 @@
         {
           "size": "134",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 870.0
         },
         {
@@ -26389,7 +26389,7 @@
       "description": "Пояс на резинці. Є кишені.\nПояс та низ штанів на кулісці.\nТканина - турецька тринитка на флісі.\nЦіна: 670грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN160.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhrmr9fcm-NffyjwY8SLFXpMKXOxBEAALcHGsbk-_oS4lmDnGf87fCAQADAgADeAADPQQ",
-      "total_stock": 9,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "146",
@@ -26400,7 +26400,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 4,
+          "stock": 3,
           "price": 670.0
         },
         {
@@ -27019,12 +27019,12 @@
       "description": "Тканина - тринитка на флісі.",
       "photo": "photos/GEN170.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIsJWsC3kKlPMb_DKMNaJyUiNXKr_bVAAJtH2sbCUsRSBJms4YESse_AQADAgADeQADPQQ",
-      "total_stock": 10,
+      "total_stock": 9,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 6,
+          "stock": 5,
           "price": 1400.0
         },
         {
@@ -27739,7 +27739,7 @@
       "description": "Пояс спідниці на резинці.\nТканина: трикотажний люрекс.",
       "photo": "photos/GEN179.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI_UmsMjLlBPxzaVsTCC0c7xQnAky0FAAJUJmsbFJthSCMdSOgkewVmAQADAgADeQADPQQ",
-      "total_stock": 11,
+      "total_stock": 10,
       "sizes": [
         {
           "size": "34(134)",
@@ -27768,7 +27768,7 @@
         {
           "size": "42(158)",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 985.0
         }
       ]
