@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-03 10:00:33",
+  "updated_at": "2026-12-03 10:05:35",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 747,
+  "total_products": 751,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 747
+      "count": 751
     },
     {
       "id": 1,
       "name": "Сукні",
       "emoji": "👗",
-      "count": 133
+      "count": 137
     },
     {
       "id": 2,
@@ -28382,6 +28382,186 @@
           "color": "",
           "stock": 2,
           "price": 900.0
+        }
+      ]
+    },
+    {
+      "id": 783,
+      "article": "DR141",
+      "name": "Стильна приталена сукня діля дівчат Спинка зібрана під резиночки.",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 840.0,
+      "max_price": 840.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "new_added_at": "2026-12-03 10:03:44",
+      "description": "Тканина - костюмна. Колір - шоколад.",
+      "photo": "photos/DR141.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJOm2sRIkOAleAbg-E7DiB0QA3fC6iFAALaL2sb_TOISLwq6sJoukcAAQEAAwIAA3kAAz0E",
+      "total_stock": 4,
+      "sizes": [
+        {
+          "size": "140",
+          "color": "",
+          "stock": 1,
+          "price": 840.0
+        },
+        {
+          "size": "146",
+          "color": "",
+          "stock": 1,
+          "price": 840.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 1,
+          "price": 840.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 1,
+          "price": 840.0
+        }
+      ]
+    },
+    {
+      "id": 784,
+      "article": "DR142",
+      "name": "Стильна приталена сукня діля дівчат Спинка зібрана під резиночки.",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 840.0,
+      "max_price": 840.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "new_added_at": "2026-12-03 10:03:44",
+      "description": "Тканина - костюмна. Колір - бежевий.",
+      "photo": "photos/DR142.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJOnGsRIkRSRTUqgSYOvmLqV0DXUoaiAALbL2sb_TOISKFToq5VusBJAQADAgADeQADPQQ",
+      "total_stock": 4,
+      "sizes": [
+        {
+          "size": "140",
+          "color": "",
+          "stock": 1,
+          "price": 840.0
+        },
+        {
+          "size": "146",
+          "color": "",
+          "stock": 1,
+          "price": 840.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 1,
+          "price": 840.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 1,
+          "price": 840.0
+        }
+      ]
+    },
+    {
+      "id": 785,
+      "article": "DR143",
+      "name": "Розкішна облягаюча сукня з драпіруванням",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 870.0,
+      "max_price": 870.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "new_added_at": "2026-12-03 10:03:44",
+      "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - чорний.",
+      "photo": "photos/DR143.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJOnWsRIkWUEKM06usqB30eJUccDiLVAALcL2sb_TOISLU-zQ70-pmBAQADAgADeQADPQQ",
+      "total_stock": 5,
+      "sizes": [
+        {
+          "size": "34(134)",
+          "color": "",
+          "stock": 1,
+          "price": 870.0
+        },
+        {
+          "size": "36(140)",
+          "color": "",
+          "stock": 1,
+          "price": 870.0
+        },
+        {
+          "size": "38(146)",
+          "color": "",
+          "stock": 1,
+          "price": 870.0
+        },
+        {
+          "size": "40(152)",
+          "color": "",
+          "stock": 1,
+          "price": 870.0
+        },
+        {
+          "size": "42(158)",
+          "color": "",
+          "stock": 1,
+          "price": 870.0
+        }
+      ]
+    },
+    {
+      "id": 786,
+      "article": "DR144",
+      "name": "Розкішна облягаюча сукня з драпіруванням",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 870.0,
+      "max_price": 870.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "new_added_at": "2026-12-03 10:03:44",
+      "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - шоколад.",
+      "photo": "photos/DR144.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJOnmsRIkYa67oKhvzBrBRajF-v2ct4AALdL2sb_TOISImUdWH9qBHIAQADAgADeQADPQQ",
+      "total_stock": 5,
+      "sizes": [
+        {
+          "size": "34(134)",
+          "color": "",
+          "stock": 1,
+          "price": 870.0
+        },
+        {
+          "size": "36(140)",
+          "color": "",
+          "stock": 1,
+          "price": 870.0
+        },
+        {
+          "size": "38(146)",
+          "color": "",
+          "stock": 1,
+          "price": 870.0
+        },
+        {
+          "size": "40(152)",
+          "color": "",
+          "stock": 1,
+          "price": 870.0
+        },
+        {
+          "size": "42(158)",
+          "color": "",
+          "stock": 1,
+          "price": 870.0
         }
       ]
     }
