@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 11:17:57",
+  "updated_at": "2026-12-03 11:48:43",
   "bot_username": "Clothesshopua_bot",
   "total_products": 751,
   "categories": [
@@ -28003,7 +28003,7 @@
       "description": "Поясок з пряжкою в комплекті.\nТканина - костюмна. Колір - блакитний..",
       "photo": "photos/DR133.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJGJWsOk0E4JsADlC6G_tYAAa83KLU3ggACmyZrGxmPeEgShqrf0GQkFAEAAwIAA3kAAz0E",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "146",
@@ -28020,7 +28020,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 850.0
         },
         {
