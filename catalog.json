@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 16:42:44",
+  "updated_at": "2026-12-03 17:13:33",
   "bot_username": "Clothesshopua_bot",
   "total_products": 751,
   "categories": [
@@ -11827,7 +11827,7 @@
       "description": "Тканина - турецький велюр.\nЦіна: 850грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN131.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgBmr8V33KRwABO64MrBa5EbvQOFqaKQACuB5rG5Pv4Esyq-QaF37CfgEAAwIAA3kAAz0E",
-      "total_stock": 6,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "134",
@@ -11850,7 +11850,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 2,
+          "stock": 0,
           "price": 850.0
         },
         {
@@ -26977,7 +26977,7 @@
       "description": "Штани + зіпка оверсайз\nХуді з капюшоном застібається на блискавку. Спинка оздоблена камінчиками.\nШтани палаццо знизу стягуються куліскою, пояс на резинці, є кишені.\nСпинка худі та штани оздоблені камінчиками.\nТканина - тринитка на флісі.",
       "photo": "photos/GEN169.jpg",
       "photo_file_id": "AgACAgIAAxkBAAIpAmsBTBZ8-Om0AyCysU1JkQrBwpxYAAKPG2sb0C0QSGKzEHia-kAzAQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "146",
@@ -26988,7 +26988,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 1400.0
         },
         {
