@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 12:19:28",
+  "updated_at": "2026-12-03 14:08:41",
   "bot_username": "Clothesshopua_bot",
   "total_products": 751,
   "categories": [
@@ -12547,7 +12547,7 @@
       "description": "Тканина — еластичний дайвінг на теплому м’якому хутрі,\nЦіна: 565 грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN148.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgF2r8V4t0u20gfZhyu60jX-jhzfgSAALJHmsbk-_gS3w7qx7toj3vAQADAgADeAADPQQ",
-      "total_stock": 4,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "140",
@@ -12558,7 +12558,7 @@
         {
           "size": "146",
           "color": "",
-          "stock": 1,
+          "stock": 2,
           "price": 565.0
         },
         {
@@ -20929,7 +20929,7 @@
       "description": "Пояс штанів по спинці на резинці, збоку застібається на блискавку.\nТканина - костюмна. Колір-блакитний.\nЦіна: 1060грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/SCH084.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIN_2rIsWmZpILVKdQ8uHrhVf26onpbAAJUIGsb9i5ISmvqOr6LkX8gAQADAgADeAADPQQ",
-      "total_stock": 1,
+      "total_stock": 0,
       "sizes": [
         {
           "size": "146",
@@ -20946,7 +20946,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 1060.0
         }
       ]
@@ -26887,7 +26887,7 @@
       "description": "Рукав з вирізом для пальчику.\nТканина - верх - трикотаж Алекс, низ - костюмка.\nКолір - шоколад і чорний.",
       "photo": "photos/DR119.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIonGsAAbjzh0AnIzB7aN_gv6rIoJCeGwACPCVrG9AtCEjq5wdrEKYPVQEAAwIAA3kAAz0E",
-      "total_stock": 8,
+      "total_stock": 9,
       "sizes": [
         {
           "size": "32(128)",
@@ -26916,7 +26916,7 @@
         {
           "size": "40(152)",
           "color": "Чорний",
-          "stock": 0,
+          "stock": 1,
           "price": 870.0
         },
         {
