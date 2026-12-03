@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 22:21:16",
+  "updated_at": "2026-12-03 22:52:01",
   "bot_username": "Clothesshopua_bot",
   "total_products": 751,
   "categories": [
@@ -4255,7 +4255,7 @@
       "description": "Тканина - королівський атлас, євросітка.\nРозміри 122-134 Ціна - 760грн.\nРозміри 140-146 Ціна - 780грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR112.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhIWr8sHx0gSB8Y-4HyMlR7qaLsDQCAAK1GWsbk-_oS4KmuWk_YAHuAQADAgADeAADPQQ",
-      "total_stock": 3,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "128",
@@ -4278,7 +4278,7 @@
         {
           "size": "146",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 780.0
         },
         {
@@ -4303,7 +4303,7 @@
       "description": "Рукав - 3/4\nТканина - мереживо+євросітка+атлас.\nКолір-білий.\nРозміри: 122-134 Ціна: 870грн.\nРозміри: 140-152 Ціна: 900грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR113.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhImr8sH2O73OXfPghi_9Jj_xTBXvpAAK2GWsbk-_oS5weeF8hrOEgAQADAgADeQADPQQ",
-      "total_stock": 1,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "128",
@@ -4314,7 +4314,7 @@
         {
           "size": "134",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 870.0
         },
         {
@@ -26887,7 +26887,7 @@
       "description": "Рукав з вирізом для пальчику.\nТканина - верх - трикотаж Алекс, низ - костюмка.\nКолір - шоколад і чорний.",
       "photo": "photos/DR119.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIonGsAAbjzh0AnIzB7aN_gv6rIoJCeGwACPCVrG9AtCEjq5wdrEKYPVQEAAwIAA3kAAz0E",
-      "total_stock": 7,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "32(128)",
@@ -26916,7 +26916,7 @@
         {
           "size": "40(152)",
           "color": "Чорний",
-          "stock": 0,
+          "stock": 1,
           "price": 870.0
         },
         {
@@ -28483,7 +28483,7 @@
       "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - чорний.",
       "photo": "photos/DR143.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOnWsRIkWUEKM06usqB30eJUccDiLVAALcL2sb_TOISLU-zQ70-pmBAQADAgADeQADPQQ",
-      "total_stock": 3,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "34(134)",
@@ -28512,7 +28512,7 @@
         {
           "size": "42(158)",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 870.0
         }
       ]
