@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 19:47:22",
+  "updated_at": "2026-12-03 20:18:06",
   "bot_username": "Clothesshopua_bot",
   "total_products": 751,
   "categories": [
@@ -4075,7 +4075,7 @@
       "description": "Рукава сукні та манішка з вишивкою.\nТканина - костюмка барбі.\nКолір сукні- рожевий.\nЦіна 650грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR108.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhHWr8sHdxnZs8FuNPGMedELbdrPtmAAKxGWsbk-_oS8ghH35YanLmAQADAgADeAADPQQ",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "140",
@@ -4098,7 +4098,7 @@
         {
           "size": "134",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 650.0
         }
       ]
@@ -6361,7 +6361,7 @@
       "description": "Застібається на блискавку. Є дві кишені.\nПояс стягується шнурікою. Капюшон незйомний, стягується шнурівкою.\nТканина: плащівка, наповнювач - еко пух.\nКолір - молочний.\nЦіна: 1700грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/OUT035.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhTWr8se-AtxX6aaZgOazFW0aeBTDUAALlGWsbk-_oS6_id4IHtD28AQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "146",
@@ -6372,7 +6372,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 1700.0
         },
         {
@@ -28003,7 +28003,7 @@
       "description": "Поясок з пряжкою в комплекті.\nТканина - костюмна. Колір - блакитний..",
       "photo": "photos/DR133.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJGJWsOk0E4JsADlC6G_tYAAa83KLU3ggACmyZrGxmPeEgShqrf0GQkFAEAAwIAA3kAAz0E",
-      "total_stock": 3,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "146",
@@ -28020,7 +28020,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 850.0
         },
         {
