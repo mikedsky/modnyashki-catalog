@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 08:44:05",
+  "updated_at": "2026-12-03 09:14:49",
   "bot_username": "Clothesshopua_bot",
   "total_products": 745,
   "categories": [
@@ -11851,7 +11851,7 @@
       "description": "Тканина - турецький велюр.\nЦіна: 850грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN131.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgBmr8V33KRwABO64MrBa5EbvQOFqaKQACuB5rG5Pv4Esyq-QaF37CfgEAAwIAA3kAAz0E",
-      "total_stock": 7,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "134",
@@ -11874,7 +11874,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "price": 850.0
         },
         {
