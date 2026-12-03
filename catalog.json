@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 20:18:06",
+  "updated_at": "2026-12-03 20:48:50",
   "bot_username": "Clothesshopua_bot",
   "total_products": 751,
   "categories": [
@@ -27571,7 +27571,7 @@
       "description": "Пояс на широкій резинці. Колір - чорний.\nТканина -турецька тринитка пеньє на байці.",
       "photo": "photos/GEN175.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI-XGsMZKBdvmCBKYs-AbDXiad0Bq1yAAJjJWsbFJthSNLO9HkG68qsAQADAgADeAADPQQ",
-      "total_stock": 11,
+      "total_stock": 12,
       "sizes": [
         {
           "size": "146",
@@ -27588,7 +27588,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 620.0
         },
         {
@@ -28003,7 +28003,7 @@
       "description": "Поясок з пряжкою в комплекті.\nТканина - костюмна. Колір - блакитний..",
       "photo": "photos/DR133.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJGJWsOk0E4JsADlC6G_tYAAa83KLU3ggACmyZrGxmPeEgShqrf0GQkFAEAAwIAA3kAAz0E",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "146",
@@ -28020,7 +28020,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 850.0
         },
         {
