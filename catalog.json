@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 19:16:39",
+  "updated_at": "2026-12-03 19:47:22",
   "bot_username": "Clothesshopua_bot",
   "total_products": 751,
   "categories": [
@@ -27145,7 +27145,7 @@
       "description": "Тканина- атлас.",
       "photo": "photos/DR122.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItUGsEEmPGRwZj9wSooznq3MYhOeQMAALzH2sbQsIgSIiSLXeWggXCAQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "146",
@@ -27168,7 +27168,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "price": 920.0
         }
       ]
