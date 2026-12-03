@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 14:39:24",
+  "updated_at": "2026-12-03 15:10:13",
   "bot_username": "Clothesshopua_bot",
   "total_products": 751,
   "categories": [
@@ -11827,7 +11827,7 @@
       "description": "Тканина - турецький велюр.\nЦіна: 850грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN131.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgBmr8V33KRwABO64MrBa5EbvQOFqaKQACuB5rG5Pv4Esyq-QaF37CfgEAAwIAA3kAAz0E",
-      "total_stock": 6,
+      "total_stock": 7,
       "sizes": [
         {
           "size": "134",
@@ -11850,7 +11850,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 2,
+          "stock": 3,
           "price": 850.0
         },
         {
@@ -28483,7 +28483,7 @@
       "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - чорний.",
       "photo": "photos/DR143.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOnWsRIkWUEKM06usqB30eJUccDiLVAALcL2sb_TOISLU-zQ70-pmBAQADAgADeQADPQQ",
-      "total_stock": 5,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "34(134)",
@@ -28500,7 +28500,7 @@
         {
           "size": "38(146)",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 870.0
         },
         {
