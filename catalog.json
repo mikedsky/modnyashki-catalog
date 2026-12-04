@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 14:04:27",
+  "updated_at": "2026-12-04 14:35:05",
   "bot_username": "Clothesshopua_bot",
   "total_products": 751,
   "categories": [
@@ -12547,7 +12547,7 @@
       "description": "Тканина — еластичний дайвінг на теплому м’якому хутрі,\nЦіна: 565 грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN148.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgF2r8V4t0u20gfZhyu60jX-jhzfgSAALJHmsbk-_gS3w7qx7toj3vAQADAgADeAADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "140",
@@ -12576,7 +12576,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "price": 565.0
         }
       ]
@@ -26977,12 +26977,12 @@
       "description": "Штани + зіпка оверсайз\nХуді з капюшоном застібається на блискавку. Спинка оздоблена камінчиками.\nШтани палаццо знизу стягуються куліскою, пояс на резинці, є кишені.\nСпинка худі та штани оздоблені камінчиками.\nТканина - тринитка на флісі.",
       "photo": "photos/GEN169.jpg",
       "photo_file_id": "AgACAgIAAxkBAAIpAmsBTBZ8-Om0AyCysU1JkQrBwpxYAAKPG2sb0C0QSGKzEHia-kAzAQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 1400.0
         },
         {
@@ -27313,7 +27313,7 @@
       "description": "Тканина- атлас.\nКолір - молочний.",
       "photo": "photos/DR126.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIx3msGyofy0Tgt4kLmwk3rgK62k1_8AAJ8HWsbAo05SJ44Val7Ew7MAQADAgADeQADPQQ",
-      "total_stock": 9,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "122",
@@ -27336,7 +27336,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "price": 890.0
         }
       ]
@@ -27571,7 +27571,7 @@
       "description": "Пояс на широкій резинці. Колір - чорний.\nТканина -турецька тринитка пеньє на байці.",
       "photo": "photos/GEN175.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI-XGsMZKBdvmCBKYs-AbDXiad0Bq1yAAJjJWsbFJthSNLO9HkG68qsAQADAgADeAADPQQ",
-      "total_stock": 12,
+      "total_stock": 11,
       "sizes": [
         {
           "size": "146",
@@ -27588,7 +27588,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 620.0
         },
         {
@@ -28207,7 +28207,7 @@
       "description": "Пояс штанів на резинці, знизу затяжки з фіксаторами.\nТканина: турецька тринитка на флісі.",
       "photo": "photos/GEN180.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJODWsQg3bDs3a7TEc429un87esKP4zAAJGLmsb_TOISEEt-4m9vLCyAQADAgADeQADPQQ",
-      "total_stock": 5,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "140",
@@ -28230,7 +28230,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 1400.0
         },
         {
