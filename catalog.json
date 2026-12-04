@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 22:46:35",
+  "updated_at": "2026-12-04 23:17:14",
   "bot_username": "Clothesshopua_bot",
   "total_products": 752,
   "categories": [
@@ -23005,7 +23005,7 @@
       "description": "Тканина - термотрикотаж, тепленька та м'якенька.\nЦіна 390грн-100=290грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/WNTD052.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIORGrIsrl_77oGJretS46GuFgQkjsVAAKhIGsb9i5ISpboMSKADY-gAQADAgADeQADPQQ",
-      "total_stock": 1,
+      "total_stock": 0,
       "sizes": [
         {
           "size": "140",
@@ -23028,7 +23028,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 290.0
         }
       ]
