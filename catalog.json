@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 21:14:24",
+  "updated_at": "2026-12-04 21:45:15",
   "bot_username": "Clothesshopua_bot",
   "total_products": 752,
   "categories": [
@@ -3217,7 +3217,7 @@
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - чорний.\nЦіна: 840грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR082.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhA2r8sGCOMs9vcWqCzlgu8GD32_5yAAKXGWsbk-_oSwABrjViD4lgIgEAAwIAA3gAAz0E",
-      "total_stock": 7,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "152",
@@ -3234,7 +3234,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 840.0
         },
         {
@@ -3859,7 +3859,7 @@
       "description": "Тканина - королівський атлас, євросітка.\nКолір - шоколад.\nРозміри 122-134 Ціна - 760грн.\nРозміри 140-146 Ціна - 780грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR103.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhGGr8sHKuxqblZRGepQwxtjuAyDkOAAKsGWsbk-_oSxTmJt6R8d8cAQADAgADdwADPQQ",
-      "total_stock": 6,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "146",
@@ -3888,7 +3888,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 780.0
         }
       ]
