@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 09:27:55",
+  "updated_at": "2026-12-04 09:58:35",
   "bot_username": "Clothesshopua_bot",
   "total_products": 751,
   "categories": [
@@ -28255,7 +28255,7 @@
       "description": "Тканина - шифон.",
       "photo": "photos/DR138.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOZ2sRHv5sfaSQzMH0GtaSl31JBRyRAALGL2sb_TOISPsYZ9SA6v8oAQADAgADeQADPQQ",
-      "total_stock": 16,
+      "total_stock": 15,
       "sizes": [
         {
           "size": "140",
@@ -28278,7 +28278,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "price": 900.0
         },
         {
@@ -28531,7 +28531,7 @@
       "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - шоколад.",
       "photo": "photos/DR144.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOnmsRIkYa67oKhvzBrBRajF-v2ct4AALdL2sb_TOISImUdWH9qBHIAQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "34(134)",
@@ -28560,7 +28560,7 @@
         {
           "size": "42(158)",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 870.0
         }
       ]
