@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 15:36:19",
+  "updated_at": "2026-12-04 16:06:57",
   "bot_username": "Clothesshopua_bot",
   "total_products": 751,
   "categories": [
@@ -3733,7 +3733,7 @@
       "description": "Рукав знизу зібрано під резиночки.\nПояс зібрано під резиночки, гарно тянеться.\nТканина - легка костюмка.\nЦіна: 850грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR100.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhFWr8sHD-3rqLHeqPta-RUddytWl5AAKpGWsbk-_oS0AVvQgLdzIHAQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "146",
@@ -3756,7 +3756,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 850.0
         }
       ]
