@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 11:30:48",
+  "updated_at": "2026-12-04 12:01:26",
   "bot_username": "Clothesshopua_bot",
   "total_products": 751,
   "categories": [
@@ -8131,7 +8131,7 @@
       "description": "Тканина - королівський велюр.\nЦіна: 800 грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN041.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIfrGr8Vyei5UNE04UjCMSZSpBRP6iiAAJeHmsbk-_gS8X-4LylHaxqAQADAgADeQADPQQ",
-      "total_stock": 1,
+      "total_stock": 0,
       "sizes": [
         {
           "size": "146",
@@ -8142,7 +8142,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 800.0
         },
         {
@@ -26581,30 +26581,30 @@
       "description": "халат з поясом\nфутболка-топ\nшорти\nштани\nПовязка на голову\nТканина - королівський велюр.",
       "photo": "photos/GEN165.jpg",
       "photo_file_id": "AgACAgIAAxkBAAIjdWr9sUFbk_K0ogyG7TAc--mJ9ib2AAJTHGsbk-_wS1RlL277flobAQADAgADeQADPQQ",
-      "total_stock": 16,
+      "total_stock": 0,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 4,
+          "stock": 0,
           "price": 800.0
         },
         {
           "size": "152",
           "color": "",
-          "stock": 4,
+          "stock": 0,
           "price": 800.0
         },
         {
           "size": "158",
           "color": "",
-          "stock": 4,
+          "stock": 0,
           "price": 800.0
         },
         {
           "size": "164",
           "color": "",
-          "stock": 4,
+          "stock": 0,
           "price": 800.0
         }
       ]
