@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 09:58:35",
+  "updated_at": "2026-12-04 10:29:13",
   "bot_username": "Clothesshopua_bot",
   "total_products": 751,
   "categories": [
@@ -4075,7 +4075,7 @@
       "description": "Рукава сукні та манішка з вишивкою.\nТканина - костюмка барбі.\nКолір сукні- рожевий.\nЦіна 650грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR108.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhHWr8sHdxnZs8FuNPGMedELbdrPtmAAKxGWsbk-_oS8ghH35YanLmAQADAgADeAADPQQ",
-      "total_stock": 2,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "140",
@@ -4098,7 +4098,7 @@
         {
           "size": "134",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 650.0
         }
       ]
@@ -26887,7 +26887,7 @@
       "description": "Рукав з вирізом для пальчику.\nТканина - верх - трикотаж Алекс, низ - костюмка.\nКолір - шоколад і чорний.",
       "photo": "photos/DR119.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIonGsAAbjzh0AnIzB7aN_gv6rIoJCeGwACPCVrG9AtCEjq5wdrEKYPVQEAAwIAA3kAAz0E",
-      "total_stock": 8,
+      "total_stock": 7,
       "sizes": [
         {
           "size": "32(128)",
@@ -26916,7 +26916,7 @@
         {
           "size": "40(152)",
           "color": "Чорний",
-          "stock": 1,
+          "stock": 0,
           "price": 870.0
         },
         {
@@ -27019,12 +27019,12 @@
       "description": "Тканина - тринитка на флісі.",
       "photo": "photos/GEN170.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIsJWsC3kKlPMb_DKMNaJyUiNXKr_bVAAJtH2sbCUsRSBJms4YESse_AQADAgADeQADPQQ",
-      "total_stock": 8,
+      "total_stock": 9,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 5,
+          "stock": 6,
           "price": 1400.0
         },
         {
@@ -27103,7 +27103,7 @@
       "description": "Тканина- атлас.",
       "photo": "photos/DR121.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItT2sEEmJosOF0ZpbfSthxCVUurCzsAALyH2sbQsIgSJAe4WlRO7iTAQADAgADeQADPQQ",
-      "total_stock": 8,
+      "total_stock": 7,
       "sizes": [
         {
           "size": "146",
@@ -27126,7 +27126,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 5,
+          "stock": 4,
           "price": 920.0
         }
       ]
@@ -28531,7 +28531,7 @@
       "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - шоколад.",
       "photo": "photos/DR144.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOnmsRIkYa67oKhvzBrBRajF-v2ct4AALdL2sb_TOISImUdWH9qBHIAQADAgADeQADPQQ",
-      "total_stock": 3,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "34(134)",
@@ -28554,7 +28554,7 @@
         {
           "size": "40(152)",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 870.0
         },
         {
