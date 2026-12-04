@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 19:42:06",
+  "updated_at": "2026-12-04 20:12:52",
   "bot_username": "Clothesshopua_bot",
   "total_products": 751,
   "categories": [
@@ -10357,7 +10357,7 @@
       "description": "Тканина - турецька двонитка пеньє.\nЦіна: 600грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN093.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIf4Gr8V1en_VD2Fg7v9PEuIXXh2x7UAAKSHmsbk-_gS1c1Dd5VA5NAAQADAgADeQADPQQ",
-      "total_stock": 5,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "158",
@@ -10380,7 +10380,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 600.0
         },
         {
