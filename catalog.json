@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 16:37:43",
+  "updated_at": "2026-12-04 17:08:28",
   "bot_username": "Clothesshopua_bot",
   "total_products": 751,
   "categories": [
@@ -12547,7 +12547,7 @@
       "description": "Тканина — еластичний дайвінг на теплому м’якому хутрі,\nЦіна: 565 грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN148.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgF2r8V4t0u20gfZhyu60jX-jhzfgSAALJHmsbk-_gS3w7qx7toj3vAQADAgADeAADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "140",
@@ -12576,7 +12576,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "price": 565.0
         }
       ]
