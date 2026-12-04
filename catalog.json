@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 18:10:04",
+  "updated_at": "2026-12-04 18:40:47",
   "bot_username": "Clothesshopua_bot",
   "total_products": 751,
   "categories": [
@@ -28207,7 +28207,7 @@
       "description": "Пояс штанів на резинці, знизу затяжки з фіксаторами.\nТканина: турецька тринитка на флісі.",
       "photo": "photos/GEN180.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJODWsQg3bDs3a7TEc429un87esKP4zAAJGLmsb_TOISEEt-4m9vLCyAQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "140",
@@ -28230,7 +28230,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 1400.0
         },
         {
