@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 16:06:57",
+  "updated_at": "2026-12-04 16:37:43",
   "bot_username": "Clothesshopua_bot",
   "total_products": 751,
   "categories": [
@@ -10303,7 +10303,7 @@
       "description": "Тканина - турецька двонитка пеньє.\nЦіна: 600грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN092.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIf32r8V1YZqMhoEqZvim9Fh82B9UrKAAKRHmsbk-_gS-QMz10afjdfAQADAgADeQADPQQ",
-      "total_stock": 1,
+      "total_stock": 0,
       "sizes": [
         {
           "size": "146",
@@ -10338,7 +10338,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 600.0
         }
       ]
@@ -12547,7 +12547,7 @@
       "description": "Тканина — еластичний дайвінг на теплому м’якому хутрі,\nЦіна: 565 грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN148.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgF2r8V4t0u20gfZhyu60jX-jhzfgSAALJHmsbk-_gS3w7qx7toj3vAQADAgADeAADPQQ",
-      "total_stock": 3,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "140",
@@ -12576,7 +12576,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 2,
           "price": 565.0
         }
       ]
