@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 23:38:30",
+  "updated_at": "2026-12-06 00:09:18",
   "bot_username": "Clothesshopua_bot",
   "total_products": 752,
   "categories": [
@@ -4303,7 +4303,7 @@
       "description": "Рукав - 3/4\nТканина - мереживо+євросітка+атлас.\nКолір-білий.\nРозміри: 122-134 Ціна: 870грн.\nРозміри: 140-152 Ціна: 900грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR113.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhImr8sH2O73OXfPghi_9Jj_xTBXvpAAK2GWsbk-_oS5weeF8hrOEgAQADAgADeQADPQQ",
-      "total_stock": 15,
+      "total_stock": 14,
       "sizes": [
         {
           "size": "128",
@@ -4314,7 +4314,7 @@
         {
           "size": "134",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 870.0
         },
         {
@@ -27019,7 +27019,7 @@
       "description": "Тканина - тринитка на флісі.",
       "photo": "photos/GEN170.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIsJWsC3kKlPMb_DKMNaJyUiNXKr_bVAAJtH2sbCUsRSBJms4YESse_AQADAgADeQADPQQ",
-      "total_stock": 15,
+      "total_stock": 13,
       "sizes": [
         {
           "size": "146",
@@ -27036,13 +27036,13 @@
         {
           "size": "158",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "price": 1400.0
         },
         {
           "size": "164",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "price": 1400.0
         }
       ]
@@ -27229,7 +27229,7 @@
       "description": "Тканина- атлас.",
       "photo": "photos/DR124.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItUmsEEmWNEdl9QM5LOT6qJuHrLuG0AAL1H2sbQsIgSPHPBwWB0k1UAQADAgADeQADPQQ",
-      "total_stock": 6,
+      "total_stock": 7,
       "sizes": [
         {
           "size": "146",
@@ -27240,7 +27240,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 920.0
         },
         {
