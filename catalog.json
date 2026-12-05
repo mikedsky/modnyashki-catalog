@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 09:30:50",
+  "updated_at": "2026-12-05 10:01:28",
   "bot_username": "Clothesshopua_bot",
   "total_products": 752,
   "categories": [
@@ -3859,7 +3859,7 @@
       "description": "Тканина - королівський атлас, євросітка.\nКолір - шоколад.\nРозміри 122-134 Ціна - 760грн.\nРозміри 140-146 Ціна - 780грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR103.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhGGr8sHKuxqblZRGepQwxtjuAyDkOAAKsGWsbk-_oSxTmJt6R8d8cAQADAgADdwADPQQ",
-      "total_stock": 5,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "146",
@@ -3888,7 +3888,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 780.0
         }
       ]
@@ -10357,7 +10357,7 @@
       "description": "Тканина - турецька двонитка пеньє.\nЦіна: 600грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN093.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIf4Gr8V1en_VD2Fg7v9PEuIXXh2x7UAAKSHmsbk-_gS1c1Dd5VA5NAAQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "158",
@@ -10380,7 +10380,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 600.0
         },
         {
@@ -26977,12 +26977,12 @@
       "description": "Штани + зіпка оверсайз\nХуді з капюшоном застібається на блискавку. Спинка оздоблена камінчиками.\nШтани палаццо знизу стягуються куліскою, пояс на резинці, є кишені.\nСпинка худі та штани оздоблені камінчиками.\nТканина - тринитка на флісі.",
       "photo": "photos/GEN169.jpg",
       "photo_file_id": "AgACAgIAAxkBAAIpAmsBTBZ8-Om0AyCysU1JkQrBwpxYAAKPG2sb0C0QSGKzEHia-kAzAQADAgADeQADPQQ",
-      "total_stock": 21,
+      "total_stock": 22,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 5,
+          "stock": 6,
           "price": 1400.0
         },
         {
