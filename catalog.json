@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 13:36:44",
+  "updated_at": "2026-12-05 14:07:26",
   "bot_username": "Clothesshopua_bot",
   "total_products": 752,
   "categories": [
@@ -3949,7 +3949,7 @@
       "description": "Рукава сукні та манішка з вишивкою.\nТканина - костюмка барбі.\nКолір сукні- молочний.\nЦіна 650грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR105.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhGmr8sHQ5SNZSFxy2q0KfLmCLqx9OAAKuGWsbk-_oS58_om9LVuhFAQADAgADeQADPQQ",
-      "total_stock": 7,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "134",
@@ -3960,7 +3960,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "price": 650.0
         },
         {
@@ -26431,7 +26431,7 @@
       "description": "Пояс на резинці. Є кишені.\nПояс та низ штанів на кулісці.\nТканина - турецька тринитка на флісі.\nЦіна: 670грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN161.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIihWr9kr24-ocuuiyLV08wtlJBmqExAAIgG2sbTAfoSxLcgCFfaTqCAQADAgADeQADPQQ",
-      "total_stock": 1,
+      "total_stock": 0,
       "sizes": [
         {
           "size": "146",
@@ -26442,7 +26442,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 670.0
         },
         {
