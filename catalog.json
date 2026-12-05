@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 11:33:33",
+  "updated_at": "2026-12-05 12:04:25",
   "bot_username": "Clothesshopua_bot",
   "total_products": 752,
   "categories": [
@@ -28351,7 +28351,7 @@
       "description": "Тканина - шифон.",
       "photo": "photos/DR140.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOaWsRHwABD770TCsDF-xt30Lav7KCWgACyC9rG_0ziEjX_kEroSvjrAEAAwIAA3kAAz0E",
-      "total_stock": 9,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "140",
@@ -28380,7 +28380,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "price": 900.0
         }
       ]
