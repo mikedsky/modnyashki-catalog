@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 14:23:06",
+  "updated_at": "2026-12-06 14:53:51",
   "bot_username": "Clothesshopua_bot",
   "total_products": 752,
   "categories": [
@@ -26497,7 +26497,7 @@
       "description": "Тканина — турецька тринитка на флісі\nЦіна: 1500грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN163.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIjRmr9pfKSbRZ6bwoath-IH_wVIQ1wAAIkHmsbk-_oS94FXwABFPEQsgEAAwIAA3kAAz0E",
-      "total_stock": 7,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "146",
@@ -26514,7 +26514,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "price": 1500.0
         },
         {
@@ -26977,7 +26977,7 @@
       "description": "Штани + зіпка оверсайз\nХуді з капюшоном застібається на блискавку. Спинка оздоблена камінчиками.\nШтани палаццо знизу стягуються куліскою, пояс на резинці, є кишені.\nСпинка худі та штани оздоблені камінчиками.\nТканина - тринитка на флісі.",
       "photo": "photos/GEN169.jpg",
       "photo_file_id": "AgACAgIAAxkBAAIpAmsBTBZ8-Om0AyCysU1JkQrBwpxYAAKPG2sb0C0QSGKzEHia-kAzAQADAgADeQADPQQ",
-      "total_stock": 19,
+      "total_stock": 20,
       "sizes": [
         {
           "size": "146",
@@ -27000,7 +27000,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 3,
+          "stock": 4,
           "price": 1400.0
         }
       ]
