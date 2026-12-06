@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-06 20:32:24",
+  "updated_at": "2026-12-06 20:55:45",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 752,
+  "total_products": 755,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 752
+      "count": 755
     },
     {
       "id": 1,
@@ -31,7 +31,7 @@
       "id": 4,
       "name": "Загальна наявність",
       "emoji": "✨",
-      "count": 177
+      "count": 180
     },
     {
       "id": 5,
@@ -28604,6 +28604,132 @@
           "color": "",
           "stock": 2,
           "price": 1220.0
+        }
+      ]
+    },
+    {
+      "id": 788,
+      "article": "GEN182",
+      "name": "Теплі лосіни-кльош для дівчат Висока посадка, широкий пояс. Стильна посадка по фігурі + актуальний кльош від коліна.",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 565.0,
+      "max_price": 565.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "new_added_at": "2026-12-06 20:48:43",
+      "description": "Тканина — еластичний дайвінг на теплому м’якому хутрі,",
+      "photo": "photos/GEN182.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJcUGsVrekkMmV1EMPf4bOS81xp0nJJAAJkImsbOqKxSMzAp2xZLlVlAQADAgADeQADPQQ",
+      "total_stock": 25,
+      "sizes": [
+        {
+          "size": "140",
+          "color": "",
+          "stock": 5,
+          "price": 565.0
+        },
+        {
+          "size": "146",
+          "color": "",
+          "stock": 5,
+          "price": 565.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 5,
+          "price": 565.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 5,
+          "price": 565.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 5,
+          "price": 565.0
+        }
+      ]
+    },
+    {
+      "id": 789,
+      "article": "GEN183",
+      "name": "Піжама в стилі VS Чудовий подарунок юній леді. Штани + сорочка Сорочка застібається на гудзики, зверху є одна кишеня.",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 1070.0,
+      "max_price": 1070.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "new_added_at": "2026-12-06 20:51:25",
+      "description": "Тканина - шовк Армані.",
+      "photo": "photos/GEN183.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJcU2sVrojDpFQreI4uevBaLK50hQHoAAJvImsbOqKxSEcY82KLRFsqAQADAgADeAADPQQ",
+      "total_stock": 8,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 2,
+          "price": 1070.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 2,
+          "price": 1070.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 2,
+          "price": 1070.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 2,
+          "price": 1070.0
+        }
+      ]
+    },
+    {
+      "id": 790,
+      "article": "GEN184",
+      "name": "Стильний святковий костюм Лонгслів + палаццо В штанах є кишені, пояс на широкій резинці.",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 900.0,
+      "max_price": 900.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "new_added_at": "2026-12-06 20:52:41",
+      "description": "Тканина - діско.",
+      "photo": "photos/GEN184.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJcVGsVrt5t5BaEiZE2abGFv5QmGMrGAAJxImsbOqKxSNkMRol81ftRAQADAgADeAADPQQ",
+      "total_stock": 9,
+      "sizes": [
+        {
+          "size": "152",
+          "color": "",
+          "stock": 3,
+          "price": 900.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 3,
+          "price": 900.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 3,
+          "price": 900.0
         }
       ]
     }
