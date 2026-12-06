@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 11:38:21",
+  "updated_at": "2026-12-06 12:09:04",
   "bot_username": "Clothesshopua_bot",
   "total_products": 752,
   "categories": [
@@ -26887,7 +26887,7 @@
       "description": "Рукав з вирізом для пальчику.\nТканина - верх - трикотаж Алекс, низ - костюмка.\nКолір - шоколад і чорний.",
       "photo": "photos/DR119.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIonGsAAbjzh0AnIzB7aN_gv6rIoJCeGwACPCVrG9AtCEjq5wdrEKYPVQEAAwIAA3kAAz0E",
-      "total_stock": 6,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "32(128)",
@@ -26898,7 +26898,7 @@
         {
           "size": "34(134)",
           "color": "Чорний",
-          "stock": 2,
+          "stock": 1,
           "price": 870.0
         },
         {
