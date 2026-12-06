@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 15:55:26",
+  "updated_at": "2026-12-06 16:26:13",
   "bot_username": "Clothesshopua_bot",
   "total_products": 752,
   "categories": [
@@ -26887,7 +26887,7 @@
       "description": "Рукав з вирізом для пальчику.\nТканина - верх - трикотаж Алекс, низ - костюмка.\nКолір - шоколад і чорний.",
       "photo": "photos/DR119.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIonGsAAbjzh0AnIzB7aN_gv6rIoJCeGwACPCVrG9AtCEjq5wdrEKYPVQEAAwIAA3kAAz0E",
-      "total_stock": 6,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "32(128)",
@@ -26898,7 +26898,7 @@
         {
           "size": "34(134)",
           "color": "Чорний",
-          "stock": 2,
+          "stock": 1,
           "price": 870.0
         },
         {
@@ -26977,7 +26977,7 @@
       "description": "Штани + зіпка оверсайз\nХуді з капюшоном застібається на блискавку. Спинка оздоблена камінчиками.\nШтани палаццо знизу стягуються куліскою, пояс на резинці, є кишені.\nСпинка худі та штани оздоблені камінчиками.\nТканина - тринитка на флісі.",
       "photo": "photos/GEN169.jpg",
       "photo_file_id": "AgACAgIAAxkBAAIpAmsBTBZ8-Om0AyCysU1JkQrBwpxYAAKPG2sb0C0QSGKzEHia-kAzAQADAgADeQADPQQ",
-      "total_stock": 19,
+      "total_stock": 20,
       "sizes": [
         {
           "size": "146",
@@ -26988,7 +26988,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 5,
+          "stock": 6,
           "price": 1400.0
         },
         {
