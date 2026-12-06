@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 19:30:50",
+  "updated_at": "2026-12-06 20:01:38",
   "bot_username": "Clothesshopua_bot",
   "total_products": 752,
   "categories": [
@@ -26977,7 +26977,7 @@
       "description": "Штани + зіпка оверсайз\nХуді з капюшоном застібається на блискавку. Спинка оздоблена камінчиками.\nШтани палаццо знизу стягуються куліскою, пояс на резинці, є кишені.\nСпинка худі та штани оздоблені камінчиками.\nТканина - тринитка на флісі.",
       "photo": "photos/GEN169.jpg",
       "photo_file_id": "AgACAgIAAxkBAAIpAmsBTBZ8-Om0AyCysU1JkQrBwpxYAAKPG2sb0C0QSGKzEHia-kAzAQADAgADeQADPQQ",
-      "total_stock": 20,
+      "total_stock": 21,
       "sizes": [
         {
           "size": "146",
@@ -27000,7 +27000,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 3,
+          "stock": 4,
           "price": 1400.0
         }
       ]
@@ -27571,7 +27571,7 @@
       "description": "Пояс на широкій резинці. Колір - чорний.\nТканина -турецька тринитка пеньє на байці.",
       "photo": "photos/GEN175.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI-XGsMZKBdvmCBKYs-AbDXiad0Bq1yAAJjJWsbFJthSNLO9HkG68qsAQADAgADeAADPQQ",
-      "total_stock": 11,
+      "total_stock": 9,
       "sizes": [
         {
           "size": "146",
@@ -27582,7 +27582,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 3,
+          "stock": 1,
           "price": 620.0
         },
         {
@@ -28351,12 +28351,12 @@
       "description": "Тканина - шифон.",
       "photo": "photos/DR140.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOaWsRHwABD770TCsDF-xt30Lav7KCWgACyC9rG_0ziEjX_kEroSvjrAEAAwIAA3kAAz0E",
-      "total_stock": 8,
+      "total_stock": 7,
       "sizes": [
         {
           "size": "140",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "price": 900.0
         },
         {
