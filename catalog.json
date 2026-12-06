@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 10:36:46",
+  "updated_at": "2026-12-06 11:07:36",
   "bot_username": "Clothesshopua_bot",
   "total_products": 752,
   "categories": [
@@ -26977,7 +26977,7 @@
       "description": "Штани + зіпка оверсайз\nХуді з капюшоном застібається на блискавку. Спинка оздоблена камінчиками.\nШтани палаццо знизу стягуються куліскою, пояс на резинці, є кишені.\nСпинка худі та штани оздоблені камінчиками.\nТканина - тринитка на флісі.",
       "photo": "photos/GEN169.jpg",
       "photo_file_id": "AgACAgIAAxkBAAIpAmsBTBZ8-Om0AyCysU1JkQrBwpxYAAKPG2sb0C0QSGKzEHia-kAzAQADAgADeQADPQQ",
-      "total_stock": 21,
+      "total_stock": 20,
       "sizes": [
         {
           "size": "146",
@@ -27000,7 +27000,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 4,
+          "stock": 3,
           "price": 1400.0
         }
       ]
