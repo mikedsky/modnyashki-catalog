@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 17:27:43",
+  "updated_at": "2026-12-06 17:58:33",
   "bot_username": "Clothesshopua_bot",
   "total_products": 752,
   "categories": [
@@ -28129,7 +28129,7 @@
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна.",
       "photo": "photos/DR136.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJGKGsOk0Tnkvzt-mcnHGYn5sKMrmWaAAKeJmsbGY94SHM3Zl75pnSBAQADAgADeAADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "146",
@@ -28152,7 +28152,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 1050.0
         }
       ]
