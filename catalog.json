@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 20:55:45",
+  "updated_at": "2026-12-06 21:33:35",
   "bot_username": "Clothesshopua_bot",
   "total_products": 755,
   "categories": [
@@ -11575,12 +11575,12 @@
       "description": "Тканина-трикотаж рубчик фліс (гарно тянеться)\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN124.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIf_2r8V3X1yL3iriQtAAHoU-g33TgOBwACsR5rG5Pv4EvR1PpEQv4IMQEAAwIAA3kAAz0E",
-      "total_stock": 1,
+      "total_stock": 0,
       "sizes": [
         {
           "size": "134",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 350.0
         }
       ]
@@ -28613,11 +28613,11 @@
       "name": "Теплі лосіни-кльош для дівчат Висока посадка, широкий пояс. Стильна посадка по фігурі + актуальний кльош від коліна.",
       "category_id": 4,
       "category_name": "Загальна наявність",
-      "price": 565.0,
-      "max_price": 565.0,
+      "price": 610.0,
+      "max_price": 610.0,
       "manual_discount": 0,
-      "is_new": 0,
-      "new_added_at": "2026-12-06 20:48:43",
+      "is_new": 1,
+      "new_added_at": "2026-12-06 21:02:59.508223",
       "description": "Тканина — еластичний дайвінг на теплому м’якому хутрі,",
       "photo": "photos/GEN182.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJcUGsVrekkMmV1EMPf4bOS81xp0nJJAAJkImsbOqKxSMzAp2xZLlVlAQADAgADeQADPQQ",
@@ -28627,31 +28627,31 @@
           "size": "140",
           "color": "",
           "stock": 5,
-          "price": 565.0
+          "price": 610.0
         },
         {
           "size": "146",
           "color": "",
           "stock": 5,
-          "price": 565.0
+          "price": 610.0
         },
         {
           "size": "152",
           "color": "",
           "stock": 5,
-          "price": 565.0
+          "price": 610.0
         },
         {
           "size": "158",
           "color": "",
           "stock": 5,
-          "price": 565.0
+          "price": 610.0
         },
         {
           "size": "164",
           "color": "",
           "stock": 5,
-          "price": 565.0
+          "price": 610.0
         }
       ]
     },
@@ -28664,8 +28664,8 @@
       "price": 1070.0,
       "max_price": 1070.0,
       "manual_discount": 0,
-      "is_new": 0,
-      "new_added_at": "2026-12-06 20:51:25",
+      "is_new": 1,
+      "new_added_at": "2026-12-06 21:02:30.590554",
       "description": "Тканина - шовк Армані.",
       "photo": "photos/GEN183.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJcU2sVrojDpFQreI4uevBaLK50hQHoAAJvImsbOqKxSEcY82KLRFsqAQADAgADeAADPQQ",
@@ -28706,8 +28706,8 @@
       "price": 900.0,
       "max_price": 900.0,
       "manual_discount": 0,
-      "is_new": 0,
-      "new_added_at": "2026-12-06 20:52:41",
+      "is_new": 1,
+      "new_added_at": "2026-12-06 21:02:44.822588",
       "description": "Тканина - діско.",
       "photo": "photos/GEN184.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJcVGsVrt5t5BaEiZE2abGFv5QmGMrGAAJxImsbOqKxSNkMRol81ftRAQADAgADeAADPQQ",
