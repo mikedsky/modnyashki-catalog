@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 09:35:19",
+  "updated_at": "2026-12-06 10:06:03",
   "bot_username": "Clothesshopua_bot",
   "total_products": 752,
   "categories": [
@@ -4303,7 +4303,7 @@
       "description": "Рукав - 3/4\nТканина - мереживо+євросітка+атлас.\nКолір-білий.\nРозміри: 122-134 Ціна: 870грн.\nРозміри: 140-152 Ціна: 900грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR113.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhImr8sH2O73OXfPghi_9Jj_xTBXvpAAK2GWsbk-_oS5weeF8hrOEgAQADAgADeQADPQQ",
-      "total_stock": 14,
+      "total_stock": 15,
       "sizes": [
         {
           "size": "128",
@@ -4314,7 +4314,7 @@
         {
           "size": "134",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 870.0
         },
         {
@@ -26887,7 +26887,7 @@
       "description": "Рукав з вирізом для пальчику.\nТканина - верх - трикотаж Алекс, низ - костюмка.\nКолір - шоколад і чорний.",
       "photo": "photos/DR119.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIonGsAAbjzh0AnIzB7aN_gv6rIoJCeGwACPCVrG9AtCEjq5wdrEKYPVQEAAwIAA3kAAz0E",
-      "total_stock": 7,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "32(128)",
@@ -26934,7 +26934,7 @@
         {
           "size": "34(134)",
           "color": "Шоколад",
-          "stock": 1,
+          "stock": 0,
           "price": 870.0
         },
         {
@@ -26977,7 +26977,7 @@
       "description": "Штани + зіпка оверсайз\nХуді з капюшоном застібається на блискавку. Спинка оздоблена камінчиками.\nШтани палаццо знизу стягуються куліскою, пояс на резинці, є кишені.\nСпинка худі та штани оздоблені камінчиками.\nТканина - тринитка на флісі.",
       "photo": "photos/GEN169.jpg",
       "photo_file_id": "AgACAgIAAxkBAAIpAmsBTBZ8-Om0AyCysU1JkQrBwpxYAAKPG2sb0C0QSGKzEHia-kAzAQADAgADeQADPQQ",
-      "total_stock": 20,
+      "total_stock": 21,
       "sizes": [
         {
           "size": "146",
@@ -27000,7 +27000,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 3,
+          "stock": 4,
           "price": 1400.0
         }
       ]
@@ -28531,7 +28531,7 @@
       "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - шоколад.",
       "photo": "photos/DR144.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOnmsRIkYa67oKhvzBrBRajF-v2ct4AALdL2sb_TOISImUdWH9qBHIAQADAgADeQADPQQ",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "34(134)",
@@ -28548,7 +28548,7 @@
         {
           "size": "38(146)",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 870.0
         },
         {
