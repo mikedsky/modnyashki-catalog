@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 21:42:33",
+  "updated_at": "2026-12-06 22:04:20",
   "bot_username": "Clothesshopua_bot",
   "total_products": 755,
   "categories": [
@@ -12542,8 +12542,8 @@
       "price": 610.0,
       "max_price": 610.0,
       "manual_discount": 0,
-      "is_new": 0,
-      "new_added_at": "2026-11-15 19:46:44",
+      "is_new": 1,
+      "new_added_at": "2026-12-06 21:42:51.830068",
       "description": "Тканина — еластичний дайвінг на теплому м’якому хутрі,\nЦіна: 565 грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN148.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgF2r8V4t0u20gfZhyu60jX-jhzfgSAALJHmsbk-_gS3w7qx7toj3vAQADAgADeAADPQQ",
@@ -28483,7 +28483,7 @@
       "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - чорний.",
       "photo": "photos/DR143.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOnWsRIkWUEKM06usqB30eJUccDiLVAALcL2sb_TOISLU-zQ70-pmBAQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "34(134)",
@@ -28506,7 +28506,7 @@
         {
           "size": "40(152)",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 870.0
         },
         {
@@ -28579,7 +28579,7 @@
       "description": "Пояс штанів на резинці. Знизу із затяжками. Є кишені.\nТканина - альпака.",
       "photo": "photos/GEN181.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJWpWsTC9xr2PDKFk27Ylb-2Fc8BCt9AAJWIGsbRy2gSD-UuwABNW86ZQEAAwIAA3cAAz0E",
-      "total_stock": 8,
+      "total_stock": 7,
       "sizes": [
         {
           "size": "146",
@@ -28602,7 +28602,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "price": 1220.0
         }
       ]
