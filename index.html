@@ -6,7 +6,7 @@
   <title>МОДНЯШКИ — Каталог товарів</title>
   <!-- Telegram WebApp SDK -->
   <script src="https://telegram.org/js/telegram-web-app.js"></script>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=20261207">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -22,7 +22,11 @@
           <p class="brand-sub">Постачальник одягу для дівчат</p>
         </div>
       </div>
-      <div class="header-badge" id="totalCountBadge">0 шт.</div>
+      <div class="header-actions">
+        <button class="header-action-btn" id="fullscreenBtn" title="На весь екран" style="display: none;">⛶</button>
+        <button class="header-action-btn" id="openBrowserBtn" title="Відкрити у браузері на весь екран" style="display: none;">🌐</button>
+        <div class="header-badge" id="totalCountBadge">0 шт.</div>
+      </div>
     </div>
 
     <!-- Пошук -->
@@ -41,9 +45,10 @@
 
     <!-- Швидкі фільтри -->
     <div class="quick-filters">
+      <button class="filter-chip filter-chip-featured filter-chip-new" id="filterNew">🔥 НОВИНКИ</button>
+      <button class="filter-chip filter-chip-featured filter-chip-preorder" id="filterPreorder">✈️ ПЕРЕДЗАМОВЛЕННЯ</button>
       <button class="filter-chip" id="filterInStock">📦 Тільки в наявності</button>
       <button class="filter-chip" id="filterDiscount">🏷️ Зі знижкою</button>
-      <button class="filter-chip" id="filterNew">🔥 Новинки</button>
       <div class="size-filter-wrapper">
         <select id="sizeFilterSelect" class="size-select">
           <option value="">📏 Всі розміри</option>
@@ -120,6 +125,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=20261126"></script>
+  <script src="app.js?v=20261207"></script>
 </body>
 </html>
