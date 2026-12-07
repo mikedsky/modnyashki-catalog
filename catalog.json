@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 21:06:44",
+  "updated_at": "2026-12-07 21:37:30",
   "bot_username": "Clothesshopua_bot",
   "total_products": 755,
   "categories": [
@@ -12547,7 +12547,7 @@
       "description": "Тканина — еластичний дайвінг на теплому м’якому хутрі,\nЦіна: 565 грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN148.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgF2r8V4t0u20gfZhyu60jX-jhzfgSAALJHmsbk-_gS3w7qx7toj3vAQADAgADeAADPQQ",
-      "total_stock": 26,
+      "total_stock": 25,
       "sizes": [
         {
           "size": "140",
@@ -12576,7 +12576,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 4,
+          "stock": 3,
           "price": 610.0
         }
       ]
@@ -27019,12 +27019,12 @@
       "description": "Тканина - тринитка на флісі.",
       "photo": "photos/GEN170.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIsJWsC3kKlPMb_DKMNaJyUiNXKr_bVAAJtH2sbCUsRSBJms4YESse_AQADAgADeQADPQQ",
-      "total_stock": 17,
+      "total_stock": 16,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 7,
+          "stock": 6,
           "price": 1400.0
         },
         {
@@ -27919,7 +27919,7 @@
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - шоколад.",
       "photo": "photos/DR131.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJGI2sOk0Dt6R13YVpSClxds-RoRzOPAAKZJmsbGY94SKsvNmWBxi1EAQADAgADeAADPQQ",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "146",
@@ -27936,7 +27936,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 860.0
         },
         {
