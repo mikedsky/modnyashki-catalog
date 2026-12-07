@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 14:57:05",
+  "updated_at": "2026-12-07 15:27:55",
   "bot_username": "Clothesshopua_bot",
   "total_products": 755,
   "categories": [
@@ -11929,7 +11929,7 @@
       "description": "Тканина: турецька тринитка на флісі, тепла, м’яка та комфортна.\nЦіна: 745грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN133.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgCGr8V39aGz5Thzh63ZR7vYCmwdHAAAK6Hmsbk-_gS0cIdNEQWRO3AQADAgADdwADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "152",
@@ -11952,7 +11952,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 745.0
         },
         {
@@ -27019,12 +27019,12 @@
       "description": "Тканина - тринитка на флісі.",
       "photo": "photos/GEN170.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIsJWsC3kKlPMb_DKMNaJyUiNXKr_bVAAJtH2sbCUsRSBJms4YESse_AQADAgADeQADPQQ",
-      "total_stock": 11,
+      "total_stock": 12,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 5,
+          "stock": 6,
           "price": 1400.0
         },
         {
