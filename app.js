@@ -1,8 +1,11 @@
 // Telegram WebApp initialization
 const tg = window.Telegram?.WebApp;
-if (tg) {
-  tg.ready();
-  tg.expand();
+const isInTelegram = Boolean(tg && (tg.initData || (tg.platform && tg.platform !== "unknown")));
+if (isInTelegram) {
+  try {
+    tg.ready();
+    tg.expand();
+  } catch (_) {}
   if (tg.BackButton) {
     tg.BackButton.onClick(() => {
       closeModal();
@@ -23,6 +26,7 @@ let searchQuery = "";
 let onlyInStock = false;
 let onlyDiscount = false;
 let onlyNew = false;
+let onlyPreorder = false;
 let selectedSize = "";
 let currentModalProduct = null;
 
@@ -36,11 +40,68 @@ const resetFiltersBtn = document.getElementById("resetFiltersBtn");
 const totalCountBadge = document.getElementById("totalCountBadge");
 const loadMoreSpinner = document.querySelector(".loader-spinner");
 
-// Filter chips
+// Filter chips & header controls
 const chipInStock = document.getElementById("filterInStock");
 const chipDiscount = document.getElementById("filterDiscount");
 const chipNew = document.getElementById("filterNew");
+const chipPreorder = document.getElementById("filterPreorder");
 const sizeFilterSelect = document.getElementById("sizeFilterSelect");
+const openBrowserBtn = document.getElementById("openBrowserBtn");
+const fullscreenBtn = document.getElementById("fullscreenBtn");
+
+// Налаштування кнопок розвороту / відкриття у браузері (безпечно для всіх клієнтів)
+function setupWindowControls() {
+  if (!isInTelegram) return;
+
+  if (openBrowserBtn) {
+    const isDesktopClient = tg.platform === "tdesktop" || tg.platform === "macos" || tg.platform === "web" || tg.platform === "weba" || tg.platform === "webk";
+    openBrowserBtn.textContent = isDesktopClient ? "🌐 У браузері" : "🌐";
+    openBrowserBtn.style.display = "inline-flex";
+    openBrowserBtn.addEventListener("click", () => {
+      const currentUrl = window.location.href;
+      try {
+        if (typeof tg.openLink === "function") {
+          tg.openLink(currentUrl);
+          return;
+        }
+      } catch (_) {}
+      window.open(currentUrl, "_blank");
+    });
+  }
+
+  if (fullscreenBtn && typeof tg.requestFullscreen === "function") {
+    fullscreenBtn.style.display = "inline-flex";
+    const syncFsIcon = () => {
+      fullscreenBtn.textContent = tg.isFullscreen ? "🗗" : "⛶";
+      fullscreenBtn.title = tg.isFullscreen ? "Згорнути" : "На весь екран";
+    };
+    syncFsIcon();
+    fullscreenBtn.addEventListener("click", () => {
+      try {
+        if (tg.isFullscreen && typeof tg.exitFullscreen === "function") {
+          tg.exitFullscreen();
+        } else {
+          tg.requestFullscreen();
+        }
+      } catch (_) {
+        try { tg.expand(); } catch (__) {}
+      }
+      setTimeout(syncFsIcon, 250);
+    });
+    if (typeof tg.onEvent === "function") {
+      try {
+        tg.onEvent("fullscreenChanged", syncFsIcon);
+      } catch (_) {}
+    }
+  }
+}
+
+function isPreorderProduct(p) {
+  if (!p) return false;
+  if (p.is_preorder) return true;
+  const cn = String(p.category_name || "").toLowerCase();
+  return cn.includes("передзамовлен");
+}
 
 // Modal Elements
 const productModal = document.getElementById("productModal");
@@ -161,6 +222,11 @@ function applyFilters() {
       return false;
     }
 
+    // Тільки передзамовлення
+    if (onlyPreorder && !isPreorderProduct(p)) {
+      return false;
+    }
+
     // Фільтр за конкретним розміром
     if (selectedSize) {
       const hasSize = (p.sizes || []).some(
@@ -216,14 +282,21 @@ function loadMoreProducts() {
 
     // Бейджі
     let badgesHtml = "";
+    if (isPreorderProduct(prod)) {
+      badgesHtml += `<span class="badge badge-preorder">✈️ Передзамовлення</span>`;
+    }
     if (prod.is_new) {
       badgesHtml += `<span class="badge badge-new">Новинка</span>`;
     }
     if (prod.manual_discount && prod.manual_discount > 0) {
       badgesHtml += `<span class="badge badge-discount">-${Math.round(prod.manual_discount)}%</span>`;
     }
-    if (prod.total_stock <= 0) {
-      badgesHtml += `<span class="badge badge-out">Немає</span>`;
+    if (prod.total_stock <= 0 && !isPreorderProduct(prod)) {
+      if (prod.has_active_reserve) {
+        badgesHtml += `<span class="badge badge-reserve">⏳ У броні</span>`;
+      } else {
+        badgesHtml += `<span class="badge badge-out">Немає</span>`;
+      }
     }
 
     // Ціна (підтримка діапазону цін, якщо розміри мають різну ціну)
@@ -402,8 +475,8 @@ btnOrderInBot.addEventListener("click", () => {
   const targetBot = botUsername || "Clothesshopua_bot";
   const botLink = `https://t.me/${targetBot}?start=${startParam}`;
 
-  // Якщо WebApp запущено всередині Telegram — переходимо в бота
-  if (tg?.openTelegramLink) {
+  // Якщо WebApp запущено всередині Telegram — переходимо в бота через SDK; у звичайному браузері — напряму за посиланням
+  if (isInTelegram && typeof tg?.openTelegramLink === "function") {
     tg.openTelegramLink(botLink);
     setTimeout(() => {
       try {
@@ -411,7 +484,7 @@ btnOrderInBot.addEventListener("click", () => {
       } catch (_) {}
     }, 150);
   } else {
-    window.location.href = botLink;
+    window.open(botLink, "_blank") || (window.location.href = botLink);
   }
 });
 
@@ -451,6 +524,15 @@ chipNew.addEventListener("click", () => {
   applyFilters();
 });
 
+if (chipPreorder) {
+  chipPreorder.addEventListener("click", () => {
+    onlyPreorder = !onlyPreorder;
+    chipPreorder.classList.toggle("active", onlyPreorder);
+    if (tg?.HapticFeedback) tg.HapticFeedback.selectionChanged();
+    applyFilters();
+  });
+}
+
 sizeFilterSelect.addEventListener("change", (e) => {
   selectedSize = e.target.value;
   if (tg?.HapticFeedback) tg.HapticFeedback.selectionChanged();
@@ -463,6 +545,7 @@ resetFiltersBtn.addEventListener("click", () => {
   onlyInStock = false;
   onlyDiscount = false;
   onlyNew = false;
+  onlyPreorder = false;
   selectedSize = "";
 
   searchInput.value = "";
@@ -470,6 +553,7 @@ resetFiltersBtn.addEventListener("click", () => {
   chipInStock.classList.remove("active");
   chipDiscount.classList.remove("active");
   chipNew.classList.remove("active");
+  if (chipPreorder) chipPreorder.classList.remove("active");
   sizeFilterSelect.value = "";
 
   renderCategories();
@@ -477,4 +561,7 @@ resetFiltersBtn.addEventListener("click", () => {
 });
 
 // Запуск
-document.addEventListener("DOMContentLoaded", initApp);
+document.addEventListener("DOMContentLoaded", () => {
+  setupWindowControls();
+  initApp();
+});
