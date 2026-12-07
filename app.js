@@ -402,6 +402,7 @@ function openModal(prod) {
 
   // Розміри
   modalSizesGrid.innerHTML = "";
+  const modalIsPreorder = isPreorderProduct(prod);
   if (prod.sizes && prod.sizes.length > 0) {
     const uniqSzPrices = new Set(
       prod.sizes.map((s) => Math.round(Number(s.price || mMinP))).filter((v) => v > 0)
@@ -410,12 +411,14 @@ function openModal(prod) {
     prod.sizes.forEach((s) => {
       const item = document.createElement("div");
       const isOut = s.stock <= 0;
+      const isPreSize = isOut && modalIsPreorder;
       const sp = Math.round(Number(s.price || mMinP));
       const spSuffix = showPerSizePrice && sp > 0 ? ` — <b>${sp} грн</b>` : "";
-      item.className = `size-item-card ${isOut ? "out" : ""}`;
+      item.className = `size-item-card ${isOut && !isPreSize ? "out" : ""}`;
+      const badgeLabel = isPreSize ? "✈️ Під замовлення" : (isOut ? "Немає" : `${s.stock} шт.`);
       item.innerHTML = `
         <span>р. ${s.size} ${s.color ? `(${s.color})` : ""}${spSuffix}</span>
-        <span class="size-stock-badge ${isOut ? "zero" : ""}">${isOut ? "Немає" : `${s.stock} шт.`}</span>
+        <span class="size-stock-badge ${isOut && !isPreSize ? "zero" : ""}">${badgeLabel}</span>
       `;
       modalSizesGrid.appendChild(item);
     });
@@ -423,9 +426,11 @@ function openModal(prod) {
     modalSizesGrid.innerHTML = `<p style="font-size: 13px; color: var(--hint-color);">Розміри уточнюйте в боті</p>`;
   }
 
-  // Опис
-  if (prod.description) {
-    modalDescription.textContent = prod.description;
+  // Опис (плюс дата прибуття для передзамовлення, якщо задана)
+  const etaPrefix = modalIsPreorder && prod.preorder_eta ? `✈️ Передзамовлення • Орієнтовне прибуття: ${prod.preorder_eta}\n\n` : (modalIsPreorder ? "✈️ Доступно за передзамовленням (відправка після прибуття партії).\n\n" : "");
+  const fullModalDesc = etaPrefix + (prod.description || "");
+  if (fullModalDesc.trim()) {
+    modalDescription.textContent = fullModalDesc.trim();
     document.getElementById("modalDescSection").style.display = "block";
   } else {
     document.getElementById("modalDescSection").style.display = "none";
