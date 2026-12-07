@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 12:23:12",
+  "updated_at": "2026-12-07 12:53:58",
   "bot_username": "Clothesshopua_bot",
   "total_products": 755,
   "categories": [
@@ -27655,12 +27655,12 @@
       "description": "Пояс штанів на резинці. Знизу із затяжками. Є кишені.\nТканина - альпака.",
       "photo": "photos/GEN177.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI-nGsMZyAPTQABQ6BnarlVHMuhyDdqBAACdCVrGxSbYUj1_OnLQxoCDwEAAwIAA3cAAz0E",
-      "total_stock": 1,
+      "total_stock": 0,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 1220.0
         },
         {
@@ -27739,7 +27739,7 @@
       "description": "Пояс спідниці на резинці.\nТканина: трикотажний люрекс.",
       "photo": "photos/GEN179.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI_UmsMjLlBPxzaVsTCC0c7xQnAky0FAAJUJmsbFJthSCMdSOgkewVmAQADAgADeQADPQQ",
-      "total_stock": 9,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "34(134)",
@@ -27750,7 +27750,7 @@
         {
           "size": "36(140)",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "price": 985.0
         },
         {
@@ -27877,7 +27877,7 @@
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - мокко.",
       "photo": "photos/DR130.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJGImsOkz8FcR1sbsWok2BmM3_mOaldAAKYJmsbGY94SKUjkj4KeOxlAQADAgADeAADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "146",
@@ -27888,7 +27888,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 860.0
         },
         {
