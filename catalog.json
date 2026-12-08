@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 13:27:42",
+  "updated_at": "2026-12-08 13:58:19",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -12479,17 +12479,17 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-11-15 19:46:44",
       "description": "Застібається на блискавку.\nТканина - фліс пума (рубчик).\nЦіна: 740грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN139.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgDmr8V4OBC3lKDgqhfWXZunN7lut1AALAHmsbk-_gS2DzYwEgt3SzAQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "152",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "price": 740.0
         },
         {
@@ -29252,12 +29252,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-03 09:58:08.979883",
       "description": "Тканина - шифон.",
       "photo": "photos/DR138.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOZ2sRHv5sfaSQzMH0GtaSl31JBRyRAALGL2sb_TOISPsYZ9SA6v8oAQADAgADeQADPQQ",
-      "total_stock": 14,
+      "total_stock": 15,
       "sizes": [
         {
           "size": "140",
@@ -29274,7 +29274,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 2,
+          "stock": 3,
           "price": 900.0
         },
         {
