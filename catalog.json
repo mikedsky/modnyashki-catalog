@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-08 20:08:25",
+  "updated_at": "2026-12-08 20:39:23",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 721,
+  "total_products": 722,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 721
+      "count": 722
     },
     {
       "id": 1,
       "name": "Сукні",
       "emoji": "👗",
-      "count": 134
+      "count": 135
     },
     {
       "id": 2,
@@ -2985,6 +2985,45 @@
       ]
     },
     {
+      "id": 73,
+      "article": "DR073",
+      "name": "Шикарна святкова сукня для принцес!",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 900.0,
+      "max_price": 900.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:38",
+      "description": "Тканина - королівський атлас, євросітка.\nПояс позаду зав'язується на великий бант.\nЦіна - 900грн.\nЗаміри:\nРозміри в наявності:",
+      "photo": "photos/DR073.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAIg-mr8sFg_hswEq3eHkO2uko02tHzxAAKOGWsbk-_oS1x9uShGToO9AQADAgADdwADPQQ",
+      "total_stock": 1,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 0,
+          "price": 900.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 0,
+          "price": 900.0
+        },
+        {
+          "size": "140",
+          "color": "",
+          "stock": 1,
+          "price": 900.0
+        }
+      ]
+    },
+    {
       "id": 74,
       "article": "DR074",
       "name": "Шикарна святкова сукня для принцес!",
@@ -3394,12 +3433,12 @@
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - марсал.\nЦіна: 840грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR083.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhBGr8sGEOckHrr1jxpWOtg6Ch1t9bAAKYGWsbk-_oS5sP7fCwqCG4AQADAgADeAADPQQ",
-      "total_stock": 2,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 860.0
         },
         {
@@ -12875,12 +12914,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-06 21:42:51.830068",
       "description": "Тканина — еластичний дайвінг на теплому м’якому хутрі,\nЦіна: 565 грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN148.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgF2r8V4t0u20gfZhyu60jX-jhzfgSAALJHmsbk-_gS3w7qx7toj3vAQADAgADeAADPQQ",
-      "total_stock": 26,
+      "total_stock": 25,
       "sizes": [
         {
           "size": "140",
@@ -12897,7 +12936,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 5,
+          "stock": 4,
           "price": 610.0
         },
         {
@@ -28069,12 +28108,12 @@
       "description": "Тканина- атлас.",
       "photo": "photos/DR121.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItT2sEEmJosOF0ZpbfSthxCVUurCzsAALyH2sbQsIgSJAe4WlRO7iTAQADAgADeQADPQQ",
-      "total_stock": 14,
+      "total_stock": 15,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 4,
+          "stock": 5,
           "price": 920.0
         },
         {
@@ -28660,7 +28699,7 @@
       "description": "Пояс штанів на резинці. Знизу із затяжками. Є кишені.\nТканина - альпака.",
       "photo": "photos/GEN178.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI-nWsMZyDObSuH9p-D04kNnhRoZCwmAAJ1JWsbFJthSKGw3UcQh2KcAQADAgADdwADPQQ",
-      "total_stock": 1,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "146",
@@ -28677,7 +28716,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 1220.0
         },
         {
