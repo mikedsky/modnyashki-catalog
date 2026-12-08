@@ -411,11 +411,17 @@ function openModal(prod) {
     prod.sizes.forEach((s) => {
       const item = document.createElement("div");
       const isOut = s.stock <= 0;
-      const isPreSize = isOut && modalIsPreorder;
+      const preSt = typeof s.preorder_stock === "number" ? s.preorder_stock : -1;
+      const isPreSize = isOut && modalIsPreorder && preSt !== 0;
       const sp = Math.round(Number(s.price || mMinP));
       const spSuffix = showPerSizePrice && sp > 0 ? ` — <b>${sp} грн</b>` : "";
       item.className = `size-item-card ${isOut && !isPreSize ? "out" : ""}`;
-      const badgeLabel = isPreSize ? "✈️ Під замовлення" : (isOut ? "Немає" : `${s.stock} шт.`);
+      let badgeLabel = `${s.stock} шт.`;
+      if (isPreSize) {
+        badgeLabel = preSt > 0 ? `✈️ В дорозі: ${preSt} шт.` : "✈️ Під замовлення";
+      } else if (isOut) {
+        badgeLabel = preSt === 0 && modalIsPreorder ? "Ліміт вичерпано" : "Немає";
+      }
       item.innerHTML = `
         <span>р. ${s.size} ${s.color ? `(${s.color})` : ""}${spSuffix}</span>
         <span class="size-stock-badge ${isOut && !isPreSize ? "zero" : ""}">${badgeLabel}</span>
