@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 11:55:26",
+  "updated_at": "2026-12-08 12:26:18",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -27511,12 +27511,12 @@
       "description": "Тканина — турецька тринитка на флісі\nЦіна: 1500грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN163.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIjRmr9pfKSbRZ6bwoath-IH_wVIQ1wAAIkHmsbk-_oS94FXwABFPEQsgEAAwIAA3kAAz0E",
-      "total_stock": 5,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "price": 1500.0
         },
         {
@@ -27979,7 +27979,7 @@
       "description": "Тканина - тринитка на флісі.",
       "photo": "photos/GEN170.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIsJWsC3kKlPMb_DKMNaJyUiNXKr_bVAAJtH2sbCUsRSBJms4YESse_AQADAgADeQADPQQ",
-      "total_stock": 16,
+      "total_stock": 15,
       "sizes": [
         {
           "size": "146",
@@ -27990,7 +27990,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 7,
+          "stock": 6,
           "price": 1400.0
         },
         {
@@ -28289,12 +28289,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-08 09:24:49.565026",
       "description": "Тканина- атлас.\nКолір - молочний.",
       "photo": "photos/DR126.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIx3msGyofy0Tgt4kLmwk3rgK62k1_8AAJ8HWsbAo05SJ44Val7Ew7MAQADAgADeQADPQQ",
-      "total_stock": 12,
+      "total_stock": 11,
       "sizes": [
         {
           "size": "122",
@@ -28311,7 +28311,7 @@
         {
           "size": "134",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 890.0
         },
         {
@@ -29201,12 +29201,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-03 09:57:41.017631",
       "description": "Пояс штанів на резинці, знизу затяжки з фіксаторами.\nТканина: турецька тринитка на флісі.",
       "photo": "photos/GEN180.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJODWsQg3bDs3a7TEc429un87esKP4zAAJGLmsb_TOISEEt-4m9vLCyAQADAgADeQADPQQ",
-      "total_stock": 3,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "140",
@@ -29223,7 +29223,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 1400.0
         },
         {
@@ -29359,7 +29359,7 @@
       "description": "Тканина - шифон.",
       "photo": "photos/DR140.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOaWsRHwABD770TCsDF-xt30Lav7KCWgACyC9rG_0ziEjX_kEroSvjrAEAAwIAA3kAAz0E",
-      "total_stock": 7,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "140",
@@ -29388,7 +29388,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 900.0
         }
       ]
