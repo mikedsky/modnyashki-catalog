@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 18:04:59",
+  "updated_at": "2026-12-08 18:35:49",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -12479,17 +12479,17 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-11-15 19:46:44",
       "description": "Застібається на блискавку.\nТканина - фліс пума (рубчик).\nЦіна: 740грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN139.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgDmr8V4OBC3lKDgqhfWXZunN7lut1AALAHmsbk-_gS2DzYwEgt3SzAQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "152",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "price": 740.0
         },
         {
@@ -27506,12 +27506,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-02 16:55:29.448627",
       "description": "Тканина — турецька тринитка на флісі\nЦіна: 1500грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN163.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIjRmr9pfKSbRZ6bwoath-IH_wVIQ1wAAIkHmsbk-_oS94FXwABFPEQsgEAAwIAA3kAAz0E",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "146",
@@ -27522,7 +27522,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "price": 1500.0
         },
         {
@@ -28334,12 +28334,12 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-11-25 13:46:49",
       "description": "Тканина- атлас.\nКолір - бургунді.",
       "photo": "photos/DR127.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIx32sGyohG4-3AmMP_SmNTT5PzaipKAAJ9HWsbAo05SIOCInxvE22yAQADAgADeQADPQQ",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "122",
@@ -28356,7 +28356,7 @@
         {
           "size": "134",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 890.0
         },
         {
@@ -28519,7 +28519,7 @@
       "description": "Тканина - костюмна. Колір - чорний.",
       "photo": "photos/GEN174.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI0OmsH6HUsJWIoyYlR4uiDJyd_GYFhAAJZG2sbwF5BSEm_WmNtxscxAQADAgADeAADPQQ",
-      "total_stock": 7,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "140",
@@ -28548,7 +28548,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 580.0
         }
       ]
