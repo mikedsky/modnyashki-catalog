@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 22:42:39",
+  "updated_at": "2026-12-08 23:13:29",
   "bot_username": "Clothesshopua_bot",
   "total_products": 722,
   "categories": [
@@ -10462,7 +10462,7 @@
       "description": "Пояс штанів на широкій резинці. В штанах є кишені.\nТканина - костюмна. Колір-молочний.\nЦіна: 1160 грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN087.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIf2mr8V1F4UJWZkrOE_l3f9p43xYr-AAKMHmsbk-_gSyzgfhX-A3wIAQADAgADdwADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "164",
@@ -10473,7 +10473,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 1160.0
         }
       ]
