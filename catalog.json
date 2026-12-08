@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 09:13:59",
+  "updated_at": "2026-12-08 09:52:12",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -28061,38 +28061,38 @@
       "price": 920.0,
       "max_price": 920.0,
       "manual_discount": 0,
-      "is_new": 0,
+      "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
       "has_active_reserve": false,
-      "new_added_at": "2026-11-23 12:16:38",
+      "new_added_at": "2026-12-08 09:25:13.458203",
       "description": "Тканина- атлас.",
       "photo": "photos/DR121.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItT2sEEmJosOF0ZpbfSthxCVUurCzsAALyH2sbQsIgSJAe4WlRO7iTAQADAgADeQADPQQ",
-      "total_stock": 6,
+      "total_stock": 14,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 2,
+          "stock": 4,
           "price": 920.0
         },
         {
           "size": "152",
           "color": "",
-          "stock": 1,
+          "stock": 3,
           "price": 920.0
         },
         {
           "size": "158",
           "color": "",
-          "stock": 0,
+          "stock": 2,
           "price": 920.0
         },
         {
           "size": "164",
           "color": "",
-          "stock": 3,
+          "stock": 5,
           "price": 920.0
         }
       ]
@@ -28106,38 +28106,38 @@
       "price": 920.0,
       "max_price": 920.0,
       "manual_discount": 0,
-      "is_new": 0,
+      "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
       "has_active_reserve": false,
-      "new_added_at": "2026-11-23 12:16:38",
+      "new_added_at": "2026-12-08 09:26:48.402877",
       "description": "Тканина- атлас.",
       "photo": "photos/DR122.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItUGsEEmPGRwZj9wSooznq3MYhOeQMAALzH2sbQsIgSIiSLXeWggXCAQADAgADeQADPQQ",
-      "total_stock": 3,
+      "total_stock": 31,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 0,
+          "stock": 7,
           "price": 920.0
         },
         {
           "size": "152",
           "color": "",
-          "stock": 0,
+          "stock": 7,
           "price": 920.0
         },
         {
           "size": "158",
           "color": "",
-          "stock": 2,
+          "stock": 9,
           "price": 920.0
         },
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 8,
           "price": 920.0
         }
       ]
@@ -28196,38 +28196,38 @@
       "price": 920.0,
       "max_price": 920.0,
       "manual_discount": 0,
-      "is_new": 0,
+      "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
       "has_active_reserve": false,
-      "new_added_at": "2026-11-23 12:16:38",
+      "new_added_at": "2026-12-08 09:25:26.530710",
       "description": "Тканина- атлас.",
       "photo": "photos/DR124.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItUmsEEmWNEdl9QM5LOT6qJuHrLuG0AAL1H2sbQsIgSPHPBwWB0k1UAQADAgADeQADPQQ",
-      "total_stock": 7,
+      "total_stock": 15,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 3,
+          "stock": 5,
           "price": 920.0
         },
         {
           "size": "152",
           "color": "",
-          "stock": 1,
+          "stock": 3,
           "price": 920.0
         },
         {
           "size": "158",
           "color": "",
-          "stock": 0,
+          "stock": 2,
           "price": 920.0
         },
         {
           "size": "164",
           "color": "",
-          "stock": 3,
+          "stock": 5,
           "price": 920.0
         }
       ]
@@ -28286,38 +28286,38 @@
       "price": 890.0,
       "max_price": 890.0,
       "manual_discount": 0,
-      "is_new": 0,
+      "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
       "has_active_reserve": false,
-      "new_added_at": "2026-11-25 13:46:49",
+      "new_added_at": "2026-12-08 09:24:49.565026",
       "description": "Тканина- атлас.\nКолір - молочний.",
       "photo": "photos/DR126.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIx3msGyofy0Tgt4kLmwk3rgK62k1_8AAJ8HWsbAo05SJ44Val7Ew7MAQADAgADeQADPQQ",
-      "total_stock": 8,
+      "total_stock": 12,
       "sizes": [
         {
           "size": "122",
           "color": "",
-          "stock": 4,
+          "stock": 5,
           "price": 890.0
         },
         {
           "size": "128",
           "color": "",
-          "stock": 2,
+          "stock": 3,
           "price": 890.0
         },
         {
           "size": "134",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 890.0
         },
         {
           "size": "140",
           "color": "",
-          "stock": 2,
+          "stock": 3,
           "price": 890.0
         }
       ]
@@ -29252,12 +29252,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-03 09:58:08.979883",
       "description": "Тканина - шифон.",
       "photo": "photos/DR138.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOZ2sRHv5sfaSQzMH0GtaSl31JBRyRAALGL2sb_TOISPsYZ9SA6v8oAQADAgADeQADPQQ",
-      "total_stock": 15,
+      "total_stock": 14,
       "sizes": [
         {
           "size": "140",
@@ -29274,7 +29274,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "price": 900.0
         },
         {
