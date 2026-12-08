@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 21:10:11",
+  "updated_at": "2026-12-08 21:40:59",
   "bot_username": "Clothesshopua_bot",
   "total_products": 722,
   "categories": [
@@ -4549,12 +4549,12 @@
       "description": "Рукав - 3/4\nТканина - мереживо+євросітка+атлас.\nКолір-білий.\nРозміри: 122-134 Ціна: 870грн.\nРозміри: 140-152 Ціна: 900грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR113.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhImr8sH2O73OXfPghi_9Jj_xTBXvpAAK2GWsbk-_oS5weeF8hrOEgAQADAgADeQADPQQ",
-      "total_stock": 14,
+      "total_stock": 13,
       "sizes": [
         {
           "size": "128",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "price": 870.0
         },
         {
