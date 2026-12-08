@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 17:03:05",
+  "updated_at": "2026-12-08 17:33:51",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -12479,17 +12479,17 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-11-15 19:46:44",
       "description": "Застібається на блискавку.\nТканина - фліс пума (рубчик).\nЦіна: 740грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN139.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgDmr8V4OBC3lKDgqhfWXZunN7lut1AALAHmsbk-_gS2DzYwEgt3SzAQADAgADeQADPQQ",
-      "total_stock": 1,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "152",
           "color": "",
-          "stock": 1,
+          "stock": 2,
           "price": 740.0
         },
         {
