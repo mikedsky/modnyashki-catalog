@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 13:24:25",
+  "updated_at": "2026-12-09 13:55:16",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -4169,7 +4169,7 @@
       "description": "Пояс попереду декорований.\nТканина - костюмка. Колір - шоколад.\nЦіна: 800грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR098.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhE2r8sG6rWmoqO6iltTSr03AOydI_AAKnGWsbk-_oS7ASklbjKS0OAQADAgADeQADPQQ",
-      "total_stock": 5,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "140",
@@ -4209,7 +4209,7 @@
         {
           "size": "134",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 800.0
         }
@@ -32071,7 +32071,7 @@
       "description": "Тканина - шовк Армані.",
       "photo": "photos/GEN183.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJcU2sVrojDpFQreI4uevBaLK50hQHoAAJvImsbOqKxSEcY82KLRFsqAQADAgADeAADPQQ",
-      "total_stock": 7,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "146",
@@ -32097,7 +32097,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 1070.0
         }
