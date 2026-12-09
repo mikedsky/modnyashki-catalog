@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 11:31:43",
+  "updated_at": "2026-12-09 12:02:35",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -4544,12 +4544,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-04 20:57:16.474577",
       "description": "Рукав - 3/4\nТканина - мереживо+євросітка+атлас.\nКолір-білий.\nРозміри: 122-134 Ціна: 870грн.\nРозміри: 140-152 Ціна: 900грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR113.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhImr8sH2O73OXfPghi_9Jj_xTBXvpAAK2GWsbk-_oS5weeF8hrOEgAQADAgADeQADPQQ",
-      "total_stock": 12,
+      "total_stock": 13,
       "sizes": [
         {
           "size": "128",
@@ -4572,7 +4572,7 @@
         {
           "size": "146",
           "color": "",
-          "stock": 3,
+          "stock": 4,
           "price": 900.0
         },
         {
@@ -27986,12 +27986,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-04 20:42:15.655739",
       "description": "Тканина - тринитка на флісі.",
       "photo": "photos/GEN170.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIsJWsC3kKlPMb_DKMNaJyUiNXKr_bVAAJtH2sbCUsRSBJms4YESse_AQADAgADeQADPQQ",
-      "total_stock": 15,
+      "total_stock": 14,
       "sizes": [
         {
           "size": "146",
@@ -28002,7 +28002,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 6,
+          "stock": 5,
           "price": 1400.0
         },
         {
