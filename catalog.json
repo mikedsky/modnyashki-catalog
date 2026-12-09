@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 15:27:30",
+  "updated_at": "2026-12-09 15:58:13",
   "bot_username": "Clothesshopua_bot",
   "total_products": 720,
   "categories": [
@@ -30806,17 +30806,17 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-11-26 10:06:50",
       "description": "Тканина - костюмна. Колір - чорний.",
       "photo": "photos/GEN174.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI0OmsH6HUsJWIoyYlR4uiDJyd_GYFhAAJZG2sbwF5BSEm_WmNtxscxAQADAgADeAADPQQ",
-      "total_stock": 6,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "140",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 580.0
         },
