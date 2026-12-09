@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 17:00:07",
+  "updated_at": "2026-12-09 17:30:52",
   "bot_username": "Clothesshopua_bot",
   "total_products": 720,
   "categories": [
@@ -29658,12 +29658,12 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-11-18 12:28:46",
       "description": "Пояс на резинці. Є кишені.\nПояс та низ штанів на кулісці.\nТканина - турецька тринитка на флісі.\nЦіна: 670грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN160.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhrmr9fcm-NffyjwY8SLFXpMKXOxBEAALcHGsbk-_oS4lmDnGf87fCAQADAgADeAADPQQ",
-      "total_stock": 9,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "146",
@@ -29675,7 +29675,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 4,
+          "stock": 3,
           "preorder_stock": -1,
           "price": 670.0
         },
