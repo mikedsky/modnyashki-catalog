@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09 09:59:18",
+  "updated_at": "2026-12-09 10:30:05",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 722,
+  "total_products": 721,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 722
+      "count": 721
     },
     {
       "id": 1,
@@ -31,7 +31,7 @@
       "id": 4,
       "name": "Загальна наявність",
       "emoji": "✨",
-      "count": 165
+      "count": 164
     },
     {
       "id": 5,
@@ -12914,12 +12914,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-06 21:42:51.830068",
       "description": "Тканина — еластичний дайвінг на теплому м’якому хутрі,\nЦіна: 565 грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN148.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgF2r8V4t0u20gfZhyu60jX-jhzfgSAALJHmsbk-_gS3w7qx7toj3vAQADAgADeAADPQQ",
-      "total_stock": 25,
+      "total_stock": 26,
       "sizes": [
         {
           "size": "140",
@@ -12936,7 +12936,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 4,
+          "stock": 5,
           "price": 610.0
         },
         {
@@ -27507,33 +27507,6 @@
       ]
     },
     {
-      "id": 738,
-      "article": "GEN162",
-      "name": "Стильний костюм Корсет Худі на замочку з капюшоном Низ худі та манжети — з якісної рібани. Штани знизу на затяжці, є бічні кишені.",
-      "category_id": 4,
-      "category_name": "Загальна наявність",
-      "price": 1500.0,
-      "max_price": 1500.0,
-      "manual_discount": 0,
-      "is_new": 0,
-      "is_preorder": 0,
-      "preorder_eta": "",
-      "has_active_reserve": true,
-      "new_added_at": "2026-11-18 15:20:12",
-      "description": "Тканина — турецька тринитка на флісі\nЦіна: 1500грн.\nЗаміри:\nРозміри в наявності:",
-      "photo": "photos/GEN162.jpg",
-      "photo_file_id": "AgACAgIAAxkDAAIjRWr9pfGQ-u_N2CKS_E83VpLdyU7-AAIjHmsbk-_oS0X7ep512NSeAQADAgADeQADPQQ",
-      "total_stock": 0,
-      "sizes": [
-        {
-          "size": "146",
-          "color": "",
-          "stock": 0,
-          "price": 1500.0
-        }
-      ]
-    },
-    {
       "id": 739,
       "article": "GEN163",
       "name": "Стильний костюм Корсет Худі на замочку з капюшоном Низ худі та манжети — з якісної рібани. Штани знизу на затяжці, є бічні кишені.",
@@ -27550,7 +27523,7 @@
       "description": "Тканина — турецька тринитка на флісі\nЦіна: 1500грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN163.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIjRmr9pfKSbRZ6bwoath-IH_wVIQ1wAAIkHmsbk-_oS94FXwABFPEQsgEAAwIAA3kAAz0E",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "146",
@@ -27573,7 +27546,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 1500.0
         }
       ]
@@ -28739,12 +28712,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-11-29 22:36:39",
       "description": "Пояс спідниці на резинці.\nТканина: трикотажний люрекс.",
       "photo": "photos/GEN179.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI_UmsMjLlBPxzaVsTCC0c7xQnAky0FAAJUJmsbFJthSCMdSOgkewVmAQADAgADeQADPQQ",
-      "total_stock": 7,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "34(134)",
@@ -28755,7 +28728,7 @@
         {
           "size": "36(140)",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "price": 985.0
         },
         {
