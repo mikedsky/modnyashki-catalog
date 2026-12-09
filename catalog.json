@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 12:02:35",
+  "updated_at": "2026-12-09 12:33:22",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -2353,7 +2353,7 @@
       "description": "Тканина - королівський атлас, євросітка.\nКолір - РОЖЕВИЙ.\nРозміри 122-134 Ціна - 720грн.\nРозміри 140-146 Ціна - 740грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR056.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIg6Wr8sEgiGN5OrryMNTQ3Et86VGIWAAJ9GWsbk-_oS-EKCmT7JRUPAQADAgADeQADPQQ",
-      "total_stock": 7,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "146",
@@ -2382,7 +2382,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "price": 740.0
         }
       ]
