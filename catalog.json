@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 16:29:15",
+  "updated_at": "2026-12-09 17:00:07",
   "bot_username": "Clothesshopua_bot",
   "total_products": 720,
   "categories": [
@@ -31672,7 +31672,7 @@
       "description": "Тканина - шифон.",
       "photo": "photos/DR139.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOaGsRHv98eyHylEtkKYUE3cL6EsdWAALHL2sb_TOISFV_b7F4AjWeAQADAgADeQADPQQ",
-      "total_stock": 15,
+      "total_stock": 14,
       "sizes": [
         {
           "size": "140",
@@ -31684,7 +31684,7 @@
         {
           "size": "146",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 900.0
         },
