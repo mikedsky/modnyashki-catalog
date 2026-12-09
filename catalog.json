@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 20:35:39",
+  "updated_at": "2026-12-09 21:06:29",
   "bot_username": "Clothesshopua_bot",
   "total_products": 720,
   "categories": [
@@ -29658,12 +29658,12 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-11-18 12:28:46",
       "description": "Пояс на резинці. Є кишені.\nПояс та низ штанів на кулісці.\nТканина - турецька тринитка на флісі.\nЦіна: 670грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN160.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhrmr9fcm-NffyjwY8SLFXpMKXOxBEAALcHGsbk-_oS4lmDnGf87fCAQADAgADeAADPQQ",
-      "total_stock": 8,
+      "total_stock": 9,
       "sizes": [
         {
           "size": "146",
@@ -29675,7 +29675,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 3,
+          "stock": 4,
           "preorder_stock": -1,
           "price": 670.0
         },
@@ -30272,7 +30272,7 @@
       "description": "Тканина- атлас.",
       "photo": "photos/DR120.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItTmsEEmKKCiB6RQX6AdYBAAEkhYLYjQAC8R9rG0LCIEi5AAHLlTy7sp4BAAMCAAN5AAM9BA",
-      "total_stock": 14,
+      "total_stock": 13,
       "sizes": [
         {
           "size": "146",
@@ -30284,7 +30284,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 4,
+          "stock": 3,
           "preorder_stock": -1,
           "price": 920.0
         },
@@ -31366,12 +31366,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-01 11:35:04.408917",
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна.",
       "photo": "photos/DR134.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJGJmsOk0Lfrwmgh-1pIbBZQ17eVcVvAAKcJmsbGY94SPzDND-v7-PwAQADAgADdwADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "146",
@@ -31397,7 +31397,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 1050.0
         }
@@ -31728,7 +31728,7 @@
       "description": "Тканина - шифон.",
       "photo": "photos/DR140.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOaWsRHwABD770TCsDF-xt30Lav7KCWgACyC9rG_0ziEjX_kEroSvjrAEAAwIAA3kAAz0E",
-      "total_stock": 6,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "140",
@@ -31747,7 +31747,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 900.0
         },
