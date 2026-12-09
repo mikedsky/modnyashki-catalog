@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 09:35:14",
+  "updated_at": "2026-12-09 09:59:18",
   "bot_username": "Clothesshopua_bot",
   "total_products": 722,
   "categories": [
@@ -27518,17 +27518,17 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-11-18 15:20:12",
       "description": "Тканина — турецька тринитка на флісі\nЦіна: 1500грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN162.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIjRWr9pfGQ-u_N2CKS_E83VpLdyU7-AAIjHmsbk-_oS0X7ep512NSeAQADAgADeQADPQQ",
-      "total_stock": 1,
+      "total_stock": 0,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 1500.0
         }
       ]
@@ -27545,12 +27545,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-02 16:55:29.448627",
       "description": "Тканина — турецька тринитка на флісі\nЦіна: 1500грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN163.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIjRmr9pfKSbRZ6bwoath-IH_wVIQ1wAAIkHmsbk-_oS94FXwABFPEQsgEAAwIAA3kAAz0E",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "146",
@@ -27561,7 +27561,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "price": 1500.0
         },
         {
