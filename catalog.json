@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09 13:55:16",
+  "updated_at": "2026-12-09 14:26:00",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 721,
+  "total_products": 720,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 721
+      "count": 720
     },
     {
       "id": 1,
@@ -31,7 +31,7 @@
       "id": 4,
       "name": "Загальна наявність",
       "emoji": "✨",
-      "count": 164
+      "count": 163
     },
     {
       "id": 5,
@@ -8346,34 +8346,6 @@
       ]
     },
     {
-      "id": 203,
-      "article": "GEN023",
-      "name": "Стильні теплі джинси для дівчат! Є кишені попереду і позаду.",
-      "category_id": 4,
-      "category_name": "Загальна наявність",
-      "price": 930.0,
-      "max_price": 930.0,
-      "manual_discount": 0,
-      "is_new": 0,
-      "is_preorder": 0,
-      "preorder_eta": "",
-      "has_active_reserve": false,
-      "new_added_at": "2026-11-15 19:46:41",
-      "description": "Пояс на резинці, є шнурівка.\nТканина - джинс на байці. Колір -темно-сірий, ближче до чорного.\nВиробник - ALTUN, Туреччина.\nЦіна: 930грн.\nЗаміри:\nРозміри в наявності:",
-      "photo": "photos/GEN023.jpg",
-      "photo_file_id": "AgACAgIAAxkDAAIfmmr8VxRUK0icoOIXbDBQxv4Rvjy9AAJMHmsbk-_gSwvEephMH07fAQADAgADeQADPQQ",
-      "total_stock": 1,
-      "sizes": [
-        {
-          "size": "11(146)",
-          "color": "",
-          "stock": 1,
-          "preorder_stock": -1,
-          "price": 930.0
-        }
-      ]
-    },
-    {
       "id": 204,
       "article": "GEN024",
       "name": "Стильні теплі джинси для дівчат! Є кишені попереду і позаду.",
@@ -14529,12 +14501,12 @@
       "description": "Застібається на блискавку. Є кармани.\nТканина-тринитка на флісі.\nЯкість суперова!\nЦіна 775грн.-150=625грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN154.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgHWr8V5FKbTuj-eUii0azZyXVipnJAALPHmsbk-_gSyDJBKad5aEAAQEAAwIAA3kAAz0E",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "140",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 625.0
         }
@@ -29740,7 +29712,7 @@
       "description": "Тканина — турецька тринитка на флісі\nЦіна: 1500грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN163.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIjRmr9pfKSbRZ6bwoath-IH_wVIQ1wAAIkHmsbk-_oS94FXwABFPEQsgEAAwIAA3kAAz0E",
-      "total_stock": 1,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "146",
@@ -29766,7 +29738,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 1500.0
         }
@@ -30251,7 +30223,7 @@
       "description": "Тканина - тринитка на флісі.",
       "photo": "photos/GEN170.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIsJWsC3kKlPMb_DKMNaJyUiNXKr_bVAAJtH2sbCUsRSBJms4YESse_AQADAgADeQADPQQ",
-      "total_stock": 14,
+      "total_stock": 13,
       "sizes": [
         {
           "size": "146",
@@ -30263,7 +30235,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 5,
+          "stock": 4,
           "preorder_stock": -1,
           "price": 1400.0
         },
