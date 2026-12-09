@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 12:46:11",
+  "updated_at": "2026-12-09 13:24:25",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -30349,7 +30349,7 @@
       "description": "Тканина- атлас.",
       "photo": "photos/DR121.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItT2sEEmJosOF0ZpbfSthxCVUurCzsAALyH2sbQsIgSJAe4WlRO7iTAQADAgADeQADPQQ",
-      "total_stock": 15,
+      "total_stock": 14,
       "sizes": [
         {
           "size": "146",
@@ -30375,7 +30375,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 5,
+          "stock": 4,
           "preorder_stock": -1,
           "price": 920.0
         }
@@ -30398,7 +30398,7 @@
       "description": "Тканина- атлас.",
       "photo": "photos/DR122.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItUGsEEmPGRwZj9wSooznq3MYhOeQMAALzH2sbQsIgSIiSLXeWggXCAQADAgADeQADPQQ",
-      "total_stock": 31,
+      "total_stock": 30,
       "sizes": [
         {
           "size": "146",
@@ -30424,7 +30424,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 8,
+          "stock": 7,
           "preorder_stock": -1,
           "price": 920.0
         }
