@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 15:58:13",
+  "updated_at": "2026-12-09 16:29:15",
   "bot_username": "Clothesshopua_bot",
   "total_products": 720,
   "categories": [
@@ -29707,7 +29707,7 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-02 16:55:29.448627",
       "description": "Тканина — турецька тринитка на флісі\nЦіна: 1500грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN163.jpg",
@@ -30321,7 +30321,7 @@
       "description": "Тканина- атлас.",
       "photo": "photos/DR121.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItT2sEEmJosOF0ZpbfSthxCVUurCzsAALyH2sbQsIgSJAe4WlRO7iTAQADAgADeQADPQQ",
-      "total_stock": 14,
+      "total_stock": 13,
       "sizes": [
         {
           "size": "146",
@@ -30347,7 +30347,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 4,
+          "stock": 3,
           "preorder_stock": -1,
           "price": 920.0
         }
@@ -30806,7 +30806,7 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-11-26 10:06:50",
       "description": "Тканина - костюмна. Колір - чорний.",
       "photo": "photos/GEN174.jpg",
