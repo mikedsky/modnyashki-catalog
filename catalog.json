@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09 22:39:00",
+  "updated_at": "2026-12-09 23:09:52",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 720,
+  "total_products": 719,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 720
+      "count": 719
     },
     {
       "id": 1,
@@ -25,7 +25,7 @@
       "id": 3,
       "name": "Верхній одяг",
       "emoji": "🧥",
-      "count": 36
+      "count": 35
     },
     {
       "id": 4,
@@ -6107,55 +6107,6 @@
           "size": "146",
           "color": "",
           "stock": 1,
-          "preorder_stock": -1,
-          "price": 1290.0
-        },
-        {
-          "size": "152",
-          "color": "",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 1290.0
-        },
-        {
-          "size": "158",
-          "color": "",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 1290.0
-        }
-      ]
-    },
-    {
-      "id": 149,
-      "article": "OUT008",
-      "name": "Нереально стильна шубка Тедді Тепла, зимова! Крутий крій і пошиття",
-      "category_id": 3,
-      "category_name": "Верхній одяг",
-      "price": 1290.0,
-      "max_price": 1290.0,
-      "manual_discount": 17.0,
-      "is_new": 0,
-      "is_preorder": 0,
-      "preorder_eta": "",
-      "has_active_reserve": true,
-      "new_added_at": "2026-11-15 19:46:40",
-      "description": "Наповнювач: силіконізований синтепон 200\nПідклад: нейлон.\nЦіна: 1550грн-260=1290грн.\nЗаміри:\nРозміри в наявності:",
-      "photo": "photos/OUT008.jpg",
-      "photo_file_id": "AgACAgIAAxkDAAIhMmr8sdQTROlU8MjwU22Po9BM-mIUAALKGWsbk-_oS3nfDH_R3zT7AQADAgADeQADPQQ",
-      "total_stock": 0,
-      "sizes": [
-        {
-          "size": "140",
-          "color": "",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 1290.0
-        },
-        {
-          "size": "146",
-          "color": "",
-          "stock": 0,
           "preorder_stock": -1,
           "price": 1290.0
         },
@@ -31728,40 +31679,40 @@
       "description": "Тканина - шифон.",
       "photo": "photos/DR140.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOaWsRHwABD770TCsDF-xt30Lav7KCWgACyC9rG_0ziEjX_kEroSvjrAEAAwIAA3kAAz0E",
-      "total_stock": 5,
+      "total_stock": 10,
       "sizes": [
         {
           "size": "140",
           "color": "",
-          "stock": 2,
+          "stock": 3,
           "preorder_stock": -1,
           "price": 900.0
         },
         {
           "size": "146",
           "color": "",
-          "stock": 1,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 900.0
         },
         {
           "size": "152",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 900.0
         },
         {
           "size": "158",
           "color": "",
-          "stock": 2,
+          "stock": 3,
           "preorder_stock": -1,
           "price": 900.0
         },
         {
           "size": "164",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 900.0
         }
