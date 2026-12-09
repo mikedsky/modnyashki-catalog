@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 23:09:52",
+  "updated_at": "2026-12-09 23:26:18",
   "bot_username": "Clothesshopua_bot",
   "total_products": 719,
   "categories": [
@@ -30811,14 +30811,14 @@
       "max_price": 620.0,
       "manual_discount": 0,
       "is_new": 1,
-      "is_preorder": 1,
+      "is_preorder": 0,
       "preorder_eta": "",
       "has_active_reserve": false,
       "new_added_at": "2026-11-29 19:45:34",
       "description": "Пояс на широкій резинці. Колір - чорний.\nТканина -турецька тринитка пеньє на байці.",
       "photo": "photos/GEN175.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI-XGsMZKBdvmCBKYs-AbDXiad0Bq1yAAJjJWsbFJthSNLO9HkG68qsAQADAgADeAADPQQ",
-      "total_stock": 38,
+      "total_stock": 37,
       "sizes": [
         {
           "size": "146",
@@ -30844,7 +30844,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 10,
+          "stock": 9,
           "preorder_stock": -1,
           "price": 620.0
         }
@@ -31366,12 +31366,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-01 11:34:49.334573",
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна.",
       "photo": "photos/DR135.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJGJ2sOk0O006MJxSjvz4xqe2EHDiJuAAKdJmsbGY94SFsAASv1xtHgBAEAAwIAA3kAAz0E",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "146",
@@ -31390,7 +31390,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 1050.0
         },
