@@ -96,6 +96,15 @@ function setupWindowControls() {
   }
 }
 
+function escapeHtml(val) {
+  return String(val ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
 function isPreorderProduct(p) {
   if (!p) return false;
   if (p.is_preorder) return true;
@@ -153,9 +162,9 @@ function renderCategories() {
     chip.className = `cat-chip ${cat.id === activeCategoryId ? "active" : ""}`;
     chip.dataset.id = cat.id;
     chip.innerHTML = `
-      <span>${cat.emoji || "🛍️"}</span>
-      <span>${cat.name}</span>
-      <span class="cat-count">(${cat.count})</span>
+      <span>${escapeHtml(cat.emoji || "🛍️")}</span>
+      <span>${escapeHtml(cat.name)}</span>
+      <span class="cat-count">(${Number(cat.count) || 0})</span>
     `;
     chip.addEventListener("click", () => {
       if (activeCategoryId !== cat.id) {
@@ -331,23 +340,25 @@ function loadMoreProducts() {
       const inStockSizes = prod.sizes.filter((s) => s.stock > 0);
       const displaySizes = inStockSizes.slice(0, 4);
       sizesHtml = displaySizes
-        .map((s) => `<span class="size-pill in-stock">${s.size}</span>`)
+        .map((s) => `<span class="size-pill in-stock">${escapeHtml(s.size)}</span>`)
         .join("");
       if (inStockSizes.length > 4) {
         sizesHtml += `<span class="size-pill">+${inStockSizes.length - 4}</span>`;
       }
     }
 
-    const photoSrc = prod.photo || "placeholder.svg";
+    const photoSrc = escapeHtml(prod.photo || "placeholder.svg");
+    const safeTitle = escapeHtml(prod.name || prod.article || "");
+    const safeArt = escapeHtml(prod.article || "—");
 
     card.innerHTML = `
       <div class="card-img-box">
         <div class="card-badges">${badgesHtml}</div>
-        <img src="${photoSrc}" alt="${prod.name || prod.article}" loading="lazy" onerror="this.src='placeholder.svg'">
-        <span class="card-art-tag">${prod.article || "—"}</span>
+        <img src="${photoSrc}" alt="${safeTitle}" loading="lazy" onerror="this.src='placeholder.svg'">
+        <span class="card-art-tag">${safeArt}</span>
       </div>
       <div class="card-info">
-        <div class="card-title">${prod.name || prod.article}</div>
+        <div class="card-title">${safeTitle}</div>
         <div class="card-price-row">
           <span class="card-price">${priceLabel}</span>
           ${oldPriceHtml}
@@ -389,11 +400,12 @@ function openModal(prod) {
     ? `${Math.round(mMinP)} – ${Math.round(mMaxP)} грн`
     : `${Math.round(mMinP)} грн`;
   if (prod.manual_discount && prod.manual_discount > 0) {
-    const oldMin = Math.round(mMinP / (1 - prod.manual_discount / 100));
-    const oldMax = Math.round(mMaxP / (1 - prod.manual_discount / 100));
+    const clampedDisc = Math.min(Number(prod.manual_discount), 99);
+    const oldMin = Math.round(mMinP / (1 - clampedDisc / 100));
+    const oldMax = Math.round(mMaxP / (1 - clampedDisc / 100));
     modalOldPrice.textContent = mHasRange ? `${oldMin}–${oldMax} грн` : `${oldMin} грн`;
     modalOldPrice.style.display = "inline";
-    modalDiscountTag.textContent = `Знижка -${Math.round(prod.manual_discount)}%`;
+    modalDiscountTag.textContent = `Знижка -${Math.round(clampedDisc)}%`;
     modalDiscountTag.style.display = "inline";
   } else {
     modalOldPrice.style.display = "none";
@@ -422,9 +434,11 @@ function openModal(prod) {
       } else if (isOut) {
         badgeLabel = preSt === 0 && modalIsPreorder ? "Ліміт вичерпано" : "Немає";
       }
+      const safeSize = escapeHtml(s.size);
+      const safeColor = s.color ? `(${escapeHtml(s.color)})` : "";
       item.innerHTML = `
-        <span>р. ${s.size} ${s.color ? `(${s.color})` : ""}${spSuffix}</span>
-        <span class="size-stock-badge ${isOut && !isPreSize ? "zero" : ""}">${badgeLabel}</span>
+        <span>р. ${safeSize} ${safeColor}${spSuffix}</span>
+        <span class="size-stock-badge ${isOut && !isPreSize ? "zero" : ""}">${escapeHtml(badgeLabel)}</span>
       `;
       modalSizesGrid.appendChild(item);
     });
