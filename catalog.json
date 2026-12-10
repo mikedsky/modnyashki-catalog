@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 10:56:55",
+  "updated_at": "2026-12-10 11:27:54",
   "bot_username": "Clothesshopua_bot",
   "total_products": 719,
   "categories": [
@@ -3714,7 +3714,7 @@
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - марсал.\nЦіна: 840грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR083.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhBGr8sGEOckHrr1jxpWOtg6Ch1t9bAAKYGWsbk-_oS5sP7fCwqCG4AQADAgADeAADPQQ",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "146",
@@ -3740,7 +3740,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 860.0
         }
