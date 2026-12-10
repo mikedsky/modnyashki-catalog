@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-10 22:14:41",
+  "updated_at": "2026-12-10 22:21:30",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 718,
+  "total_products": 721,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 718
+      "count": 721
     },
     {
       "id": 1,
@@ -31,7 +31,7 @@
       "id": 4,
       "name": "Загальна наявність",
       "emoji": "✨",
-      "count": 163
+      "count": 166
     },
     {
       "id": 5,
@@ -32023,6 +32023,174 @@
           "stock": 2,
           "preorder_stock": -1,
           "price": 800.0
+        }
+      ]
+    },
+    {
+      "id": 792,
+      "article": "GEN185",
+      "name": "Стильний святковий боді з імітацією корсету",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 600.0,
+      "max_price": 600.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-12-10 22:20:24",
+      "description": "Застібається знизу на кнопки.\nТканина -турецький стрейч кулір + стрейч гіпюр.",
+      "photo": "photos/GEN185.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJswGsbCWG-totCpAeixG47iQaRoDYXAAIzLGsb_pXZSBT0udR5vz8GAQADAgADeQADPQQ",
+      "total_stock": 5,
+      "sizes": [
+        {
+          "size": "140",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 600.0
+        },
+        {
+          "size": "146",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 600.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 600.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 600.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 600.0
+        }
+      ]
+    },
+    {
+      "id": 793,
+      "article": "GEN186",
+      "name": "Стильний святковий боді з імітацією корсету",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 600.0,
+      "max_price": 600.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-12-10 22:20:24",
+      "description": "Застібається знизу на кнопки.\nТканина -турецький стрейч кулір + стрейч гіпюр.",
+      "photo": "photos/GEN186.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJswWsbCWKAcmF-zEQ7SYdv6bvAXH-5AAI0LGsb_pXZSJDnaTRmJkbBAQADAgADeQADPQQ",
+      "total_stock": 5,
+      "sizes": [
+        {
+          "size": "140",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 600.0
+        },
+        {
+          "size": "146",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 600.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 600.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 600.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 600.0
+        }
+      ]
+    },
+    {
+      "id": 794,
+      "article": "GEN187",
+      "name": "Стильні шорти у новому дизайні",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 750.0,
+      "max_price": 750.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-12-10 22:20:24",
+      "description": "Пояс по спинці на резинці.\nТканина - трикотаж кашемір зі стразами.\nКолір - сірий.",
+      "photo": "photos/GEN187.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJswmsbCWMkVvtkmDyRBj2t1Pyg9ZMIAAI1LGsb_pXZSE58g7rO0cDtAQADAgADeQADPQQ",
+      "total_stock": 5,
+      "sizes": [
+        {
+          "size": "140",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 750.0
+        },
+        {
+          "size": "146",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 750.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 750.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 750.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 750.0
         }
       ]
     }
