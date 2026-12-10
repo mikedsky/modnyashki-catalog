@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 13:00:20",
+  "updated_at": "2026-12-10 13:31:02",
   "bot_username": "Clothesshopua_bot",
   "total_products": 719,
   "categories": [
@@ -30169,12 +30169,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-04 20:42:15.655739",
       "description": "Тканина - тринитка на флісі.",
       "photo": "photos/GEN170.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIsJWsC3kKlPMb_DKMNaJyUiNXKr_bVAAJtH2sbCUsRSBJms4YESse_AQADAgADeQADPQQ",
-      "total_stock": 13,
+      "total_stock": 14,
       "sizes": [
         {
           "size": "146",
@@ -30193,7 +30193,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 1400.0
         },
@@ -31828,17 +31828,17 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-03 10:06:14.505053",
       "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - чорний.",
       "photo": "photos/DR143.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOnWsRIkWUEKM06usqB30eJUccDiLVAALcL2sb_TOISLU-zQ70-pmBAQADAgADeQADPQQ",
-      "total_stock": 0,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "34(134)",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 870.0
         },
