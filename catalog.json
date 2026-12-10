@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-10 13:31:02",
+  "updated_at": "2026-12-10 14:01:48",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 719,
+  "total_products": 718,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 719
+      "count": 718
     },
     {
       "id": 1,
       "name": "Сукні",
       "emoji": "👗",
-      "count": 135
+      "count": 134
     },
     {
       "id": 2,
@@ -30125,7 +30125,7 @@
       "description": "Штани + зіпка оверсайз\nХуді з капюшоном застібається на блискавку. Спинка оздоблена камінчиками.\nШтани палаццо знизу стягуються куліскою, пояс на резинці, є кишені.\nСпинка худі та штани оздоблені камінчиками.\nТканина - тринитка на флісі.",
       "photo": "photos/GEN169.jpg",
       "photo_file_id": "AgACAgIAAxkBAAIpAmsBTBZ8-Om0AyCysU1JkQrBwpxYAAKPG2sb0C0QSGKzEHia-kAzAQADAgADeQADPQQ",
-      "total_stock": 18,
+      "total_stock": 17,
       "sizes": [
         {
           "size": "146",
@@ -30137,7 +30137,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 4,
+          "stock": 3,
           "preorder_stock": -1,
           "price": 1400.0
         },
@@ -31813,62 +31813,6 @@
           "stock": 1,
           "preorder_stock": -1,
           "price": 840.0
-        }
-      ]
-    },
-    {
-      "id": 785,
-      "article": "DR143",
-      "name": "Розкішна облягаюча сукня з драпіруванням",
-      "category_id": 1,
-      "category_name": "Сукні",
-      "price": 870.0,
-      "max_price": 870.0,
-      "manual_discount": 0,
-      "is_new": 1,
-      "is_preorder": 0,
-      "preorder_eta": "",
-      "has_active_reserve": false,
-      "new_added_at": "2026-12-03 10:06:14.505053",
-      "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - чорний.",
-      "photo": "photos/DR143.jpg",
-      "photo_file_id": "AgACAgIAAxkDAAJOnWsRIkWUEKM06usqB30eJUccDiLVAALcL2sb_TOISLU-zQ70-pmBAQADAgADeQADPQQ",
-      "total_stock": 1,
-      "sizes": [
-        {
-          "size": "34(134)",
-          "color": "",
-          "stock": 1,
-          "preorder_stock": -1,
-          "price": 870.0
-        },
-        {
-          "size": "36(140)",
-          "color": "",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 870.0
-        },
-        {
-          "size": "38(146)",
-          "color": "",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 870.0
-        },
-        {
-          "size": "40(152)",
-          "color": "",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 870.0
-        },
-        {
-          "size": "42(158)",
-          "color": "",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 870.0
         }
       ]
     },
