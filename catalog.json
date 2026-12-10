@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 09:55:15",
+  "updated_at": "2026-12-10 10:26:02",
   "bot_username": "Clothesshopua_bot",
   "total_products": 719,
   "categories": [
@@ -23783,12 +23783,12 @@
       "description": "Пояс застібається на гудзики і блискавку. Регулюється шнурівкою.\nПояс по спинці на резинці.\nТканина - костюмна. Колір - молочний.\nЦіна: 645грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/SCH090.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIOBWrIsX1i-3nGvyp8n1cBhOi0mKeJAAJaIGsb9i5ISrM4oNfH66yLAQADAgADeQADPQQ",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "140",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 645.0
         },
@@ -31317,12 +31317,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-01 11:35:04.408917",
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна.",
       "photo": "photos/DR134.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJGJmsOk0Lfrwmgh-1pIbBZQ17eVcVvAAKcJmsbGY94SPzDND-v7-PwAQADAgADdwADPQQ",
-      "total_stock": 1,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "146",
@@ -31348,7 +31348,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 1050.0
         }
@@ -31366,12 +31366,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-01 11:34:49.334573",
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна.",
       "photo": "photos/DR135.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJGJ2sOk0O006MJxSjvz4xqe2EHDiJuAAKdJmsbGY94SFsAASv1xtHgBAEAAwIAA3kAAz0E",
-      "total_stock": 2,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "146",
@@ -31390,7 +31390,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 1050.0
         },
