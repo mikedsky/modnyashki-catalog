@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 05:18:16",
+  "updated_at": "2026-12-10 05:49:02",
   "bot_username": "Clothesshopua_bot",
   "total_products": 719,
   "categories": [
@@ -31506,7 +31506,7 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-03 09:57:41.017631",
       "description": "Пояс штанів на резинці, знизу затяжки з фіксаторами.\nТканина: турецька тринитка на флісі.",
       "photo": "photos/GEN180.jpg",
