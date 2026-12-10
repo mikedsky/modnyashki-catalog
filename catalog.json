@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-10 22:21:30",
+  "updated_at": "2026-12-10 22:22:56",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 721,
+  "total_products": 720,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 721
+      "count": 720
     },
     {
       "id": 1,
@@ -31,7 +31,7 @@
       "id": 4,
       "name": "Загальна наявність",
       "emoji": "✨",
-      "count": 166
+      "count": 165
     },
     {
       "id": 5,
@@ -29654,62 +29654,6 @@
       ]
     },
     {
-      "id": 742,
-      "article": "GEN166",
-      "name": "Стильні шорти у новому дизайні",
-      "category_id": 4,
-      "category_name": "Загальна наявність",
-      "price": 750.0,
-      "max_price": 750.0,
-      "manual_discount": 0,
-      "is_new": 0,
-      "is_preorder": 0,
-      "preorder_eta": "",
-      "has_active_reserve": false,
-      "new_added_at": "2026-11-20 15:28:49",
-      "description": "Пояс по спинці на резинці.\nТканина - трикотаж кашемір зі стразами.\nКолір - сірий.",
-      "photo": "photos/GEN166.jpg",
-      "photo_file_id": "AgACAgIAAxkDAAInW2sAAUr3IYf1efQAAX-HpwYxj3HIGDkAAmMiaxvQLQhIVQ2HvYocXisBAAMCAAN3AAM9BA",
-      "total_stock": 5,
-      "sizes": [
-        {
-          "size": "140",
-          "color": "",
-          "stock": 1,
-          "preorder_stock": -1,
-          "price": 750.0
-        },
-        {
-          "size": "146",
-          "color": "",
-          "stock": 1,
-          "preorder_stock": -1,
-          "price": 750.0
-        },
-        {
-          "size": "152",
-          "color": "",
-          "stock": 1,
-          "preorder_stock": -1,
-          "price": 750.0
-        },
-        {
-          "size": "158",
-          "color": "",
-          "stock": 1,
-          "preorder_stock": -1,
-          "price": 750.0
-        },
-        {
-          "size": "164",
-          "color": "",
-          "stock": 1,
-          "preorder_stock": -1,
-          "price": 750.0
-        }
-      ]
-    },
-    {
       "id": 743,
       "article": "GEN167",
       "name": "Святковий костюм двійка Приталена кофта + брюки-кльош",
@@ -31030,12 +30974,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-01 11:33:28.474133",
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - рожева.",
       "photo": "photos/DR129.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJFOGsOfuIvAAGbtWFgjDbXJNiDhpmE2QAC3SVrGxmPeEi5eQ_11ec0yQEAAwIAA3gAAz0E",
-      "total_stock": 3,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "146",
@@ -31047,7 +30991,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 860.0
         },
