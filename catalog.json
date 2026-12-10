@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 17:06:34",
+  "updated_at": "2026-12-10 17:37:22",
   "bot_username": "Clothesshopua_bot",
   "total_products": 718,
   "categories": [
@@ -31623,7 +31623,7 @@
       "description": "Тканина - шифон.",
       "photo": "photos/DR139.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOaGsRHv98eyHylEtkKYUE3cL6EsdWAALHL2sb_TOISFV_b7F4AjWeAQADAgADeQADPQQ",
-      "total_stock": 14,
+      "total_stock": 13,
       "sizes": [
         {
           "size": "140",
@@ -31649,7 +31649,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 900.0
         },
@@ -31674,12 +31674,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-03 09:58:56.846246",
       "description": "Тканина - шифон.",
       "photo": "photos/DR140.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOaWsRHwABD770TCsDF-xt30Lav7KCWgACyC9rG_0ziEjX_kEroSvjrAEAAwIAA3kAAz0E",
-      "total_stock": 10,
+      "total_stock": 9,
       "sizes": [
         {
           "size": "140",
@@ -31698,7 +31698,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 900.0
         },
