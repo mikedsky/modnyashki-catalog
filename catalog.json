@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 18:08:10",
+  "updated_at": "2026-12-10 18:27:55",
   "bot_username": "Clothesshopua_bot",
   "total_products": 718,
   "categories": [
@@ -2826,48 +2826,6 @@
           "stock": 1,
           "preorder_stock": -1,
           "price": 550.0
-        }
-      ]
-    },
-    {
-      "id": 63,
-      "article": "DR063",
-      "name": "Шикарна сукня для модниць!",
-      "category_id": 1,
-      "category_name": "Сукні",
-      "price": 960.0,
-      "max_price": 960.0,
-      "manual_discount": 0,
-      "is_new": 0,
-      "is_preorder": 0,
-      "preorder_eta": "",
-      "has_active_reserve": false,
-      "new_added_at": "2026-11-15 19:46:38",
-      "description": "Тканина - євросітка+підкладка з софту.\nКолір - айворі.\nЦіна: 960грн.\nЗаміри:\nРозміри: Повномірні!",
-      "photo": "photos/DR063.jpg",
-      "photo_file_id": "AgACAgIAAxkDAAIg8Gr8sE6nonuVrgTWXuobPlyhB4mBAAKEGWsbk-_oS8xycZR0cg9YAQADAgADdwADPQQ",
-      "total_stock": 1,
-      "sizes": [
-        {
-          "size": "134",
-          "color": "Повномірні!",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 960.0
-        },
-        {
-          "size": "140",
-          "color": "Повномірні!",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 960.0
-        },
-        {
-          "size": "146",
-          "color": "Повномірні!",
-          "stock": 1,
-          "preorder_stock": -1,
-          "price": 960.0
         }
       ]
     },
@@ -13969,7 +13927,7 @@
       "description": "Тканина — еластичний дайвінг на теплому м’якому хутрі,\nЦіна: 565 грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN148.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgF2r8V4t0u20gfZhyu60jX-jhzfgSAALJHmsbk-_gS3w7qx7toj3vAQADAgADeAADPQQ",
-      "total_stock": 26,
+      "total_stock": 25,
       "sizes": [
         {
           "size": "140",
@@ -13988,7 +13946,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 5,
+          "stock": 4,
           "preorder_stock": -1,
           "price": 610.0
         },
@@ -32009,6 +31967,62 @@
           "stock": 3,
           "preorder_stock": -1,
           "price": 900.0
+        }
+      ]
+    },
+    {
+      "id": 791,
+      "article": "DR145",
+      "name": "Неймовірно гарна сукня По спинці блискавка",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 800.0,
+      "max_price": 800.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-12-10 18:26:51",
+      "description": "Рукав зверху ліхтариком, манжет під резиночку.\nТканина- велюр з паєткою (не сиплеться, не відпадає)",
+      "photo": "photos/DR145.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJsDGsa0qw7mv-Vsdofe_944GZcxDf6AAJeKmsb_pXZSPEqzj1gn6DxAQADAgADeQADPQQ",
+      "total_stock": 10,
+      "sizes": [
+        {
+          "size": "134",
+          "color": "",
+          "stock": 2,
+          "preorder_stock": -1,
+          "price": 800.0
+        },
+        {
+          "size": "140",
+          "color": "",
+          "stock": 2,
+          "preorder_stock": -1,
+          "price": 800.0
+        },
+        {
+          "size": "146",
+          "color": "",
+          "stock": 2,
+          "preorder_stock": -1,
+          "price": 800.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 2,
+          "preorder_stock": -1,
+          "price": 800.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 2,
+          "preorder_stock": -1,
+          "price": 800.0
         }
       ]
     }
