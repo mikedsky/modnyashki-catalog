@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 19:40:35",
+  "updated_at": "2026-12-10 20:11:19",
   "bot_username": "Clothesshopua_bot",
   "total_products": 718,
   "categories": [
@@ -31030,12 +31030,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-01 11:33:28.474133",
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - рожева.",
       "photo": "photos/DR129.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJFOGsOfuIvAAGbtWFgjDbXJNiDhpmE2QAC3SVrGxmPeEi5eQ_11ec0yQEAAwIAA3gAAz0E",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "146",
@@ -31047,7 +31047,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 860.0
         },
