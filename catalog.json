@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 20:22:38",
+  "updated_at": "2026-12-11 20:53:23",
   "bot_username": "Clothesshopua_bot",
   "total_products": 719,
   "categories": [
@@ -30365,12 +30365,12 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-11-25 13:46:49",
       "description": "Тканина- атлас.\nКолір - шоколад.",
       "photo": "photos/DR125.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIx3WsGyoZVn7Q5n48nejFWnELCzgpEAAJ7HWsbAo05SNemphfIu-VPAQADAgADeQADPQQ",
-      "total_stock": 9,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "122",
@@ -30396,7 +30396,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 890.0
         }
@@ -30561,12 +30561,12 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-11-26 10:06:50",
       "description": "Тканина: сорочка - льон, манішка - костюмка барбі.\nКолір сорочки - топлене молоко.",
       "photo": "photos/GEN172.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI0OGsH6HOoTPq7TedSNNPVHDO_zlhGAAJXG2sbwF5BSKw-AmlGcnU0AQADAgADeQADPQQ",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "128",
@@ -30592,7 +30592,7 @@
         {
           "size": "146",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 800.0
         }
@@ -31681,12 +31681,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-03 10:06:28.694765",
       "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - шоколад.",
       "photo": "photos/DR144.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOnmsRIkYa67oKhvzBrBRajF-v2ct4AALdL2sb_TOISImUdWH9qBHIAQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "34(134)",
@@ -31698,7 +31698,7 @@
         {
           "size": "36(140)",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 870.0
         },
