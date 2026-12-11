@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-11 23:27:17",
+  "updated_at": "2026-12-11 23:58:07",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 718,
+  "total_products": 721,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 718
+      "count": 721
     },
     {
       "id": 1,
       "name": "Сукні",
       "emoji": "👗",
-      "count": 132
+      "count": 134
     },
     {
       "id": 2,
@@ -31,7 +31,7 @@
       "id": 4,
       "name": "Загальна наявність",
       "emoji": "✨",
-      "count": 166
+      "count": 167
     },
     {
       "id": 5,
@@ -4885,7 +4885,7 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-04 20:57:16.474577",
       "description": "Рукав - 3/4\nТканина - мереживо+євросітка+атлас.\nКолір-білий.\nРозміри: 122-134 Ціна: 870грн.\nРозміри: 140-152 Ціна: 900грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR113.jpg",
@@ -32044,6 +32044,160 @@
           "stock": 1,
           "preorder_stock": -1,
           "price": 750.0
+        }
+      ]
+    },
+    {
+      "id": 795,
+      "article": "GEN188",
+      "name": "Теплі брюки-кльош Полуприлягаючий силует та актуальний кльош від коліна.",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 750.0,
+      "max_price": 750.0,
+      "manual_discount": 0,
+      "is_new": 1,
+      "is_preorder": 0,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-12-11 23:55:16.608596",
+      "description": "Пояс на широкій резинці.\nТканина — трикотажний дайвінг на велюрі,",
+      "photo": "photos/GEN188.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJw3msccDELS6VpE7rxOKDx9r1r592lAAIaKGsbnKnhSFfARBqRI8GMAQADAgADeQADPQQ",
+      "total_stock": 5,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 750.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 750.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 750.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 750.0
+        },
+        {
+          "size": "170",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 750.0
+        }
+      ]
+    },
+    {
+      "id": 796,
+      "article": "DR146",
+      "name": "Шикарна сукня Florence",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 890.0,
+      "max_price": 890.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-12-11 23:53:38",
+      "description": "Тканина- атлас.\nКолір - бежевий.",
+      "photo": "photos/DR146.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJw6GsccMSFSJ392y_IZ88SRksRvtxjAAIhKGsbnKnhSFDp5yO9RoFJAQADAgADeAADPQQ",
+      "total_stock": 8,
+      "sizes": [
+        {
+          "size": "122",
+          "color": "",
+          "stock": 2,
+          "preorder_stock": -1,
+          "price": 890.0
+        },
+        {
+          "size": "128",
+          "color": "",
+          "stock": 2,
+          "preorder_stock": -1,
+          "price": 890.0
+        },
+        {
+          "size": "134",
+          "color": "",
+          "stock": 2,
+          "preorder_stock": -1,
+          "price": 890.0
+        },
+        {
+          "size": "140",
+          "color": "",
+          "stock": 2,
+          "preorder_stock": -1,
+          "price": 890.0
+        }
+      ]
+    },
+    {
+      "id": 797,
+      "article": "DR147",
+      "name": "Шикарна сукня Florence",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 890.0,
+      "max_price": 890.0,
+      "manual_discount": 0,
+      "is_new": 1,
+      "is_preorder": 0,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-12-11 23:58:01.489735",
+      "description": "Тканина- атлас.\nКолір - бургунді.",
+      "photo": "photos/DR147.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJw6WsccMU6NKv4WzRZPQEizm4Yg4USAAIiKGsbnKnhSHzQgV4lEs7ZAQADAgADeAADPQQ",
+      "total_stock": 10,
+      "sizes": [
+        {
+          "size": "122",
+          "color": "",
+          "stock": 2,
+          "preorder_stock": -1,
+          "price": 890.0
+        },
+        {
+          "size": "128",
+          "color": "",
+          "stock": 4,
+          "preorder_stock": -1,
+          "price": 890.0
+        },
+        {
+          "size": "134",
+          "color": "",
+          "stock": 2,
+          "preorder_stock": -1,
+          "price": 890.0
+        },
+        {
+          "size": "140",
+          "color": "",
+          "stock": 2,
+          "preorder_stock": -1,
+          "price": 890.0
         }
       ]
     }
