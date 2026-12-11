@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-11 12:41:18",
+  "updated_at": "2026-12-11 13:12:03",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 720,
+  "total_products": 719,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 720
+      "count": 719
     },
     {
       "id": 1,
       "name": "Сукні",
       "emoji": "👗",
-      "count": 134
+      "count": 133
     },
     {
       "id": 2,
@@ -30267,12 +30267,12 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-11-23 12:16:38",
       "description": "Тканина- атлас.",
       "photo": "photos/DR123.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItUWsEEmQ7fpXAoC_Ci_cwCq4yk5q2AAL0H2sbQsIgSIe_WH-phQLUAQADAgADeQADPQQ",
-      "total_stock": 11,
+      "total_stock": 10,
       "sizes": [
         {
           "size": "146",
@@ -30291,7 +30291,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 920.0
         },
@@ -31055,55 +31055,6 @@
           "size": "164",
           "color": "",
           "stock": 1,
-          "preorder_stock": -1,
-          "price": 860.0
-        }
-      ]
-    },
-    {
-      "id": 772,
-      "article": "DR131",
-      "name": "Сукня на запах",
-      "category_id": 1,
-      "category_name": "Сукні",
-      "price": 860.0,
-      "max_price": 860.0,
-      "manual_discount": 0,
-      "is_new": 1,
-      "is_preorder": 0,
-      "preorder_eta": "",
-      "has_active_reserve": true,
-      "new_added_at": "2026-12-01 11:32:16.342238",
-      "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - шоколад.",
-      "photo": "photos/DR131.jpg",
-      "photo_file_id": "AgACAgIAAxkDAAJGI2sOk0Dt6R13YVpSClxds-RoRzOPAAKZJmsbGY94SKsvNmWBxi1EAQADAgADeAADPQQ",
-      "total_stock": 0,
-      "sizes": [
-        {
-          "size": "146",
-          "color": "",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 860.0
-        },
-        {
-          "size": "152",
-          "color": "",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 860.0
-        },
-        {
-          "size": "158",
-          "color": "",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 860.0
-        },
-        {
-          "size": "164",
-          "color": "",
-          "stock": 0,
           "preorder_stock": -1,
           "price": 860.0
         }
