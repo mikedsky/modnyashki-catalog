@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-11 22:56:30",
+  "updated_at": "2026-12-11 23:17:04",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 719,
+  "total_products": 718,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 719
+      "count": 718
     },
     {
       "id": 1,
       "name": "Сукні",
       "emoji": "👗",
-      "count": 133
+      "count": 132
     },
     {
       "id": 2,
@@ -25,13 +25,13 @@
       "id": 3,
       "name": "Верхній одяг",
       "emoji": "🧥",
-      "count": 35
+      "count": 34
     },
     {
       "id": 4,
       "name": "Загальна наявність",
       "emoji": "✨",
-      "count": 165
+      "count": 166
     },
     {
       "id": 5,
@@ -6963,48 +6963,6 @@
           "stock": 1,
           "preorder_stock": -1,
           "price": 1700.0
-        }
-      ]
-    },
-    {
-      "id": 171,
-      "article": "OUT030",
-      "name": "Стильна куртка-пуховик",
-      "category_id": 3,
-      "category_name": "Верхній одяг",
-      "price": 1500.0,
-      "max_price": 1500.0,
-      "manual_discount": 0,
-      "is_new": 0,
-      "is_preorder": 0,
-      "preorder_eta": "",
-      "has_active_reserve": false,
-      "new_added_at": "2026-11-15 19:46:40",
-      "description": "Застібається на блискавку. Є дві кишені.\nКапюшон незйомний.\nТканина: плащівка, наповнювач - екопух.\nКолір - шоколад.\nЦіна: 1500грн.\nЗаміри:\nРозміри в наявності:",
-      "photo": "photos/OUT030.jpg",
-      "photo_file_id": "AgACAgIAAxkDAAIhSGr8sem0Wlfv8HIIurzDXlhyMUS0AALgGWsbk-_oS1xbbnPcVUNCAQADAgADeQADPQQ",
-      "total_stock": 1,
-      "sizes": [
-        {
-          "size": "152",
-          "color": "",
-          "stock": 1,
-          "preorder_stock": -1,
-          "price": 1500.0
-        },
-        {
-          "size": "158",
-          "color": "",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 1500.0
-        },
-        {
-          "size": "164",
-          "color": "",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 1500.0
         }
       ]
     },
@@ -29605,6 +29563,55 @@
       ]
     },
     {
+      "id": 737,
+      "article": "GEN161",
+      "name": "Стильні та теплі штани на затяжках.",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 680.0,
+      "max_price": 680.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-18 12:28:46",
+      "description": "Пояс на резинці. Є кишені.\nПояс та низ штанів на кулісці.\nТканина - турецька тринитка на флісі.\nЦіна: 670грн.\nЗаміри:\nРозміри в наявності:",
+      "photo": "photos/GEN161.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAIihWr9kr24-ocuuiyLV08wtlJBmqExAAIgG2sbTAfoSxLcgCFfaTqCAQADAgADeQADPQQ",
+      "total_stock": 15,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 0,
+          "preorder_stock": -1,
+          "price": 680.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 5,
+          "preorder_stock": -1,
+          "price": 680.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 5,
+          "preorder_stock": -1,
+          "price": 680.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 5,
+          "preorder_stock": -1,
+          "price": 680.0
+        }
+      ]
+    },
+    {
       "id": 739,
       "article": "GEN163",
       "name": "Стильний костюм Корсет Худі на замочку з капюшоном Низ худі та манжети — з якісної рібани. Штани знизу на затяжці, є бічні кишені.",
@@ -30446,55 +30453,6 @@
           "size": "140",
           "color": "",
           "stock": 3,
-          "preorder_stock": -1,
-          "price": 890.0
-        }
-      ]
-    },
-    {
-      "id": 759,
-      "article": "DR127",
-      "name": "Шикарна сукня Florence",
-      "category_id": 1,
-      "category_name": "Сукні",
-      "price": 890.0,
-      "max_price": 890.0,
-      "manual_discount": 0,
-      "is_new": 0,
-      "is_preorder": 0,
-      "preorder_eta": "",
-      "has_active_reserve": false,
-      "new_added_at": "2026-11-25 13:46:49",
-      "description": "Тканина- атлас.\nКолір - бургунді.",
-      "photo": "photos/DR127.jpg",
-      "photo_file_id": "AgACAgIAAxkDAAIx32sGyohG4-3AmMP_SmNTT5PzaipKAAJ9HWsbAo05SIOCInxvE22yAQADAgADeQADPQQ",
-      "total_stock": 2,
-      "sizes": [
-        {
-          "size": "122",
-          "color": "",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 890.0
-        },
-        {
-          "size": "128",
-          "color": "",
-          "stock": 2,
-          "preorder_stock": -1,
-          "price": 890.0
-        },
-        {
-          "size": "134",
-          "color": "",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 890.0
-        },
-        {
-          "size": "140",
-          "color": "",
-          "stock": 0,
           "preorder_stock": -1,
           "price": 890.0
         }
