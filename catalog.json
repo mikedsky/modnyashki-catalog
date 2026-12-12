@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 22:10:18",
+  "updated_at": "2026-12-12 22:41:12",
   "bot_username": "Clothesshopua_bot",
   "total_products": 722,
   "categories": [
@@ -30078,12 +30078,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-04 20:42:15.655739",
       "description": "Тканина - тринитка на флісі.",
       "photo": "photos/GEN170.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIsJWsC3kKlPMb_DKMNaJyUiNXKr_bVAAJtH2sbCUsRSBJms4YESse_AQADAgADeQADPQQ",
-      "total_stock": 11,
+      "total_stock": 12,
       "sizes": [
         {
           "size": "146",
@@ -30109,7 +30109,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 1400.0
         }
@@ -31177,7 +31177,7 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-01 11:29:08",
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна.",
       "photo": "photos/DR135.jpg",
@@ -32003,12 +32003,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-10 22:24:24.725252",
       "description": "Застібається знизу на кнопки.\nТканина -турецький стрейч кулір + стрейч гіпюр.",
       "photo": "photos/GEN186.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJswWsbCWKAcmF-zEQ7SYdv6bvAXH-5AAI0LGsb_pXZSJDnaTRmJkbBAQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "140",
@@ -32027,7 +32027,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 600.0
         },
