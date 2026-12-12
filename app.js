@@ -429,7 +429,9 @@ function openModal(prod) {
       const spSuffix = showPerSizePrice && sp > 0 ? ` — <b>${sp} грн</b>` : "";
       item.className = `size-item-card ${isOut && !isPreSize ? "out" : ""}`;
       let badgeLabel = `${s.stock} шт.`;
-      if (isPreSize) {
+      if (!isOut && modalIsPreorder && preSt > 0) {
+        badgeLabel = `${s.stock} шт. • ✈️ +${preSt} у дорозі`;
+      } else if (isPreSize) {
         badgeLabel = preSt > 0 ? `✈️ В дорозі: ${preSt} шт.` : "✈️ Під замовлення";
       } else if (isOut) {
         badgeLabel = preSt === 0 && modalIsPreorder ? "Ліміт вичерпано" : "Немає";
