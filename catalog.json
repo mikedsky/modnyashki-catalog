@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 21:08:17",
+  "updated_at": "2026-12-12 21:39:08",
   "bot_username": "Clothesshopua_bot",
   "total_products": 722,
   "categories": [
@@ -30083,7 +30083,7 @@
       "description": "Тканина - тринитка на флісі.",
       "photo": "photos/GEN170.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIsJWsC3kKlPMb_DKMNaJyUiNXKr_bVAAJtH2sbCUsRSBJms4YESse_AQADAgADeQADPQQ",
-      "total_stock": 10,
+      "total_stock": 11,
       "sizes": [
         {
           "size": "146",
@@ -30102,7 +30102,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 1400.0
         },
@@ -30132,7 +30132,7 @@
       "description": "Тканина- атлас.",
       "photo": "photos/DR120.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItTmsEEmKKCiB6RQX6AdYBAAEkhYLYjQAC8R9rG0LCIEi5AAHLlTy7sp4BAAMCAAN5AAM9BA",
-      "total_stock": 9,
+      "total_stock": 10,
       "sizes": [
         {
           "size": "146",
@@ -30151,7 +30151,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 5,
+          "stock": 6,
           "preorder_stock": -1,
           "price": 920.0
         },
@@ -32008,7 +32008,7 @@
       "description": "Застібається знизу на кнопки.\nТканина -турецький стрейч кулір + стрейч гіпюр.",
       "photo": "photos/GEN186.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJswWsbCWKAcmF-zEQ7SYdv6bvAXH-5AAI0LGsb_pXZSJDnaTRmJkbBAQADAgADeQADPQQ",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "140",
@@ -32027,7 +32027,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 600.0
         },
@@ -32171,12 +32171,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-11 23:58:51.107606",
       "description": "Тканина- атлас.\nКолір - бежевий.",
       "photo": "photos/DR146.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJw6GsccMSFSJ392y_IZ88SRksRvtxjAAIhKGsbnKnhSFDp5yO9RoFJAQADAgADeAADPQQ",
-      "total_stock": 7,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "122",
@@ -32202,7 +32202,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 1,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 890.0
         }
