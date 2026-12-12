@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 20:37:27",
+  "updated_at": "2026-12-12 21:08:17",
   "bot_username": "Clothesshopua_bot",
   "total_products": 722,
   "categories": [
@@ -31639,12 +31639,12 @@
       "is_new": 1,
       "is_preorder": 1,
       "preorder_eta": "16.12",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-03 10:06:14.505053",
       "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - чорний.",
       "photo": "photos/DR143.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOnWsRIkWUEKM06usqB30eJUccDiLVAALcL2sb_TOISLU-zQ70-pmBAQADAgADeQADPQQ",
-      "total_stock": 8,
+      "total_stock": 7,
       "sizes": [
         {
           "size": "34(134)",
@@ -31677,7 +31677,7 @@
         {
           "size": "42(158)",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 870.0
         }
@@ -32008,7 +32008,7 @@
       "description": "Застібається знизу на кнопки.\nТканина -турецький стрейч кулір + стрейч гіпюр.",
       "photo": "photos/GEN186.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJswWsbCWKAcmF-zEQ7SYdv6bvAXH-5AAI0LGsb_pXZSJDnaTRmJkbBAQADAgADeQADPQQ",
-      "total_stock": 1,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "140",
@@ -32027,7 +32027,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 0,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 600.0
         },
@@ -32059,12 +32059,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-10 22:24:58.858636",
       "description": "Пояс по спинці на резинці.\nТканина - трикотаж кашемір зі стразами.\nКолір - сірий.",
       "photo": "photos/GEN187.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJswmsbCWMkVvtkmDyRBj2t1Pyg9ZMIAAI1LGsb_pXZSE58g7rO0cDtAQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "140",
@@ -32097,7 +32097,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 750.0
         }
