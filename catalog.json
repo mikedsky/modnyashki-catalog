@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 18:25:11",
+  "updated_at": "2026-12-12 18:55:55",
   "bot_username": "Clothesshopua_bot",
   "total_products": 722,
   "categories": [
@@ -12779,7 +12779,7 @@
       "description": "Застібається на блискавку до грудей..\nТканина - флісовий трикотаж пума.\nЦіна: 610грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN125.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgAAFq_Fd1AUCWXy80iDT7irhtzBkWBwACsh5rG5Pv4EvjToqrwr6cBQEAAwIAA3kAAz0E",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "152",
@@ -12791,7 +12791,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 610.0
         },
@@ -30083,7 +30083,7 @@
       "description": "Тканина - тринитка на флісі.",
       "photo": "photos/GEN170.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIsJWsC3kKlPMb_DKMNaJyUiNXKr_bVAAJtH2sbCUsRSBJms4YESse_AQADAgADeQADPQQ",
-      "total_stock": 12,
+      "total_stock": 10,
       "sizes": [
         {
           "size": "146",
@@ -30095,7 +30095,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 4,
+          "stock": 3,
           "preorder_stock": -1,
           "price": 1400.0
         },
@@ -30109,7 +30109,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 1400.0
         }
@@ -31700,7 +31700,7 @@
       "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - шоколад.",
       "photo": "photos/DR144.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOnmsRIkYa67oKhvzBrBRajF-v2ct4AALdL2sb_TOISImUdWH9qBHIAQADAgADeQADPQQ",
-      "total_stock": 7,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "34(134)",
@@ -31733,7 +31733,7 @@
         {
           "size": "42(158)",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 870.0
         }
@@ -31952,7 +31952,7 @@
       "description": "Застібається знизу на кнопки.\nТканина -турецький стрейч кулір + стрейч гіпюр.",
       "photo": "photos/GEN185.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJswGsbCWG-totCpAeixG47iQaRoDYXAAIzLGsb_pXZSBT0udR5vz8GAQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "140",
@@ -31985,7 +31985,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 600.0
         }
@@ -32008,12 +32008,12 @@
       "description": "Застібається знизу на кнопки.\nТканина -турецький стрейч кулір + стрейч гіпюр.",
       "photo": "photos/GEN186.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJswWsbCWKAcmF-zEQ7SYdv6bvAXH-5AAI0LGsb_pXZSJDnaTRmJkbBAQADAgADeQADPQQ",
-      "total_stock": 3,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "140",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 600.0
         },
@@ -32041,7 +32041,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 600.0
         }
