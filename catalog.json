@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 09:41:51",
+  "updated_at": "2026-12-12 10:12:29",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -30372,12 +30372,12 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-11-25 13:46:49",
       "description": "Тканина- атлас.\nКолір - шоколад.",
       "photo": "photos/DR125.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIx3WsGyoZVn7Q5n48nejFWnELCzgpEAAJ7HWsbAo05SNemphfIu-VPAQADAgADeQADPQQ",
-      "total_stock": 8,
+      "total_stock": 9,
       "sizes": [
         {
           "size": "122",
@@ -30403,7 +30403,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 890.0
         }
@@ -30519,12 +30519,12 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-11-26 10:06:50",
       "description": "Тканина: сорочка - льон, манішка - костюмка барбі.\nКолір сорочки - топлене молоко.",
       "photo": "photos/GEN172.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI0OGsH6HOoTPq7TedSNNPVHDO_zlhGAAJXG2sbwF5BSKw-AmlGcnU0AQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "128",
@@ -30550,7 +30550,7 @@
         {
           "size": "146",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 800.0
         }
