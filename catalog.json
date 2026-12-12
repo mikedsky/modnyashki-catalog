@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 13:17:07",
+  "updated_at": "2026-12-12 13:47:58",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -29929,7 +29929,7 @@
       "description": "Рукав з вирізом для пальчику.\nТканина - верх - трикотаж Алекс, низ - костюмка.\nКолір - шоколад і чорний.",
       "photo": "photos/DR119.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIonGsAAbjzh0AnIzB7aN_gv6rIoJCeGwACPCVrG9AtCEjq5wdrEKYPVQEAAwIAA3kAAz0E",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "32(128)",
@@ -29948,7 +29948,7 @@
         {
           "size": "36(140)",
           "color": "Чорний",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 870.0
         },
@@ -31485,12 +31485,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-03 09:58:56.846246",
       "description": "Тканина - шифон.",
       "photo": "photos/DR140.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOaWsRHwABD770TCsDF-xt30Lav7KCWgACyC9rG_0ziEjX_kEroSvjrAEAAwIAA3kAAz0E",
-      "total_stock": 10,
+      "total_stock": 9,
       "sizes": [
         {
           "size": "140",
@@ -31523,7 +31523,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 900.0
         }
