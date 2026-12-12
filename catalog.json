@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 08:09:52",
+  "updated_at": "2026-12-12 08:40:32",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -31639,17 +31639,17 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-03 10:06:28.694765",
       "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - шоколад.",
       "photo": "photos/DR144.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOnmsRIkYa67oKhvzBrBRajF-v2ct4AALdL2sb_TOISImUdWH9qBHIAQADAgADeQADPQQ",
-      "total_stock": 1,
+      "total_stock": 0,
       "sizes": [
         {
           "size": "34(134)",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 870.0
         },
