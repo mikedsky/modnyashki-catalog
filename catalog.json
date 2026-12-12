@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 14:18:42",
+  "updated_at": "2026-12-12 14:49:27",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -30078,12 +30078,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-04 20:42:15.655739",
       "description": "Тканина - тринитка на флісі.",
       "photo": "photos/GEN170.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIsJWsC3kKlPMb_DKMNaJyUiNXKr_bVAAJtH2sbCUsRSBJms4YESse_AQADAgADeQADPQQ",
-      "total_stock": 12,
+      "total_stock": 13,
       "sizes": [
         {
           "size": "146",
@@ -30102,7 +30102,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 1400.0
         },
@@ -30132,7 +30132,7 @@
       "description": "Тканина- атлас.",
       "photo": "photos/DR120.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItTmsEEmKKCiB6RQX6AdYBAAEkhYLYjQAC8R9rG0LCIEi5AAHLlTy7sp4BAAMCAAN5AAM9BA",
-      "total_stock": 13,
+      "total_stock": 12,
       "sizes": [
         {
           "size": "146",
@@ -30144,7 +30144,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 920.0
         },
