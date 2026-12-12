@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 22:41:12",
+  "updated_at": "2026-12-12 23:12:03",
   "bot_username": "Clothesshopua_bot",
   "total_products": 722,
   "categories": [
@@ -20031,7 +20031,7 @@
       "description": "Пояск в комплекті.\nТканина- королівський велюр, м'який та ніжний.\nКолір - молочний.\nЦіна: 650 грн.-200=450грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DRD067.jpg",
       "photo_file_id": "AgACAgIAAxkDAAINqGrIsGQRIGTmvYpwAt1a2Wflux47AAL4H2sb9i5ISjlmhWaeOH5GAQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "140",
@@ -20043,7 +20043,7 @@
         {
           "size": "146",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 450.0
         }
@@ -30127,12 +30127,12 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-11-23 12:16:38",
       "description": "Тканина- атлас.",
       "photo": "photos/DR120.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItTmsEEmKKCiB6RQX6AdYBAAEkhYLYjQAC8R9rG0LCIEi5AAHLlTy7sp4BAAMCAAN5AAM9BA",
-      "total_stock": 9,
+      "total_stock": 10,
       "sizes": [
         {
           "size": "146",
@@ -30144,7 +30144,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 1,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 920.0
         },
@@ -32003,7 +32003,7 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-10 22:24:24.725252",
       "description": "Застібається знизу на кнопки.\nТканина -турецький стрейч кулір + стрейч гіпюр.",
       "photo": "photos/GEN186.jpg",
