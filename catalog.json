@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 21:39:08",
+  "updated_at": "2026-12-12 22:10:18",
   "bot_username": "Clothesshopua_bot",
   "total_products": 722,
   "categories": [
@@ -30132,7 +30132,7 @@
       "description": "Тканина- атлас.",
       "photo": "photos/DR120.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItTmsEEmKKCiB6RQX6AdYBAAEkhYLYjQAC8R9rG0LCIEi5AAHLlTy7sp4BAAMCAAN5AAM9BA",
-      "total_stock": 10,
+      "total_stock": 9,
       "sizes": [
         {
           "size": "146",
@@ -30151,7 +30151,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 6,
+          "stock": 5,
           "preorder_stock": -1,
           "price": 920.0
         },
@@ -31947,7 +31947,7 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-10 22:24:07.866906",
       "description": "Застібається знизу на кнопки.\nТканина -турецький стрейч кулір + стрейч гіпюр.",
       "photo": "photos/GEN185.jpg",
@@ -32003,7 +32003,7 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-10 22:24:24.725252",
       "description": "Застібається знизу на кнопки.\nТканина -турецький стрейч кулір + стрейч гіпюр.",
       "photo": "photos/GEN186.jpg",
