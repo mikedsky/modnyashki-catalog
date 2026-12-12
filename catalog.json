@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 12:15:36",
+  "updated_at": "2026-12-12 12:46:21",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -13829,7 +13829,7 @@
       "description": "Тканина - щільна, еластична, на м’якому теплому хутрі — чудово тягнеться,\nЦіна: 545 грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN147.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgFmr8V4vVzfgZxk0TwKRgu41hop9hAALIHmsbk-_gS6qweoG8xnybAQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "140",
@@ -13841,7 +13841,7 @@
         {
           "size": "146",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 545.0
         },
@@ -31639,17 +31639,17 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-03 10:06:28.694765",
       "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - шоколад.",
       "photo": "photos/DR144.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOnmsRIkYa67oKhvzBrBRajF-v2ct4AALdL2sb_TOISImUdWH9qBHIAQADAgADeQADPQQ",
-      "total_stock": 0,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "34(134)",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 870.0
         },
