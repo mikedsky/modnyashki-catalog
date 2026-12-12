@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 17:58:45",
+  "updated_at": "2026-12-12 17:59:08",
   "bot_username": "Clothesshopua_bot",
   "total_products": 722,
   "categories": [
@@ -24854,7 +24854,7 @@
       "description": "Застібається на гудзик та блискавку.\nТканина - джинс зі стрейчем на байці. Колір - графіт.\nЦіна 560 грн.-130=430грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/WNTD025.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIOJ2rIsjxUS2Xvr106RQRuMcYejpNiAAKAIGsb9i5ISqQmwFcXyOblAQADAgADeQADPQQ",
-      "total_stock": 1,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "21 (134)",
@@ -24866,7 +24866,7 @@
         {
           "size": "22 (140)",
           "color": "",
-          "stock": 1,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 430.0
         }
@@ -31694,7 +31694,7 @@
       "manual_discount": 0,
       "is_new": 0,
       "is_preorder": 1,
-      "preorder_eta": "",
+      "preorder_eta": "14.12",
       "has_active_reserve": false,
       "new_added_at": "2026-12-03 10:03:44",
       "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - шоколад.",
