@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 13:47:58",
+  "updated_at": "2026-12-12 14:18:42",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -24849,12 +24849,12 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-11-15 19:46:49",
       "description": "Застібається на гудзик та блискавку.\nТканина - джинс зі стрейчем на байці. Колір - графіт.\nЦіна 560 грн.-130=430грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/WNTD025.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIOJ2rIsjxUS2Xvr106RQRuMcYejpNiAAKAIGsb9i5ISqQmwFcXyOblAQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "21 (134)",
@@ -24866,7 +24866,7 @@
         {
           "size": "22 (140)",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 430.0
         }
