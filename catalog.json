@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 19:59:52",
+  "updated_at": "2026-12-12 20:37:27",
   "bot_username": "Clothesshopua_bot",
   "total_products": 722,
   "categories": [
@@ -3672,7 +3672,7 @@
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - марсал.\nЦіна: 840грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR083.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhBGr8sGEOckHrr1jxpWOtg6Ch1t9bAAKYGWsbk-_oS5sP7fCwqCG4AQADAgADeAADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "146",
@@ -3684,7 +3684,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 860.0
         },
@@ -4885,12 +4885,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-04 20:57:16.474577",
       "description": "Рукав - 3/4\nТканина - мереживо+євросітка+атлас.\nКолір-білий.\nРозміри: 122-134 Ціна: 870грн.\nРозміри: 140-152 Ціна: 900грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR113.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhImr8sH2O73OXfPghi_9Jj_xTBXvpAAK2GWsbk-_oS5weeF8hrOEgAQADAgADeQADPQQ",
-      "total_stock": 7,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "128",
@@ -4930,7 +4930,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 900.0
         }
@@ -30132,7 +30132,7 @@
       "description": "Тканина- атлас.",
       "photo": "photos/DR120.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItTmsEEmKKCiB6RQX6AdYBAAEkhYLYjQAC8R9rG0LCIEi5AAHLlTy7sp4BAAMCAAN5AAM9BA",
-      "total_stock": 11,
+      "total_stock": 9,
       "sizes": [
         {
           "size": "146",
@@ -30151,14 +30151,14 @@
         {
           "size": "158",
           "color": "",
-          "stock": 6,
+          "stock": 5,
           "preorder_stock": -1,
           "price": 920.0
         },
         {
           "size": "164",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 920.0
         }
@@ -31280,7 +31280,7 @@
       "description": "Тканина - фланель+фатін, бант - атлас.",
       "photo": "photos/DR137.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJGeGsOlyphEtGOA6UnD3XPSofTz9yiAALIJmsbGY94SDenSm-ULwHjAQADAgADeQADPQQ",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "116",
@@ -31299,7 +31299,7 @@
         {
           "size": "128",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 800.0
         }
@@ -31639,7 +31639,7 @@
       "is_new": 1,
       "is_preorder": 1,
       "preorder_eta": "16.12",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-03 10:06:14.505053",
       "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - чорний.",
       "photo": "photos/DR143.jpg",
