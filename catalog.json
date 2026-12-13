@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 11:57:59",
+  "updated_at": "2026-12-13 12:07:36",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -31245,7 +31245,7 @@
       "description": "Тканина - фланель+фатін, бант - атлас.",
       "photo": "photos/DR137.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJGeGsOlyphEtGOA6UnD3XPSofTz9yiAALIJmsbGY94SDenSm-ULwHjAQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "116",
@@ -31257,7 +31257,7 @@
         {
           "size": "122",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 800.0
         },
@@ -32031,12 +32031,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-10 22:24:58.858636",
       "description": "Пояс по спинці на резинці.\nТканина - трикотаж кашемір зі стразами.\nКолір - сірий.",
       "photo": "photos/GEN187.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJswmsbCWMkVvtkmDyRBj2t1Pyg9ZMIAAI1LGsb_pXZSE58g7rO0cDtAQADAgADeQADPQQ",
-      "total_stock": 3,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "140",
@@ -32069,7 +32069,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 750.0
         }
