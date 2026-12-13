@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 11:52:59",
+  "updated_at": "2026-12-13 11:53:49",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -31986,28 +31986,35 @@
           "size": "146",
           "color": "",
           "stock": 1,
-          "preorder_stock": -1,
+          "preorder_stock": 1,
           "price": 600.0
         },
         {
           "size": "152",
           "color": "",
           "stock": 0,
-          "preorder_stock": -1,
+          "preorder_stock": 1,
           "price": 600.0
         },
         {
           "size": "158",
           "color": "",
           "stock": 0,
-          "preorder_stock": -1,
+          "preorder_stock": 1,
           "price": 600.0
         },
         {
           "size": "164",
           "color": "",
           "stock": 0,
-          "preorder_stock": -1,
+          "preorder_stock": 1,
+          "price": 600.0
+        },
+        {
+          "size": "14",
+          "color": "",
+          "stock": 0,
+          "preorder_stock": 1,
           "price": 600.0
         }
       ]
