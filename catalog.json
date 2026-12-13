@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 22:18:12",
+  "updated_at": "2026-12-13 22:49:00",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -32141,7 +32141,7 @@
       "description": "Тканина- атлас.\nКолір - бежевий.",
       "photo": "photos/DR146.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJw6GsccMSFSJ392y_IZ88SRksRvtxjAAIhKGsbnKnhSFDp5yO9RoFJAQADAgADeAADPQQ",
-      "total_stock": 8,
+      "total_stock": 7,
       "sizes": [
         {
           "size": "122",
@@ -32160,7 +32160,7 @@
         {
           "size": "134",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 890.0
         },
