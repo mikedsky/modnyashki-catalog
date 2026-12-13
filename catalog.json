@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 20:13:15",
+  "updated_at": "2026-12-13 20:28:22",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -30391,7 +30391,7 @@
       "description": "Тканина- атлас.\nКолір - молочний.",
       "photo": "photos/DR126.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIx3msGyofy0Tgt4kLmwk3rgK62k1_8AAJ8HWsbAo05SJ44Val7Ew7MAQADAgADeQADPQQ",
-      "total_stock": 10,
+      "total_stock": 9,
       "sizes": [
         {
           "size": "122",
@@ -30417,7 +30417,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 890.0
         }
