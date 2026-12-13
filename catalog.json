@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 18:42:05",
+  "updated_at": "2026-12-13 19:07:01",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -11570,12 +11570,12 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-11-15 19:46:43",
       "description": "Пояс на широкій резинці, діюча шнурівка, є кишені.\nТканина - турецька двонитка пеньє.\nЦіна: 650грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN095.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIf4mr8V1npebKhPlbAJlJR3Ex2jAmJAAKUHmsbk-_gS7EsNYkAAXvNPgEAAwIAA3kAAz0E",
-      "total_stock": 2,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "152",
@@ -11587,7 +11587,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 650.0
         },
@@ -31643,7 +31643,7 @@
           "size": "42(158)",
           "color": "",
           "stock": 0,
-          "preorder_stock": -1,
+          "preorder_stock": 0,
           "price": 870.0
         }
       ]
