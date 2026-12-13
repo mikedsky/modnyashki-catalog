@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 19:31:30",
+  "updated_at": "2026-12-13 20:13:15",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -31604,7 +31604,7 @@
       "is_new": 1,
       "is_preorder": 1,
       "preorder_eta": "16.12",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-03 10:06:14.505053",
       "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - чорний.",
       "photo": "photos/DR143.jpg",
@@ -31660,7 +31660,7 @@
       "is_new": 0,
       "is_preorder": 1,
       "preorder_eta": "14.12",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-03 10:03:44",
       "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - шоколад.",
       "photo": "photos/DR144.jpg",
@@ -31678,7 +31678,7 @@
           "size": "36(140)",
           "color": "",
           "stock": 0,
-          "preorder_stock": 1,
+          "preorder_stock": 2,
           "price": 870.0
         },
         {
