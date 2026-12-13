@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 18:11:17",
+  "updated_at": "2026-12-13 18:42:05",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -7153,7 +7153,7 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-11-15 19:46:40",
       "description": "Застібається на блискавку. Є дві кишені.\nПояс стягується шнурікою. Капюшон незйомний, стягується шнурівкою.\nТканина: плащівка, наповнювач - еко пух.\nКолір - молочний.\nЦіна: 1700грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/OUT035.jpg",
