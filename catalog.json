@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 11:50:06",
+  "updated_at": "2026-12-13 11:50:19",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -1320,8 +1320,8 @@
       "max_price": 630.0,
       "manual_discount": 0,
       "is_new": 0,
-      "is_preorder": 1,
-      "preorder_eta": "18.12",
+      "is_preorder": 0,
+      "preorder_eta": "",
       "has_active_reserve": false,
       "new_added_at": "2026-11-15 19:46:37",
       "description": "Тканина - королівський атлас, євросітка.\nколір - ЗЕЛЕНИЙ.\nРозміри 122-134 Ціна - 630грн.\nЗаміри:\nРозміри в наявності:",
@@ -1333,21 +1333,21 @@
           "size": "122",
           "color": "",
           "stock": 1,
-          "preorder_stock": 0,
+          "preorder_stock": -1,
           "price": 630.0
         },
         {
           "size": "128",
           "color": "",
           "stock": 0,
-          "preorder_stock": 0,
+          "preorder_stock": -1,
           "price": 630.0
         },
         {
           "size": "134",
           "color": "",
           "stock": 0,
-          "preorder_stock": 0,
+          "preorder_stock": -1,
           "price": 630.0
         }
       ]
