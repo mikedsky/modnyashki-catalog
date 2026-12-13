@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 11:50:19",
+  "updated_at": "2026-12-13 11:52:59",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -31966,7 +31966,7 @@
       "max_price": 600.0,
       "manual_discount": 0,
       "is_new": 1,
-      "is_preorder": 0,
+      "is_preorder": 1,
       "preorder_eta": "",
       "has_active_reserve": false,
       "new_added_at": "2026-12-10 22:24:24.725252",
