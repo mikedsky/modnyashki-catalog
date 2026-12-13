@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 11:57:50",
+  "updated_at": "2026-12-13 11:57:59",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -31979,7 +31979,7 @@
           "size": "140",
           "color": "",
           "stock": 0,
-          "preorder_stock": -1,
+          "preorder_stock": 1,
           "price": 600.0
         },
         {
