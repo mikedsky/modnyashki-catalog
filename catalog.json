@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 14:28:45",
+  "updated_at": "2026-12-13 14:59:30",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -11570,12 +11570,12 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-11-15 19:46:43",
       "description": "Пояс на широкій резинці, діюча шнурівка, є кишені.\nТканина - турецька двонитка пеньє.\nЦіна: 650грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN095.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIf4mr8V1npebKhPlbAJlJR3Ex2jAmJAAKUHmsbk-_gS7EsNYkAAXvNPgEAAwIAA3kAAz0E",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "152",
@@ -11587,7 +11587,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 650.0
         },
@@ -31450,12 +31450,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-03 09:58:56.846246",
       "description": "Тканина - шифон.",
       "photo": "photos/DR140.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOaWsRHwABD770TCsDF-xt30Lav7KCWgACyC9rG_0ziEjX_kEroSvjrAEAAwIAA3kAAz0E",
-      "total_stock": 10,
+      "total_stock": 9,
       "sizes": [
         {
           "size": "140",
@@ -31474,7 +31474,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 900.0
         },
