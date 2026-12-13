@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 09:27:00",
+  "updated_at": "2026-12-13 09:40:23",
   "bot_username": "Clothesshopua_bot",
   "total_products": 722,
   "categories": [
@@ -111,17 +111,17 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-11-15 19:46:37",
       "description": "Тканина - костюмка барбі.\nКолір - МОЛОЧНИЙ.\nРозміри 128-146 Ціна 650грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR002.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgs2r8sBDk5c-c34FHNV9pYhXl1NqoAAJHGWsbk-_oS-pMbR2D558oAQADAgADeQADPQQ",
-      "total_stock": 1,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "128",
           "color": "",
-          "stock": 1,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 650.0
         },
@@ -31639,39 +31639,39 @@
       "is_new": 1,
       "is_preorder": 1,
       "preorder_eta": "16.12",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-03 10:06:14.505053",
       "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - чорний.",
       "photo": "photos/DR143.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOnWsRIkWUEKM06usqB30eJUccDiLVAALcL2sb_TOISLU-zQ70-pmBAQADAgADeQADPQQ",
-      "total_stock": 6,
+      "total_stock": 0,
       "sizes": [
         {
           "size": "34(134)",
           "color": "",
-          "stock": 1,
-          "preorder_stock": -1,
+          "stock": 0,
+          "preorder_stock": 2,
           "price": 870.0
         },
         {
           "size": "36(140)",
           "color": "",
-          "stock": 2,
-          "preorder_stock": -1,
+          "stock": 0,
+          "preorder_stock": 2,
           "price": 870.0
         },
         {
           "size": "38(146)",
           "color": "",
-          "stock": 1,
-          "preorder_stock": -1,
+          "stock": 0,
+          "preorder_stock": 1,
           "price": 870.0
         },
         {
           "size": "40(152)",
           "color": "",
-          "stock": 2,
-          "preorder_stock": -1,
+          "stock": 0,
+          "preorder_stock": 2,
           "price": 870.0
         },
         {
