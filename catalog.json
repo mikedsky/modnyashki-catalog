@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 16:38:40",
+  "updated_at": "2026-12-13 18:11:17",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -7153,12 +7153,12 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-11-15 19:46:40",
       "description": "Застібається на блискавку. Є дві кишені.\nПояс стягується шнурікою. Капюшон незйомний, стягується шнурівкою.\nТканина: плащівка, наповнювач - еко пух.\nКолір - молочний.\nЦіна: 1700грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/OUT035.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhTWr8se-AtxX6aaZgOazFW0aeBTDUAALlGWsbk-_oS6_id4IHtD28AQADAgADeQADPQQ",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "146",
@@ -7177,7 +7177,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 1700.0
         },
@@ -13880,12 +13880,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-06 21:42:51.830068",
       "description": "Тканина — еластичний дайвінг на теплому м’якому хутрі,\nЦіна: 565 грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN148.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgF2r8V4t0u20gfZhyu60jX-jhzfgSAALJHmsbk-_gS3w7qx7toj3vAQADAgADeAADPQQ",
-      "total_stock": 25,
+      "total_stock": 24,
       "sizes": [
         {
           "size": "140",
@@ -13904,7 +13904,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 4,
+          "stock": 3,
           "preorder_stock": -1,
           "price": 610.0
         },
@@ -30239,17 +30239,17 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-11-23 12:16:38",
       "description": "Тканина- атлас.",
       "photo": "photos/DR123.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItUWsEEmQ7fpXAoC_Ci_cwCq4yk5q2AAL0H2sbQsIgSIe_WH-phQLUAQADAgADeQADPQQ",
-      "total_stock": 9,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 920.0
         },
@@ -31142,12 +31142,12 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-01 11:29:08",
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна.",
       "photo": "photos/DR135.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJGJ2sOk0O006MJxSjvz4xqe2EHDiJuAAKdJmsbGY94SFsAASv1xtHgBAEAAwIAA3kAAz0E",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "146",
@@ -31166,7 +31166,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 1050.0
         },
