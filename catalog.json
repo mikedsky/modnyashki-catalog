@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 14:59:30",
+  "updated_at": "2026-12-13 15:36:59",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -32085,7 +32085,7 @@
       "description": "Пояс на широкій резинці.\nТканина — трикотажний дайвінг на велюрі,",
       "photo": "photos/GEN188.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJw3msccDELS6VpE7rxOKDx9r1r592lAAIaKGsbnKnhSFfARBqRI8GMAQADAgADeQADPQQ",
-      "total_stock": 5,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "146",
@@ -32111,7 +32111,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 750.0
         },
