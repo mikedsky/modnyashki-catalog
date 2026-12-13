@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-13 10:12:30",
+  "updated_at": "2026-12-13 10:50:04",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 722,
+  "total_products": 721,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 722
+      "count": 721
     },
     {
       "id": 1,
@@ -61,7 +61,7 @@
       "id": 9,
       "name": "Розпродаж зими",
       "emoji": "❄️",
-      "count": 49
+      "count": 48
     },
     {
       "id": 10,
@@ -83,17 +83,17 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-11-15 19:46:36",
       "description": "Тканина - костюмка барбі.\nЦіна 660грн.",
       "photo": "photos/DR001.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgsmr8sA8W5MJJ7_IjhVk8YxkRSXJWAAJGGWsbk-_oS4iK9SJdpOk3AQADAgADeQADPQQ",
-      "total_stock": 1,
+      "total_stock": 0,
       "sizes": [
         {
           "size": "Універсальний",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 660.0
         }
@@ -4372,12 +4372,12 @@
       "description": "Тканина - королівський атлас, євросітка.\nКолір - шоколад.\nРозміри 122-134 Ціна - 760грн.\nРозміри 140-146 Ціна - 780грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR103.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhGGr8sHKuxqblZRGepQwxtjuAyDkOAAKsGWsbk-_oSxTmJt6R8d8cAQADAgADdwADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 780.0
         },
@@ -24259,12 +24259,12 @@
       "description": "Виробник - Туреччина.\nЦіна: 560 грн.-100грн=460грн.\nЗаміри:",
       "photo": "photos/WNTD006.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIOFGrIscHhr1Zi7lCIm9nLvyj9jkTeAAJsIGsb9i5ISlXbWP8-nI2DAQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 460.0
         },
@@ -24294,47 +24294,12 @@
       "description": "Виробник - Туреччина.\nЦіна: 560 грн.-100грн.=460грн.\nЗаміри:",
       "photo": "photos/WNTD007.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIOFWrIscYp5fEf_voyXVx2Lw5ac__OAAJtIGsb9i5ISljO_5ogc377AQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "158",
           "color": "",
-          "stock": 1,
-          "preorder_stock": -1,
-          "price": 460.0
-        },
-        {
-          "size": "164",
-          "color": "",
-          "stock": 1,
-          "preorder_stock": -1,
-          "price": 460.0
-        }
-      ]
-    },
-    {
-      "id": 590,
-      "article": "WNTD008",
-      "name": "Стильний светрик для дівчат. М'який із горловиною.",
-      "category_id": 9,
-      "category_name": "Розпродаж зими",
-      "price": 460.0,
-      "max_price": 460.0,
-      "manual_discount": 18.0,
-      "is_new": 0,
-      "is_preorder": 0,
-      "preorder_eta": "",
-      "has_active_reserve": false,
-      "new_added_at": "2026-11-15 19:46:49",
-      "description": "Виробник - Туреччина.\nЦіна: 560 грн. - 100=460грн.\nЗаміри:",
-      "photo": "photos/WNTD008.jpg",
-      "photo_file_id": "AgACAgIAAxkDAAIOFmrIsdAcitupNc_8NvsfiaHdfiCOAAJuIGsb9i5ISm92uVd8v1n4AQADAgADeQADPQQ",
-      "total_stock": 2,
-      "sizes": [
-        {
-          "size": "158",
-          "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 460.0
         },
@@ -24854,7 +24819,7 @@
       "description": "Застібається на гудзик та блискавку.\nТканина - джинс зі стрейчем на байці. Колір - графіт.\nЦіна 560 грн.-130=430грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/WNTD025.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIOJ2rIsjxUS2Xvr106RQRuMcYejpNiAAKAIGsb9i5ISqQmwFcXyOblAQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "21 (134)",
@@ -24866,7 +24831,7 @@
         {
           "size": "22 (140)",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 430.0
         }
