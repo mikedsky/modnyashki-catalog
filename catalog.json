@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 12:07:36",
+  "updated_at": "2026-12-13 12:18:48",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -31604,7 +31604,7 @@
       "is_new": 1,
       "is_preorder": 1,
       "preorder_eta": "16.12",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-03 10:06:14.505053",
       "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - чорний.",
       "photo": "photos/DR143.jpg",
@@ -31629,7 +31629,7 @@
           "size": "38(146)",
           "color": "",
           "stock": 0,
-          "preorder_stock": 1,
+          "preorder_stock": 0,
           "price": 870.0
         },
         {
@@ -31951,7 +31951,7 @@
           "size": "164",
           "color": "",
           "stock": 0,
-          "preorder_stock": 2,
+          "preorder_stock": 1,
           "price": 600.0
         }
       ]
@@ -32009,13 +32009,6 @@
           "stock": 0,
           "preorder_stock": 1,
           "price": 600.0
-        },
-        {
-          "size": "14",
-          "color": "",
-          "stock": 0,
-          "preorder_stock": 0,
-          "price": 600.0
         }
       ]
     },
@@ -32036,7 +32029,7 @@
       "description": "Пояс по спинці на резинці.\nТканина - трикотаж кашемір зі стразами.\nКолір - сірий.",
       "photo": "photos/GEN187.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJswmsbCWMkVvtkmDyRBj2t1Pyg9ZMIAAI1LGsb_pXZSE58g7rO0cDtAQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "140",
@@ -32069,7 +32062,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 750.0
         }
