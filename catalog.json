@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 22:12:31",
+  "updated_at": "2026-12-14 22:35:31",
   "bot_username": "Clothesshopua_bot",
   "total_products": 720,
   "categories": [
@@ -4372,12 +4372,12 @@
       "description": "Тканина - королівський атлас, євросітка.\nКолір - шоколад.\nРозміри 122-134 Ціна - 760грн.\nРозміри 140-146 Ціна - 780грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR103.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhGGr8sHKuxqblZRGepQwxtjuAyDkOAAKsGWsbk-_oSxTmJt6R8d8cAQADAgADdwADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 780.0
         },
@@ -13824,12 +13824,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-06 21:42:51.830068",
       "description": "Тканина — еластичний дайвінг на теплому м’якому хутрі,\nЦіна: 565 грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN148.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgF2r8V4t0u20gfZhyu60jX-jhzfgSAALJHmsbk-_gS3w7qx7toj3vAQADAgADeAADPQQ",
-      "total_stock": 23,
+      "total_stock": 22,
       "sizes": [
         {
           "size": "140",
@@ -13855,7 +13855,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 610.0
         },
@@ -30587,7 +30587,7 @@
       "description": "Пояс на широкій резинці. Колір - чорний.\nТканина -турецька тринитка пеньє на байці.",
       "photo": "photos/GEN175.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI-XGsMZKBdvmCBKYs-AbDXiad0Bq1yAAJjJWsbFJthSNLO9HkG68qsAQADAgADeAADPQQ",
-      "total_stock": 36,
+      "total_stock": 35,
       "sizes": [
         {
           "size": "146",
@@ -30606,7 +30606,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 9,
+          "stock": 8,
           "preorder_stock": -1,
           "price": 620.0
         },
