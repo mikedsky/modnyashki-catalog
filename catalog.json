@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 11:42:36",
+  "updated_at": "2026-12-14 11:51:14",
   "bot_username": "Clothesshopua_bot",
   "total_products": 720,
   "categories": [
@@ -12989,12 +12989,12 @@
       "description": "Тканина - турецький велюр.\nЦіна: 850грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN131.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgBmr8V33KRwABO64MrBa5EbvQOFqaKQACuB5rG5Pv4Esyq-QaF37CfgEAAwIAA3kAAz0E",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "134",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 850.0
         },
@@ -30685,7 +30685,7 @@
       "description": "Пояс штанів на резинці. Знизу із затяжками. Є кишені.\nТканина - альпака.",
       "photo": "photos/GEN178.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI-nWsMZyDObSuH9p-D04kNnhRoZCwmAAJ1JWsbFJthSKGw3UcQh2KcAQADAgADdwADPQQ",
-      "total_stock": 0,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "146",
@@ -30704,7 +30704,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 1220.0
         },
@@ -31660,12 +31660,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-04 20:54:38.089254",
       "description": "Пояс штанів на резинці. Знизу із затяжками. Є кишені.\nТканина - альпака.",
       "photo": "photos/GEN181.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJWpWsTC9xr2PDKFk27Ylb-2Fc8BCt9AAJWIGsbRy2gSD-UuwABNW86ZQEAAwIAA3cAAz0E",
-      "total_stock": 7,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "146",
@@ -31684,7 +31684,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 1220.0
         },
