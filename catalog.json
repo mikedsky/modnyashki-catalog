@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 20:41:33",
+  "updated_at": "2026-12-14 20:43:16",
   "bot_username": "Clothesshopua_bot",
   "total_products": 720,
   "categories": [
@@ -3770,7 +3770,7 @@
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - молочний.\nЦіна: 840грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR085.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhBmr8sGJU52-G04whJ-9JQ7qAlDCYAAKaGWsbk-_oS7MrnOe4TjQlAQADAgADeAADPQQ",
-      "total_stock": 6,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "140",
@@ -3789,7 +3789,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 840.0
         },
