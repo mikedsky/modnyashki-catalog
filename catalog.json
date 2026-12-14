@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 11:55:14",
+  "updated_at": "2026-12-14 12:01:56",
   "bot_username": "Clothesshopua_bot",
   "total_products": 720,
   "categories": [
@@ -12156,12 +12156,12 @@
       "description": "Пояс на широкій резинці, є кишені.\nТканина - турецька тинитка на флісі.\nЦіна: 630грн.-150=480грн.\nЗаміри:",
       "photo": "photos/GEN112.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIf82r8V2q68NvWoBmyKkDGSRs_2V3SAAKlHmsbk-_gS1QU-h7VGXCoAQADAgADeQADPQQ",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 480.0
         },
