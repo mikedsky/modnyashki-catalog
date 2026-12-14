@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 20:39:54",
+  "updated_at": "2026-12-14 20:41:33",
   "bot_username": "Clothesshopua_bot",
   "total_products": 720,
   "categories": [
@@ -382,7 +382,7 @@
       "description": "Пояс під резиночку.\nТканина -костюмна, гарна якість.\nЦіна: 795грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR007.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIguGr8sBVZkZ-CQKCqzi_KEFaNOR5tAAJMGWsbk-_oS4DXcuL3KRrIAQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "140",
@@ -394,7 +394,7 @@
         {
           "size": "146",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 795.0
         },
