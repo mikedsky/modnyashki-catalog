@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-13 22:49:00",
+  "updated_at": "2026-12-14 08:50:24",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 721,
+  "total_products": 720,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 721
+      "count": 720
     },
     {
       "id": 1,
@@ -31,7 +31,7 @@
       "id": 4,
       "name": "Загальна наявність",
       "emoji": "✨",
-      "count": 167
+      "count": 166
     },
     {
       "id": 5,
@@ -12304,62 +12304,6 @@
           "stock": 0,
           "preorder_stock": -1,
           "price": 520.0
-        }
-      ]
-    },
-    {
-      "id": 295,
-      "article": "GEN115",
-      "name": "Термобілизна Підходить як для дівчат, так і для хлопчиків. Термо дуже приємне до тіла. Підходить на осінь-зима-весна! За рахунок фліса на зворотній стороні термо дуже швидко нагрівається та зберігає температуру.",
-      "category_id": 4,
-      "category_name": "Загальна наявність",
-      "price": 510.0,
-      "max_price": 510.0,
-      "manual_discount": 0,
-      "is_new": 0,
-      "is_preorder": 0,
-      "preorder_eta": "",
-      "has_active_reserve": true,
-      "new_added_at": "2026-11-15 19:46:43",
-      "description": "Тканина - мікродайвінг на флісі.\nЦіна: 510грн.\nЗаміри:\nРозміри в наявності:",
-      "photo": "photos/GEN115.jpg",
-      "photo_file_id": "AgACAgIAAxkDAAIf9mr8V2zG8OMVmWYJw22Wl4uiRP8QAAKoHmsbk-_gS_uTrtppw01xAQADAgADeQADPQQ",
-      "total_stock": 0,
-      "sizes": [
-        {
-          "size": "158",
-          "color": "",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 510.0
-        },
-        {
-          "size": "140",
-          "color": "",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 510.0
-        },
-        {
-          "size": "146",
-          "color": "",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 510.0
-        },
-        {
-          "size": "152",
-          "color": "",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 510.0
-        },
-        {
-          "size": "164",
-          "color": "",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 510.0
         }
       ]
     },
@@ -30386,12 +30330,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-08 09:24:49.565026",
       "description": "Тканина- атлас.\nКолір - молочний.",
       "photo": "photos/DR126.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIx3msGyofy0Tgt4kLmwk3rgK62k1_8AAJ8HWsbAo05SJ44Val7Ew7MAQADAgADeQADPQQ",
-      "total_stock": 9,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "122",
@@ -30417,7 +30361,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 890.0
         }
@@ -32136,12 +32080,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-11 23:58:51.107606",
       "description": "Тканина- атлас.\nКолір - бежевий.",
       "photo": "photos/DR146.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJw6GsccMSFSJ392y_IZ88SRksRvtxjAAIhKGsbnKnhSFDp5yO9RoFJAQADAgADeAADPQQ",
-      "total_stock": 7,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "122",
@@ -32160,7 +32104,7 @@
         {
           "size": "134",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 890.0
         },
