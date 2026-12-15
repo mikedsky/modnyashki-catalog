@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 12:35:25",
+  "updated_at": "2026-12-15 12:55:04",
   "bot_username": "Clothesshopua_bot",
   "total_products": 722,
   "categories": [
@@ -32227,7 +32227,7 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-15 11:25:32.121722",
       "description": "Тканина - шовк Армані.",
       "photo": "photos/GEN189.jpg",
