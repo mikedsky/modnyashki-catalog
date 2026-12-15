@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 10:16:35",
+  "updated_at": "2026-12-15 10:19:11",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -3759,8 +3759,8 @@
       "name": "Сукня на запах",
       "category_id": 1,
       "category_name": "Сукні",
-      "price": 840.0,
-      "max_price": 840.0,
+      "price": 860.0,
+      "max_price": 860.0,
       "manual_discount": 0,
       "is_new": 0,
       "is_preorder": 0,
@@ -3777,35 +3777,35 @@
           "color": "",
           "stock": 2,
           "preorder_stock": -1,
-          "price": 840.0
+          "price": 860.0
         },
         {
           "size": "146",
           "color": "",
           "stock": 1,
           "preorder_stock": -1,
-          "price": 840.0
+          "price": 860.0
         },
         {
           "size": "152",
           "color": "",
           "stock": 2,
           "preorder_stock": -1,
-          "price": 840.0
+          "price": 860.0
         },
         {
           "size": "158",
           "color": "",
           "stock": 1,
           "preorder_stock": -1,
-          "price": 840.0
+          "price": 860.0
         },
         {
           "size": "164",
           "color": "",
           "stock": 3,
           "preorder_stock": -1,
-          "price": 840.0
+          "price": 860.0
         }
       ]
     },
