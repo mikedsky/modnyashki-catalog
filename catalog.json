@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-15 10:19:11",
+  "updated_at": "2026-12-15 10:22:03",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 721,
+  "total_products": 722,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 721
+      "count": 722
     },
     {
       "id": 1,
       "name": "Сукні",
       "emoji": "👗",
-      "count": 135
+      "count": 136
     },
     {
       "id": 2,
@@ -30922,6 +30922,55 @@
           "size": "164",
           "color": "",
           "stock": 1,
+          "preorder_stock": -1,
+          "price": 860.0
+        }
+      ]
+    },
+    {
+      "id": 772,
+      "article": "DR131",
+      "name": "Сукня на запах",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 860.0,
+      "max_price": 860.0,
+      "manual_discount": 0,
+      "is_new": 1,
+      "is_preorder": 0,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-12-01 11:32:16.342238",
+      "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - шоколад.",
+      "photo": "photos/DR131.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJGI2sOk0Dt6R13YVpSClxds-RoRzOPAAKZJmsbGY94SKsvNmWBxi1EAQADAgADeAADPQQ",
+      "total_stock": 1,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 860.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 0,
+          "preorder_stock": -1,
+          "price": 860.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 0,
+          "preorder_stock": -1,
+          "price": 860.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 0,
           "preorder_stock": -1,
           "price": 860.0
         }
