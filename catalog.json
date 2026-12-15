@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 19:47:00",
+  "updated_at": "2026-12-15 20:48:43",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -13829,7 +13829,7 @@
       "description": "Тканина — еластичний дайвінг на теплому м’якому хутрі,\nЦіна: 565 грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN148.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgF2r8V4t0u20gfZhyu60jX-jhzfgSAALJHmsbk-_gS3w7qx7toj3vAQADAgADeAADPQQ",
-      "total_stock": 22,
+      "total_stock": 21,
       "sizes": [
         {
           "size": "140",
@@ -13862,7 +13862,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 610.0
         }
@@ -30351,12 +30351,12 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-11-26 10:06:50",
       "description": "Тканина: сорочка - льон, манішка - костюмка барбі.\nКолір сорочки - топлене молоко.",
       "photo": "photos/GEN171.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI0N2sH6HIiRCVg7dsYwd2Ii5J61-lOAAJWG2sbwF5BSDEsT9UPY0reAQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "128",
@@ -30368,7 +30368,7 @@
         {
           "size": "134",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 800.0
         },
@@ -32155,7 +32155,7 @@
       "description": "Тканина- атлас.\nКолір - бургунді.",
       "photo": "photos/DR147.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJw6WsccMU6NKv4WzRZPQEizm4Yg4USAAIiKGsbnKnhSHzQgV4lEs7ZAQADAgADeAADPQQ",
-      "total_stock": 8,
+      "total_stock": 7,
       "sizes": [
         {
           "size": "122",
@@ -32167,7 +32167,7 @@
         {
           "size": "128",
           "color": "",
-          "stock": 4,
+          "stock": 3,
           "preorder_stock": -1,
           "price": 890.0
         },
