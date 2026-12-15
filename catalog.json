@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 16:10:51",
+  "updated_at": "2026-12-15 16:41:33",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -30209,12 +30209,12 @@
       "description": "Тканина- атлас.",
       "photo": "photos/DR124.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItUmsEEmWNEdl9QM5LOT6qJuHrLuG0AAL1H2sbQsIgSPHPBwWB0k1UAQADAgADeQADPQQ",
-      "total_stock": 15,
+      "total_stock": 14,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 5,
+          "stock": 4,
           "preorder_stock": -1,
           "price": 920.0
         },
@@ -30351,12 +30351,12 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-11-26 10:06:50",
       "description": "Тканина: сорочка - льон, манішка - костюмка барбі.\nКолір сорочки - топлене молоко.",
       "photo": "photos/GEN171.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI0N2sH6HIiRCVg7dsYwd2Ii5J61-lOAAJWG2sbwF5BSDEsT9UPY0reAQADAgADeQADPQQ",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "128",
@@ -30368,7 +30368,7 @@
         {
           "size": "134",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 800.0
         },
@@ -31933,7 +31933,7 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-10 22:24:24.725252",
       "description": "Застібається знизу на кнопки.\nТканина -турецький стрейч кулір + стрейч гіпюр.",
       "photo": "photos/GEN186.jpg",
