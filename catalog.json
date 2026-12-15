@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 20:48:43",
+  "updated_at": "2026-12-15 21:19:39",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -24429,17 +24429,17 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-11-15 19:46:49",
       "description": "Тканина - велюр на флісі. Колір чорний.\nЦіна: 350грн.=150=200грн.\nЗаміри: довжина і крок заміряні до самого кінця штріпки\nРозміри в наявності:",
       "photo": "photos/WNTD015.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIOHWrIsgpVjE6GcS1aLNADXz8SZdJ0AAJ2IGsb9i5ISvmwOUW43fzWAQADAgADeQADPQQ",
-      "total_stock": 1,
+      "total_stock": 0,
       "sizes": [
         {
           "size": "140",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 200.0
         }
@@ -31821,12 +31821,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-10 18:28:05.830051",
       "description": "Рукав зверху ліхтариком, манжет під резиночку.\nТканина- велюр з паєткою (не сиплеться, не відпадає)",
       "photo": "photos/DR145.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJsDGsa0qw7mv-Vsdofe_944GZcxDf6AAJeKmsb_pXZSPEqzj1gn6DxAQADAgADeQADPQQ",
-      "total_stock": 7,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "134",
@@ -31852,7 +31852,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 800.0
         },
