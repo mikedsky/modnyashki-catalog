@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 14:15:50",
+  "updated_at": "2026-12-15 14:16:39",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -25568,12 +25568,12 @@
       "description": "Тканина - еко-шкіра на замші.\nЦіна: 650грн.-120=530грн.\nРозміри в наявності:",
       "photo": "photos/WNTD053.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIORWrIsrtinW252aUcTcskQq--5lIOAAKiIGsb9i5IShQIaO6GDKGNAQADAgADeQADPQQ",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "134",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 530.0
         }
