@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 21:19:39",
+  "updated_at": "2026-12-15 23:23:05",
   "bot_username": "Clothesshopua_bot",
   "total_products": 721,
   "categories": [
@@ -30554,12 +30554,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-10 16:24:15.014201",
       "description": "Пояс на широкій резинці. Колір - чорний.\nТканина -турецька тринитка пеньє на байці.",
       "photo": "photos/GEN175.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI-XGsMZKBdvmCBKYs-AbDXiad0Bq1yAAJjJWsbFJthSNLO9HkG68qsAQADAgADeAADPQQ",
-      "total_stock": 33,
+      "total_stock": 32,
       "sizes": [
         {
           "size": "146",
@@ -30578,7 +30578,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 8,
+          "stock": 7,
           "preorder_stock": -1,
           "price": 620.0
         },
@@ -31933,12 +31933,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-10 22:24:24.725252",
       "description": "Застібається знизу на кнопки.\nТканина -турецький стрейч кулір + стрейч гіпюр.",
       "photo": "photos/GEN186.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJswWsbCWKAcmF-zEQ7SYdv6bvAXH-5AAI0LGsb_pXZSJDnaTRmJkbBAQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "140",
@@ -31957,7 +31957,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 600.0
         },
