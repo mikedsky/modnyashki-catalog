@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-15 14:08:05",
+  "updated_at": "2026-12-15 14:15:50",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 722,
+  "total_products": 721,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 722
+      "count": 721
     },
     {
       "id": 1,
@@ -61,7 +61,7 @@
       "id": 9,
       "name": "Розпродаж зими",
       "emoji": "❄️",
-      "count": 48
+      "count": 47
     },
     {
       "id": 10,
@@ -25293,34 +25293,6 @@
       ]
     },
     {
-      "id": 625,
-      "article": "WNTD043",
-      "name": "Стильний бомбер для дівчаток",
-      "category_id": 9,
-      "category_name": "Розпродаж зими",
-      "price": 540.0,
-      "max_price": 540.0,
-      "manual_discount": 18.0,
-      "is_new": 0,
-      "is_preorder": 0,
-      "preorder_eta": "",
-      "has_active_reserve": false,
-      "new_added_at": "2026-11-15 19:46:49",
-      "description": "Застібається на кнопки. Є кишені.\nТканина - турецька тринитка на флісі.\nЯкість відмінна! РЕКОМЕНДУЮ!\nЦіна: 660 грн.-120=540грн.\nРозміри повномірні -оверсайз\nЗаміри:\nРозміри в наявності:",
-      "photo": "photos/WNTD043.jpg",
-      "photo_file_id": "AgACAgIAAxkDAAIOO2rIsppIELyF1dny8Tx8NS2IezYTAAKYIGsb9i5IShqZrI01-CGUAQADAgADdwADPQQ",
-      "total_stock": 1,
-      "sizes": [
-        {
-          "size": "140",
-          "color": "",
-          "stock": 1,
-          "preorder_stock": -1,
-          "price": 540.0
-        }
-      ]
-    },
-    {
       "id": 626,
       "article": "WNTD044",
       "name": "Стильний оверсайз бомбер для дівчат.",
@@ -31849,12 +31821,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-10 18:28:05.830051",
       "description": "Рукав зверху ліхтариком, манжет під резиночку.\nТканина- велюр з паєткою (не сиплеться, не відпадає)",
       "photo": "photos/DR145.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJsDGsa0qw7mv-Vsdofe_944GZcxDf6AAJeKmsb_pXZSPEqzj1gn6DxAQADAgADeQADPQQ",
-      "total_stock": 7,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "134",
@@ -31880,7 +31852,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 800.0
         },
@@ -31905,12 +31877,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-10 22:24:07.866906",
       "description": "Застібається знизу на кнопки.\nТканина -турецький стрейч кулір + стрейч гіпюр.",
       "photo": "photos/GEN185.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJswGsbCWG-totCpAeixG47iQaRoDYXAAIzLGsb_pXZSBT0udR5vz8GAQADAgADeQADPQQ",
-      "total_stock": 8,
+      "total_stock": 9,
       "sizes": [
         {
           "size": "140",
@@ -31943,7 +31915,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 600.0
         }
