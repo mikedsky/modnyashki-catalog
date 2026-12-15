@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 12:04:30",
+  "updated_at": "2026-12-15 12:35:25",
   "bot_username": "Clothesshopua_bot",
   "total_products": 722,
   "categories": [
@@ -29987,12 +29987,12 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-11-22 14:21:48",
       "description": "Тканина - тринитка на флісі.",
       "photo": "photos/GEN170.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIsJWsC3kKlPMb_DKMNaJyUiNXKr_bVAAJtH2sbCUsRSBJms4YESse_AQADAgADeQADPQQ",
-      "total_stock": 9,
+      "total_stock": 10,
       "sizes": [
         {
           "size": "146",
@@ -30011,7 +30011,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 1400.0
         },
@@ -31387,17 +31387,17 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-03 09:49:50",
       "description": "Тканина - шифон.",
       "photo": "photos/DR139.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOaGsRHv98eyHylEtkKYUE3cL6EsdWAALHL2sb_TOISFV_b7F4AjWeAQADAgADeQADPQQ",
-      "total_stock": 13,
+      "total_stock": 12,
       "sizes": [
         {
           "size": "140",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 900.0
         },
@@ -32227,12 +32227,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-15 11:25:32.121722",
       "description": "Тканина - шовк Армані.",
       "photo": "photos/GEN189.jpg",
       "photo_file_id": "AgACAgIAAxkDAAKBPmsg87BkR76nlBqwUSRZ_sblOjn4AAIXImsbn80ISaWxXkF9qk31AQADAgADeQADPQQ",
-      "total_stock": 7,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "146",
@@ -32251,7 +32251,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 1070.0
         },
