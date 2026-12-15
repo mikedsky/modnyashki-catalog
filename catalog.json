@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 10:22:09",
+  "updated_at": "2026-12-15 10:22:13",
   "bot_username": "Clothesshopua_bot",
   "total_products": 722,
   "categories": [
@@ -30944,7 +30944,7 @@
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - шоколад.",
       "photo": "photos/DR131.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJGI2sOk0Dt6R13YVpSClxds-RoRzOPAAKZJmsbGY94SKsvNmWBxi1EAQADAgADeAADPQQ",
-      "total_stock": 2,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "146",
@@ -30970,7 +30970,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 860.0
         }
