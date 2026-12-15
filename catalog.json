@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 10:31:50",
+  "updated_at": "2026-12-15 11:02:46",
   "bot_username": "Clothesshopua_bot",
   "total_products": 722,
   "categories": [
@@ -31443,12 +31443,12 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-03 09:49:50",
       "description": "Тканина - шифон.",
       "photo": "photos/DR140.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOaWsRHwABD770TCsDF-xt30Lav7KCWgACyC9rG_0ziEjX_kEroSvjrAEAAwIAA3kAAz0E",
-      "total_stock": 10,
+      "total_stock": 9,
       "sizes": [
         {
           "size": "140",
@@ -31481,7 +31481,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 900.0
         }
@@ -31714,7 +31714,7 @@
       "description": "Пояс штанів на резинці. Знизу із затяжками. Є кишені.\nТканина - альпака.",
       "photo": "photos/GEN181.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJWpWsTC9xr2PDKFk27Ylb-2Fc8BCt9AAJWIGsbRy2gSD-UuwABNW86ZQEAAwIAA3cAAz0E",
-      "total_stock": 7,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "146",
@@ -31740,7 +31740,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 1220.0
         }
