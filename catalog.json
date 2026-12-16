@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 08:38:25",
+  "updated_at": "2026-12-16 09:07:06",
   "bot_username": "Clothesshopua_bot",
   "total_products": 724,
   "categories": [
@@ -29910,7 +29910,7 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-11-21 09:48:08",
       "description": "Штани + зіпка оверсайз\nХуді з капюшоном застібається на блискавку. Спинка оздоблена камінчиками.\nШтани палаццо знизу стягуються куліскою, пояс на резинці, є кишені.\nСпинка худі та штани оздоблені камінчиками.\nТканина - тринитка на флісі.",
       "photo": "photos/GEN169.jpg",
@@ -32290,12 +32290,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-15 23:46:12.051455",
       "description": "Тканина: креп - стрейч з ніжними стразиками.",
       "photo": "photos/DR149.jpg",
       "photo_file_id": "AgACAgIAAxkDAAKHAAFrIbPN3S2VdWwblU3btdlXGlhT1wACdClrG5_NEElPb91jNbAB4wEAAwIAA3gAAz0E",
-      "total_stock": 6,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "152",
@@ -32314,7 +32314,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 960.0
         }
