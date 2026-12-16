@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 16:51:26",
+  "updated_at": "2026-12-16 17:22:15",
   "bot_username": "Clothesshopua_bot",
   "total_products": 723,
   "categories": [
@@ -32248,12 +32248,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-15 23:46:12.051455",
       "description": "Тканина: креп - стрейч з ніжними стразиками.",
       "photo": "photos/DR149.jpg",
       "photo_file_id": "AgACAgIAAxkDAAKHAAFrIbPN3S2VdWwblU3btdlXGlhT1wACdClrG5_NEElPb91jNbAB4wEAAwIAA3gAAz0E",
-      "total_stock": 4,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "152",
@@ -32272,7 +32272,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 960.0
         }
