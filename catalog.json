@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-16 19:06:51",
+  "updated_at": "2026-12-16 19:10:58",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 724,
+  "total_products": 723,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 724
+      "count": 723
     },
     {
       "id": 1,
@@ -25,7 +25,7 @@
       "id": 3,
       "name": "Верхній одяг",
       "emoji": "🧥",
-      "count": 34
+      "count": 33
     },
     {
       "id": 4,
@@ -6023,55 +6023,6 @@
           "size": "134",
           "color": "",
           "stock": 1,
-          "preorder_stock": -1,
-          "price": 1290.0
-        }
-      ]
-    },
-    {
-      "id": 147,
-      "article": "OUT006",
-      "name": "Нереально стильна шубка Тедді Тепла, зимова! Крутий крій і пошиття",
-      "category_id": 3,
-      "category_name": "Верхній одяг",
-      "price": 1290.0,
-      "max_price": 1290.0,
-      "manual_discount": 17.0,
-      "is_new": 0,
-      "is_preorder": 0,
-      "preorder_eta": "",
-      "has_active_reserve": false,
-      "new_added_at": "2026-11-15 19:46:40",
-      "description": "Наповнювач: силіконізований синтепон 200\nПідклад: нейлон.\nЦіна: 1550грн-260=1290грн.\nЗаміри:\nРозміри в наявності:",
-      "photo": "photos/OUT006.jpg",
-      "photo_file_id": "AgACAgIAAxkDAAIhMGr8sdJyS5LHyXxoOu-zSdAds-fLAALIGWsbk-_oSw6xMClViesRAQADAgADeQADPQQ",
-      "total_stock": 1,
-      "sizes": [
-        {
-          "size": "140",
-          "color": "",
-          "stock": 1,
-          "preorder_stock": -1,
-          "price": 1290.0
-        },
-        {
-          "size": "146",
-          "color": "",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 1290.0
-        },
-        {
-          "size": "152",
-          "color": "",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 1290.0
-        },
-        {
-          "size": "158",
-          "color": "",
-          "stock": 0,
           "preorder_stock": -1,
           "price": 1290.0
         }
