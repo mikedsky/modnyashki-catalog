@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 08:36:23",
+  "updated_at": "2026-12-16 08:38:25",
   "bot_username": "Clothesshopua_bot",
   "total_products": 724,
   "categories": [
@@ -14683,7 +14683,7 @@
       "description": "Пояс на резинці.\nТканина: спідниця та шортики - супер софт.\nколір - молочний.\nЦіна: 450грн.-150=300грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/EXP004.jpg",
       "photo_file_id": "AgACAgIAAxkDAAINIGrIrz8jkF4p-oo1LcA1Ybzb91nHAAJtH2sb9i5ISkKP-ExQJDd4AQADAgADeAADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "140",
@@ -14716,7 +14716,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 300.0
         }
