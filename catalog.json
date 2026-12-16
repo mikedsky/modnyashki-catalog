@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 13:52:36",
+  "updated_at": "2026-12-16 14:17:17",
   "bot_username": "Clothesshopua_bot",
   "total_products": 723,
   "categories": [
@@ -3821,17 +3821,17 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-11-15 19:46:38",
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - лимонний.\nЦіна: 840грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR086.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhB2r8sGO2CMpE1voNuCPtAkFbT9DZAAKbGWsbk-_oS5xTkq_kZV8sAQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 840.0
         },
@@ -31317,17 +31317,17 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-03 09:49:50",
       "description": "Тканина - шифон.",
       "photo": "photos/DR139.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOaGsRHv98eyHylEtkKYUE3cL6EsdWAALHL2sb_TOISFV_b7F4AjWeAQADAgADeQADPQQ",
-      "total_stock": 10,
+      "total_stock": 11,
       "sizes": [
         {
           "size": "140",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 900.0
         },
