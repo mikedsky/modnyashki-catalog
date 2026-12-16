@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 11:40:54",
+  "updated_at": "2026-12-16 12:44:38",
   "bot_username": "Clothesshopua_bot",
   "total_products": 724,
   "categories": [
@@ -3765,7 +3765,7 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-15 11:26:25.330816",
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - молочний.\nЦіна: 840грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR085.jpg",
@@ -4885,12 +4885,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-04 20:57:16.474577",
       "description": "Рукав - 3/4\nТканина - мереживо+євросітка+атлас.\nКолір-білий.\nРозміри: 122-134 Ціна: 870грн.\nРозміри: 140-152 Ціна: 900грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR113.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhImr8sH2O73OXfPghi_9Jj_xTBXvpAAK2GWsbk-_oS5weeF8hrOEgAQADAgADeQADPQQ",
-      "total_stock": 7,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "128",
@@ -4930,7 +4930,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 900.0
         }
@@ -31882,12 +31882,12 @@
       "description": "Застібається знизу на кнопки.\nТканина -турецький стрейч кулір + стрейч гіпюр.",
       "photo": "photos/GEN185.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJswGsbCWG-totCpAeixG47iQaRoDYXAAIzLGsb_pXZSBT0udR5vz8GAQADAgADeQADPQQ",
-      "total_stock": 8,
+      "total_stock": 7,
       "sizes": [
         {
           "size": "140",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 600.0
         },
@@ -32295,7 +32295,7 @@
       "description": "Тканина: креп - стрейч з ніжними стразиками.",
       "photo": "photos/DR149.jpg",
       "photo_file_id": "AgACAgIAAxkDAAKHAAFrIbPN3S2VdWwblU3btdlXGlhT1wACdClrG5_NEElPb91jNbAB4wEAAwIAA3gAAz0E",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "152",
@@ -32307,7 +32307,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 960.0
         },
