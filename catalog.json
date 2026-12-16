@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 23:53:59",
+  "updated_at": "2026-12-16 08:05:30",
   "bot_username": "Clothesshopua_bot",
   "total_products": 724,
   "categories": [
@@ -31826,12 +31826,12 @@
       "description": "Рукав зверху ліхтариком, манжет під резиночку.\nТканина- велюр з паєткою (не сиплеться, не відпадає)",
       "photo": "photos/DR145.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJsDGsa0qw7mv-Vsdofe_944GZcxDf6AAJeKmsb_pXZSPEqzj1gn6DxAQADAgADeQADPQQ",
-      "total_stock": 6,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "134",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 800.0
         },
