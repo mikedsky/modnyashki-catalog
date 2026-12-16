@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-16 12:44:38",
+  "updated_at": "2026-12-16 13:46:27",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 724,
+  "total_products": 723,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 724
+      "count": 723
     },
     {
       "id": 1,
       "name": "Сукні",
       "emoji": "👗",
-      "count": 139
+      "count": 138
     },
     {
       "id": 2,
@@ -30302,12 +30302,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-08 09:24:49.565026",
       "description": "Тканина- атлас.\nКолір - молочний.",
       "photo": "photos/DR126.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIx3msGyofy0Tgt4kLmwk3rgK62k1_8AAJ8HWsbAo05SJ44Val7Ew7MAQADAgADeQADPQQ",
-      "total_stock": 7,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "122",
@@ -30333,7 +30333,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 890.0
         }
@@ -30554,7 +30554,7 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-10 16:24:15.014201",
       "description": "Пояс на широкій резинці. Колір - чорний.\nТканина -турецька тринитка пеньє на байці.",
       "photo": "photos/GEN175.jpg",
@@ -31190,48 +31190,6 @@
           "stock": 0,
           "preorder_stock": -1,
           "price": 1050.0
-        }
-      ]
-    },
-    {
-      "id": 778,
-      "article": "DR137",
-      "name": "Святкова сукня з бантом По спинці застібається на блискавку.",
-      "category_id": 1,
-      "category_name": "Сукні",
-      "price": 800.0,
-      "max_price": 800.0,
-      "manual_discount": 0,
-      "is_new": 0,
-      "is_preorder": 0,
-      "preorder_eta": "",
-      "has_active_reserve": false,
-      "new_added_at": "2026-12-01 11:45:46",
-      "description": "Тканина - фланель+фатін, бант - атлас.",
-      "photo": "photos/DR137.jpg",
-      "photo_file_id": "AgACAgIAAxkDAAJGeGsOlyphEtGOA6UnD3XPSofTz9yiAALIJmsbGY94SDenSm-ULwHjAQADAgADeQADPQQ",
-      "total_stock": 1,
-      "sizes": [
-        {
-          "size": "116",
-          "color": "",
-          "stock": 1,
-          "preorder_stock": -1,
-          "price": 800.0
-        },
-        {
-          "size": "122",
-          "color": "",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 800.0
-        },
-        {
-          "size": "128",
-          "color": "",
-          "stock": 0,
-          "preorder_stock": -1,
-          "price": 800.0
         }
       ]
     },
