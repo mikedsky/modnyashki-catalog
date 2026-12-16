@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 11:10:11",
+  "updated_at": "2026-12-16 11:40:54",
   "bot_username": "Clothesshopua_bot",
   "total_products": 724,
   "categories": [
@@ -31821,17 +31821,17 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-10 18:28:05.830051",
       "description": "Рукав зверху ліхтариком, манжет під резиночку.\nТканина- велюр з паєткою (не сиплеться, не відпадає)",
       "photo": "photos/DR145.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJsDGsa0qw7mv-Vsdofe_944GZcxDf6AAJeKmsb_pXZSPEqzj1gn6DxAQADAgADeQADPQQ",
-      "total_stock": 5,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "134",
           "color": "",
-          "stock": 1,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 800.0
         },
@@ -31877,17 +31877,17 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-10 22:24:07.866906",
       "description": "Застібається знизу на кнопки.\nТканина -турецький стрейч кулір + стрейч гіпюр.",
       "photo": "photos/GEN185.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJswGsbCWG-totCpAeixG47iQaRoDYXAAIzLGsb_pXZSBT0udR5vz8GAQADAgADeQADPQQ",
-      "total_stock": 7,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "140",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 600.0
         },
@@ -31933,7 +31933,7 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-10 22:24:24.725252",
       "description": "Застібається знизу на кнопки.\nТканина -турецький стрейч кулір + стрейч гіпюр.",
       "photo": "photos/GEN186.jpg",
