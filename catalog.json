@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 23:40:12",
+  "updated_at": "2026-12-17 23:40:15",
   "bot_username": "Clothesshopua_bot",
   "total_products": 723,
   "categories": [
@@ -31525,12 +31525,12 @@
       "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - чорний.",
       "photo": "photos/DR143.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOnWsRIkWUEKM06usqB30eJUccDiLVAALcL2sb_TOISLU-zQ70-pmBAQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "34(134)",
           "color": "",
-          "stock": 4,
+          "stock": 5,
           "preorder_stock": -1,
           "price": 870.0
         },
