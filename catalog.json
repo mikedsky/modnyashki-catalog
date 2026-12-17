@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 21:15:25",
+  "updated_at": "2026-12-17 21:46:23",
   "bot_username": "Clothesshopua_bot",
   "total_products": 723,
   "categories": [
@@ -4876,7 +4876,7 @@
       "description": "Тканина - королівський атлас, євросітка.\nРозміри 122-134 Ціна - 760грн.\nРозміри 140-146 Ціна - 780грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR112.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhIWr8sHx0gSB8Y-4HyMlR7qaLsDQCAAK1GWsbk-_oS4KmuWk_YAHuAQADAgADeAADPQQ",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "128",
@@ -4902,7 +4902,7 @@
         {
           "size": "146",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 780.0
         },
@@ -30300,12 +30300,12 @@
       "description": "Тканина- атлас.\nКолір - молочний.",
       "photo": "photos/DR126.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIx3msGyofy0Tgt4kLmwk3rgK62k1_8AAJ8HWsbAo05SJ44Val7Ew7MAQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "122",
           "color": "",
-          "stock": 4,
+          "stock": 6,
           "preorder_stock": -1,
           "price": 890.0
         },
