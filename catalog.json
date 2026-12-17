@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 17:44:20",
+  "updated_at": "2026-12-17 18:16:34",
   "bot_username": "Clothesshopua_bot",
   "total_products": 723,
   "categories": [
@@ -3665,7 +3665,7 @@
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - чорний.\nЦіна: 840грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR082.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhA2r8sGCOMs9vcWqCzlgu8GD32_5yAAKXGWsbk-_oSwABrjViD4lgIgEAAwIAA3gAAz0E",
-      "total_stock": 6,
+      "total_stock": 7,
       "sizes": [
         {
           "size": "152",
@@ -3684,7 +3684,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 840.0
         },
