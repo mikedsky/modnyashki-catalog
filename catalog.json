@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 20:13:43",
+  "updated_at": "2026-12-17 20:44:35",
   "bot_username": "Clothesshopua_bot",
   "total_products": 723,
   "categories": [
@@ -2545,7 +2545,7 @@
       "description": "Тканина - королівський атлас, євросітка.\nКолір - РОЖЕВИЙ.\nРозміри 122-134 Ціна - 720грн.\nРозміри 140-146 Ціна - 740грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR056.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIg6Wr8sEgiGN5OrryMNTQ3Et86VGIWAAJ9GWsbk-_oS-EKCmT7JRUPAQADAgADeQADPQQ",
-      "total_stock": 6,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "146",
@@ -2564,7 +2564,7 @@
         {
           "size": "128шт",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 720.0
         },
@@ -32288,7 +32288,7 @@
       "description": "Рукав трішки знизу розкльошений та з однієї сторони має розріз до кінця.\nТканина - оксамит (бархат). Колір - чорний.",
       "photo": "photos/DR150.jpg",
       "photo_file_id": "AgACAgIAAxkDAAKHBGshtBz3IK6lsSsY6quMOh84L8ADAAJ1KWsbn80QSSpR5mVJIqVZAQADAgADeQADPQQ",
-      "total_stock": 5,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "34(134)",
@@ -32321,7 +32321,7 @@
         {
           "size": "42(158)",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 820.0
         }
