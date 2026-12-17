@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 18:18:58",
+  "updated_at": "2026-12-17 18:41:16",
   "bot_username": "Clothesshopua_bot",
   "total_products": 723,
   "categories": [
@@ -30300,7 +30300,7 @@
       "description": "Тканина- атлас.\nКолір - молочний.",
       "photo": "photos/DR126.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIx3msGyofy0Tgt4kLmwk3rgK62k1_8AAJ8HWsbAo05SJ44Val7Ew7MAQADAgADeQADPQQ",
-      "total_stock": 7,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "122",
@@ -30326,7 +30326,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 890.0
         }
@@ -32199,12 +32199,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-15 23:44:39.651591",
       "description": "Тканина: креп - стрейч з ніжними стразиками.",
       "photo": "photos/DR148.jpg",
       "photo_file_id": "AgACAgIAAxkDAAKG_2shs8yAWo1xD9EUNtYgeTEpueYHAAJzKWsbn80QSYtFpDSFtCN6AQADAgADeAADPQQ",
-      "total_stock": 5,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "152",
@@ -32223,7 +32223,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 960.0
         }
