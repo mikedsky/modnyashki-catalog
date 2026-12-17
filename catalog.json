@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 09:26:15",
+  "updated_at": "2026-12-17 10:27:52",
   "bot_username": "Clothesshopua_bot",
   "total_products": 723,
   "categories": [
@@ -30547,12 +30547,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-10 16:24:15.014201",
       "description": "Пояс на широкій резинці. Колір - чорний.\nТканина -турецька тринитка пеньє на байці.",
       "photo": "photos/GEN175.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI-XGsMZKBdvmCBKYs-AbDXiad0Bq1yAAJjJWsbFJthSNLO9HkG68qsAQADAgADeAADPQQ",
-      "total_stock": 31,
+      "total_stock": 32,
       "sizes": [
         {
           "size": "146",
@@ -30578,7 +30578,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 7,
+          "stock": 8,
           "preorder_stock": -1,
           "price": 620.0
         }
@@ -32052,7 +32052,7 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-11 23:58:51.107606",
       "description": "Тканина- атлас.\nКолір - бежевий.",
       "photo": "photos/DR146.jpg",
@@ -32283,12 +32283,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-15 23:46:31.610885",
       "description": "Рукав трішки знизу розкльошений та з однієї сторони має розріз до кінця.\nТканина - оксамит (бархат). Колір - чорний.",
       "photo": "photos/DR150.jpg",
       "photo_file_id": "AgACAgIAAxkDAAKHBGshtBz3IK6lsSsY6quMOh84L8ADAAJ1KWsbn80QSSpR5mVJIqVZAQADAgADeQADPQQ",
-      "total_stock": 3,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "34(134)",
@@ -32300,7 +32300,7 @@
         {
           "size": "36(140)",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 820.0
         },
@@ -32321,7 +32321,7 @@
         {
           "size": "42(158)",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 820.0
         }
