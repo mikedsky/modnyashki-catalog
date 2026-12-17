@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 22:17:13",
+  "updated_at": "2026-12-17 22:53:23",
   "bot_username": "Clothesshopua_bot",
   "total_products": 723,
   "categories": [
@@ -29719,7 +29719,7 @@
       "description": "Тканина - креп-дайвінг",
       "photo": "photos/DR117.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIommsAAbjx94R1QCCAB3UXY7FskPtoPwACOiVrG9AtCEh3Lm0Lt_PSdwEAAwIAA3gAAz0E",
-      "total_stock": 2,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "152",
@@ -29738,7 +29738,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 900.0
         }
