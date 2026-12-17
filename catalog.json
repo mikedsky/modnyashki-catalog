@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 12:35:42",
+  "updated_at": "2026-12-17 13:02:30",
   "bot_username": "Clothesshopua_bot",
   "total_products": 723,
   "categories": [
@@ -30547,17 +30547,17 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-10 16:24:15.014201",
       "description": "Пояс на широкій резинці. Колір - чорний.\nТканина -турецька тринитка пеньє на байці.",
       "photo": "photos/GEN175.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI-XGsMZKBdvmCBKYs-AbDXiad0Bq1yAAJjJWsbFJthSNLO9HkG68qsAQADAgADeAADPQQ",
-      "total_stock": 30,
+      "total_stock": 31,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 6,
+          "stock": 7,
           "preorder_stock": -1,
           "price": 620.0
         },
@@ -31632,12 +31632,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-04 20:54:38.089254",
       "description": "Пояс штанів на резинці. Знизу із затяжками. Є кишені.\nТканина - альпака.",
       "photo": "photos/GEN181.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJWpWsTC9xr2PDKFk27Ylb-2Fc8BCt9AAJWIGsbRy2gSD-UuwABNW86ZQEAAwIAA3cAAz0E",
-      "total_stock": 5,
+      "total_stock": 7,
       "sizes": [
         {
           "size": "146",
@@ -31649,7 +31649,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 1,
+          "stock": 3,
           "preorder_stock": -1,
           "price": 1220.0
         },
