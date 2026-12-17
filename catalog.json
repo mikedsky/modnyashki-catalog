@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 12:00:44",
+  "updated_at": "2026-12-17 12:31:38",
   "bot_username": "Clothesshopua_bot",
   "total_products": 723,
   "categories": [
@@ -13822,7 +13822,7 @@
       "description": "Тканина — еластичний дайвінг на теплому м’якому хутрі,\nЦіна: 565 грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN148.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgF2r8V4t0u20gfZhyu60jX-jhzfgSAALJHmsbk-_gS3w7qx7toj3vAQADAgADeAADPQQ",
-      "total_stock": 20,
+      "total_stock": 19,
       "sizes": [
         {
           "size": "140",
@@ -13841,7 +13841,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 4,
+          "stock": 3,
           "preorder_stock": -1,
           "price": 610.0
         },
@@ -30050,17 +30050,17 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-08 09:25:13.458203",
       "description": "Тканина- атлас.",
       "photo": "photos/DR121.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItT2sEEmJosOF0ZpbfSthxCVUurCzsAALyH2sbQsIgSJAe4WlRO7iTAQADAgADeQADPQQ",
-      "total_stock": 12,
+      "total_stock": 11,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 5,
+          "stock": 4,
           "preorder_stock": -1,
           "price": 920.0
         },
@@ -30547,17 +30547,17 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-10 16:24:15.014201",
       "description": "Пояс на широкій резинці. Колір - чорний.\nТканина -турецька тринитка пеньє на байці.",
       "photo": "photos/GEN175.jpg",
       "photo_file_id": "AgACAgIAAxkDAAI-XGsMZKBdvmCBKYs-AbDXiad0Bq1yAAJjJWsbFJthSNLO9HkG68qsAQADAgADeAADPQQ",
-      "total_stock": 32,
+      "total_stock": 31,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 8,
+          "stock": 7,
           "preorder_stock": -1,
           "price": 620.0
         },
@@ -32283,12 +32283,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-15 23:46:31.610885",
       "description": "Рукав трішки знизу розкльошений та з однієї сторони має розріз до кінця.\nТканина - оксамит (бархат). Колір - чорний.",
       "photo": "photos/DR150.jpg",
       "photo_file_id": "AgACAgIAAxkDAAKHBGshtBz3IK6lsSsY6quMOh84L8ADAAJ1KWsbn80QSSpR5mVJIqVZAQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "34(134)",
@@ -32321,7 +32321,7 @@
         {
           "size": "42(158)",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 820.0
         }
