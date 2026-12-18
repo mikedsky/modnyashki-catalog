@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 17:29:32",
+  "updated_at": "2026-12-18 18:00:23",
   "bot_username": "Clothesshopua_bot",
   "total_products": 728,
   "categories": [
@@ -31203,7 +31203,7 @@
       "description": "Тканина - фланель+фатін, бант - атлас.",
       "photo": "photos/DR137.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJGeGsOlyphEtGOA6UnD3XPSofTz9yiAALIJmsbGY94SDenSm-ULwHjAQADAgADeQADPQQ",
-      "total_stock": 12,
+      "total_stock": 11,
       "sizes": [
         {
           "size": "116",
@@ -31215,7 +31215,7 @@
         {
           "size": "122",
           "color": "",
-          "stock": 4,
+          "stock": 3,
           "preorder_stock": -1,
           "price": 800.0
         },
