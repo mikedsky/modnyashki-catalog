@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 14:24:35",
+  "updated_at": "2026-12-18 14:55:21",
   "bot_username": "Clothesshopua_bot",
   "total_products": 728,
   "categories": [
@@ -30099,17 +30099,17 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-08 09:26:48.402877",
       "description": "Тканина- атлас.",
       "photo": "photos/DR122.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItUGsEEmPGRwZj9wSooznq3MYhOeQMAALzH2sbQsIgSIiSLXeWggXCAQADAgADeQADPQQ",
-      "total_stock": 21,
+      "total_stock": 22,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 4,
+          "stock": 5,
           "preorder_stock": -1,
           "price": 920.0
         },
@@ -31562,12 +31562,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-18 12:30:42.294258",
       "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - чорний.",
       "photo": "photos/DR143.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOnWsRIkWUEKM06usqB30eJUccDiLVAALcL2sb_TOISLU-zQ70-pmBAQADAgADeQADPQQ",
-      "total_stock": 10,
+      "total_stock": 9,
       "sizes": [
         {
           "size": "34(134)",
@@ -31586,7 +31586,7 @@
         {
           "size": "38(146)",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 870.0
         },
@@ -31870,12 +31870,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-10 22:24:07.866906",
       "description": "Застібається знизу на кнопки.\nТканина -турецький стрейч кулір + стрейч гіпюр.",
       "photo": "photos/GEN185.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJswGsbCWG-totCpAeixG47iQaRoDYXAAIzLGsb_pXZSBT0udR5vz8GAQADAgADeQADPQQ",
-      "total_stock": 5,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "140",
@@ -31887,7 +31887,7 @@
         {
           "size": "146",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 600.0
         },
