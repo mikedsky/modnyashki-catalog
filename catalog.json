@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 11:26:47",
+  "updated_at": "2026-12-18 11:50:22",
   "bot_username": "Clothesshopua_bot",
   "total_products": 723,
   "categories": [
@@ -31686,12 +31686,12 @@
       "description": "Тканина - шовк Армані.",
       "photo": "photos/GEN183.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJcU2sVrojDpFQreI4uevBaLK50hQHoAAJvImsbOqKxSEcY82KLRFsqAQADAgADeAADPQQ",
-      "total_stock": 6,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 1070.0
         },
