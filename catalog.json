@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-18 13:26:20",
+  "updated_at": "2026-12-18 13:28:20",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 727,
+  "total_products": 728,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 727
+      "count": 728
     },
     {
       "id": 1,
       "name": "Сукні",
       "emoji": "👗",
-      "count": 141
+      "count": 142
     },
     {
       "id": 2,
@@ -4868,11 +4868,11 @@
       "price": 760.0,
       "max_price": 780.0,
       "manual_discount": 0,
-      "is_new": 0,
+      "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
       "has_active_reserve": false,
-      "new_added_at": "2026-11-15 19:46:39",
+      "new_added_at": "2026-12-18 13:26:34.575525",
       "description": "Тканина - королівський атлас, євросітка.\nРозміри 122-134 Ціна - 760грн.\nРозміри 140-146 Ціна - 780грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR112.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhIWr8sHx0gSB8Y-4HyMlR7qaLsDQCAAK1GWsbk-_oS4KmuWk_YAHuAQADAgADeAADPQQ",
@@ -31183,6 +31183,48 @@
           "stock": 0,
           "preorder_stock": -1,
           "price": 1050.0
+        }
+      ]
+    },
+    {
+      "id": 778,
+      "article": "DR137",
+      "name": "Святкова сукня з бантом По спинці застібається на блискавку.",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 800.0,
+      "max_price": 800.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-12-01 11:45:46",
+      "description": "Тканина - фланель+фатін, бант - атлас.",
+      "photo": "photos/DR137.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAJGeGsOlyphEtGOA6UnD3XPSofTz9yiAALIJmsbGY94SDenSm-ULwHjAQADAgADeQADPQQ",
+      "total_stock": 4,
+      "sizes": [
+        {
+          "size": "116",
+          "color": "",
+          "stock": 4,
+          "preorder_stock": -1,
+          "price": 800.0
+        },
+        {
+          "size": "122",
+          "color": "",
+          "stock": 0,
+          "preorder_stock": -1,
+          "price": 800.0
+        },
+        {
+          "size": "128",
+          "color": "",
+          "stock": 0,
+          "preorder_stock": -1,
+          "price": 800.0
         }
       ]
     },
