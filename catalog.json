@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-18 12:21:20",
+  "updated_at": "2026-12-18 12:23:17",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 725,
+  "total_products": 727,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 725
+      "count": 727
     },
     {
       "id": 1,
       "name": "Сукні",
       "emoji": "👗",
-      "count": 139
+      "count": 141
     },
     {
       "id": 2,
@@ -32422,6 +32422,132 @@
           "stock": 1,
           "preorder_stock": -1,
           "price": 1220.0
+        }
+      ]
+    },
+    {
+      "id": 804,
+      "article": "DR151",
+      "name": "Стильна сукня для дівчат",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 915.0,
+      "max_price": 915.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-12-18 12:21:50",
+      "description": "Рукав з вирізом для пальчику.\nТканина - верх - трикотаж Алекс, низ - костюмка в серебряний міленький камінець.\nКолір - темний шоколад.",
+      "photo": "photos/DR151.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAKSbGslCRubXWT6hvE8WTeBXt6g4rPuAAI5J2sbku0pSRfI0gctCD-jAQADAgADeQADPQQ",
+      "total_stock": 6,
+      "sizes": [
+        {
+          "size": "32(128)",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 915.0
+        },
+        {
+          "size": "34(134)",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 915.0
+        },
+        {
+          "size": "36(140)",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 915.0
+        },
+        {
+          "size": "38(146)",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 915.0
+        },
+        {
+          "size": "40(152)",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 915.0
+        },
+        {
+          "size": "42(158)",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 915.0
+        }
+      ]
+    },
+    {
+      "id": 805,
+      "article": "DR152",
+      "name": "Стильна сукня для дівчат",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 915.0,
+      "max_price": 915.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-12-18 12:21:50",
+      "description": "Рукав з вирізом для пальчику.\nТканина - верх - трикотаж Алекс, низ - костюмка в серебряний міленький камінець.\nКолір - чорний.",
+      "photo": "photos/DR152.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAKSbWslCRzWasyUwS67U1s-pnlLYn3iAAI6J2sbku0pSTsZU-tFOnxbAQADAgADeQADPQQ",
+      "total_stock": 6,
+      "sizes": [
+        {
+          "size": "32(128)",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 915.0
+        },
+        {
+          "size": "34(134)",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 915.0
+        },
+        {
+          "size": "36(140)",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 915.0
+        },
+        {
+          "size": "38(146)",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 915.0
+        },
+        {
+          "size": "40(152)",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 915.0
+        },
+        {
+          "size": "42(158)",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 915.0
         }
       ]
     }
