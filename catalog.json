@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-18 11:50:22",
+  "updated_at": "2026-12-18 12:21:20",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 723,
+  "total_products": 725,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 723
+      "count": 725
     },
     {
       "id": 1,
@@ -31,7 +31,7 @@
       "id": 4,
       "name": "Загальна наявність",
       "emoji": "✨",
-      "count": 167
+      "count": 169
     },
     {
       "id": 5,
@@ -32324,6 +32324,104 @@
           "stock": 1,
           "preorder_stock": -1,
           "price": 820.0
+        }
+      ]
+    },
+    {
+      "id": 802,
+      "article": "GEN190",
+      "name": "Тепленький, мʼякенький супер затишний костюмчик Штани палаццо + світшот з об'ємним рукавом.",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 1220.0,
+      "max_price": 1220.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-12-18 12:19:56",
+      "description": "Пояс штанів на резинці. Знизу із затяжками. Є кишені.\nТканина - альпака.\nКолір - темний шоколад.",
+      "photo": "photos/GEN190.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAKSamslCKvaszUdf7zCu-W2Ysxnk-jZAAI2J2sbku0pSf5HuZYGqFOCAQADAgADdwADPQQ",
+      "total_stock": 4,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 1220.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 1220.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 1220.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 1220.0
+        }
+      ]
+    },
+    {
+      "id": 803,
+      "article": "GEN191",
+      "name": "Тепленький, мʼякенький супер затишний костюмчик Штани палаццо + світшот з об'ємним рукавом.",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 1220.0,
+      "max_price": 1220.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-12-18 12:19:56",
+      "description": "Пояс штанів на резинці. Знизу із затяжками. Є кишені.\nТканина - альпака.\nКолір - слива в шоколаді.",
+      "photo": "photos/GEN191.jpg",
+      "photo_file_id": "AgACAgIAAxkDAAKSa2slCKzGKbjHOJa0y-G7IRaE5t2_AAI3J2sbku0pSbhhvm0oHQf7AQADAgADdwADPQQ",
+      "total_stock": 4,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 1220.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 1220.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 1220.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 1,
+          "preorder_stock": -1,
+          "price": 1220.0
         }
       ]
     }
