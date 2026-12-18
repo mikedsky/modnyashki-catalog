@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 20:34:44",
+  "updated_at": "2026-12-18 21:05:36",
   "bot_username": "Clothesshopua_bot",
   "total_products": 728,
   "categories": [
@@ -13710,7 +13710,7 @@
       "description": "Тканина - мікродайвінг на флісі.\nЦіна: 590грн.\nРозміри в наявності:",
       "photo": "photos/GEN146.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgFWr8V4o11sc7PKVkCNjLM9CyT04mAALHHmsbk-_gSzRO80d5nuo8AQADAgADeAADPQQ",
-      "total_stock": 5,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "152",
@@ -13743,7 +13743,7 @@
         {
           "size": "146",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 590.0
         }
@@ -31870,12 +31870,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-10 22:24:07.866906",
       "description": "Застібається знизу на кнопки.\nТканина -турецький стрейч кулір + стрейч гіпюр.",
       "photo": "photos/GEN185.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJswGsbCWG-totCpAeixG47iQaRoDYXAAIzLGsb_pXZSBT0udR5vz8GAQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "140",
@@ -31894,7 +31894,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 2,
+          "stock": 4,
           "preorder_stock": -1,
           "price": 600.0
         },
