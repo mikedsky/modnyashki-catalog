@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 16:27:41",
+  "updated_at": "2026-12-18 16:58:37",
   "bot_username": "Clothesshopua_bot",
   "total_products": 728,
   "categories": [
@@ -31819,7 +31819,7 @@
       "description": "Рукав зверху ліхтариком, манжет під резиночку.\nТканина- велюр з паєткою (не сиплеться, не відпадає)",
       "photo": "photos/DR145.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJsDGsa0qw7mv-Vsdofe_944GZcxDf6AAJeKmsb_pXZSPEqzj1gn6DxAQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "134",
@@ -31838,7 +31838,7 @@
         {
           "size": "146",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 800.0
         },
@@ -32094,7 +32094,7 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-11 23:58:51.107606",
       "description": "Тканина- атлас.\nКолір - бежевий.",
       "photo": "photos/DR146.jpg",
