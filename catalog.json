@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 15:26:04",
+  "updated_at": "2026-12-18 15:56:47",
   "bot_username": "Clothesshopua_bot",
   "total_products": 728,
   "categories": [
@@ -13705,12 +13705,12 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-11-15 19:46:44",
       "description": "Тканина - мікродайвінг на флісі.\nЦіна: 590грн.\nРозміри в наявності:",
       "photo": "photos/GEN146.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgFWr8V4o11sc7PKVkCNjLM9CyT04mAALHHmsbk-_gSzRO80d5nuo8AQADAgADeAADPQQ",
-      "total_stock": 5,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "152",
@@ -13729,7 +13729,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 590.0
         },
@@ -13822,7 +13822,7 @@
       "description": "Тканина — еластичний дайвінг на теплому м’якому хутрі,\nЦіна: 565 грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN148.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIgF2r8V4t0u20gfZhyu60jX-jhzfgSAALJHmsbk-_gS3w7qx7toj3vAQADAgADeAADPQQ",
-      "total_stock": 19,
+      "total_stock": 18,
       "sizes": [
         {
           "size": "140",
@@ -13848,7 +13848,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 610.0
         },
@@ -32094,12 +32094,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-11 23:58:51.107606",
       "description": "Тканина- атлас.\nКолір - бежевий.",
       "photo": "photos/DR146.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJw6GsccMSFSJ392y_IZ88SRksRvtxjAAIhKGsbnKnhSFDp5yO9RoFJAQADAgADeAADPQQ",
-      "total_stock": 6,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "122",
@@ -32125,7 +32125,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 890.0
         }
