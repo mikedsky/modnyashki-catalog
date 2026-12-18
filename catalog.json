@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 18:31:13",
+  "updated_at": "2026-12-18 19:02:03",
   "bot_username": "Clothesshopua_bot",
   "total_products": 728,
   "categories": [
@@ -31875,7 +31875,7 @@
       "description": "Застібається знизу на кнопки.\nТканина -турецький стрейч кулір + стрейч гіпюр.",
       "photo": "photos/GEN185.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJswGsbCWG-totCpAeixG47iQaRoDYXAAIzLGsb_pXZSBT0udR5vz8GAQADAgADeQADPQQ",
-      "total_stock": 3,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "140",
@@ -31887,7 +31887,7 @@
         {
           "size": "146",
           "color": "",
-          "stock": 1,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 600.0
         },
