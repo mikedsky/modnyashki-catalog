@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 11:10:21",
+  "updated_at": "2026-12-19 11:41:06",
   "bot_username": "Clothesshopua_bot",
   "total_products": 728,
   "categories": [
@@ -31982,12 +31982,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-10 22:24:58.858636",
       "description": "Пояс по спинці на резинці.\nТканина - трикотаж кашемір зі стразами.\nКолір - сірий.",
       "photo": "photos/GEN187.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJswmsbCWMkVvtkmDyRBj2t1Pyg9ZMIAAI1LGsb_pXZSE58g7rO0cDtAQADAgADeQADPQQ",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "140",
@@ -31999,7 +31999,7 @@
         {
           "size": "146",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 750.0
         },
@@ -32479,12 +32479,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-18 12:24:06.593409",
       "description": "Рукав з вирізом для пальчику.\nТканина - верх - трикотаж Алекс, низ - костюмка в серебряний міленький камінець.\nКолір - темний шоколад.",
       "photo": "photos/DR151.jpg",
       "photo_file_id": "AgACAgIAAxkDAAKSbGslCRubXWT6hvE8WTeBXt6g4rPuAAI5J2sbku0pSRfI0gctCD-jAQADAgADeQADPQQ",
-      "total_stock": 6,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "32(128)",
@@ -32510,7 +32510,7 @@
         {
           "size": "38(146)",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 915.0
         },
