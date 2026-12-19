@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 12:42:28",
+  "updated_at": "2026-12-19 13:13:22",
   "bot_username": "Clothesshopua_bot",
   "total_products": 728,
   "categories": [
@@ -32479,7 +32479,7 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-18 12:24:06.593409",
       "description": "Рукав з вирізом для пальчику.\nТканина - верх - трикотаж Алекс, низ - костюмка в серебряний міленький камінець.\nКолір - темний шоколад.",
       "photo": "photos/DR151.jpg",
