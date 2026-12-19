@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-19 19:49:57",
+  "updated_at": "2026-12-19 20:02:44",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 727,
+  "total_products": 726,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 727
+      "count": 726
     },
     {
       "id": 1,
@@ -49,7 +49,7 @@
       "id": 7,
       "name": "Розпродаж сукні",
       "emoji": "👗",
-      "count": 65
+      "count": 64
     },
     {
       "id": 8,
@@ -19714,34 +19714,6 @@
       ]
     },
     {
-      "id": 473,
-      "article": "DRD061",
-      "name": "Святкова сукня для дівчат По спигці застібається на блискавку. Позаду зав'язується на бант.",
-      "category_id": 7,
-      "category_name": "Розпродаж сукні",
-      "price": 530.0,
-      "max_price": 530.0,
-      "manual_discount": 22.0,
-      "is_new": 0,
-      "is_preorder": 0,
-      "preorder_eta": "",
-      "has_active_reserve": false,
-      "new_added_at": "2026-11-15 19:46:47",
-      "description": "Рукав - 3/4\nТканина - мереживо+євросітка+атлас.\nКолір - фрез.\nЦіна: 680грн.-150=530грн.\nЗаміри:\nРозміри в наявності:",
-      "photo": "photos/DRD061.jpg",
-      "photo_file_id": "AgACAgIAAxkDAAINomrIsFnyBv68BK-z4B5FpOjNwXLpAALyH2sb9i5ISlRLKVy6tg6kAQADAgADeQADPQQ",
-      "total_stock": 2,
-      "sizes": [
-        {
-          "size": "140",
-          "color": "",
-          "stock": 2,
-          "preorder_stock": -1,
-          "price": 530.0
-        }
-      ]
-    },
-    {
       "id": 475,
       "article": "DRD063",
       "name": "Нарядна сукня Неймовірно ніжна та легка. В поясі під резинку.",
@@ -31520,12 +31492,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-18 12:30:42.294258",
       "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - чорний.",
       "photo": "photos/DR143.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOnWsRIkWUEKM06usqB30eJUccDiLVAALcL2sb_TOISLU-zQ70-pmBAQADAgADeQADPQQ",
-      "total_stock": 8,
+      "total_stock": 9,
       "sizes": [
         {
           "size": "34(134)",
@@ -31551,7 +31523,7 @@
         {
           "size": "40(152)",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 870.0
         },
