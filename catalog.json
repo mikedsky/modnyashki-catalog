@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 16:17:56",
+  "updated_at": "2026-12-19 16:48:37",
   "bot_username": "Clothesshopua_bot",
   "total_products": 728,
   "categories": [
@@ -32542,12 +32542,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-18 12:26:33.982907",
       "description": "Рукав з вирізом для пальчику.\nТканина - верх - трикотаж Алекс, низ - костюмка в серебряний міленький камінець.\nКолір - чорний.",
       "photo": "photos/DR152.jpg",
       "photo_file_id": "AgACAgIAAxkDAAKSbWslCRzWasyUwS67U1s-pnlLYn3iAAI6J2sbku0pSTsZU-tFOnxbAQADAgADeQADPQQ",
-      "total_stock": 5,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "32(128)",
@@ -32580,7 +32580,7 @@
         {
           "size": "40(152)",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 915.0
         },
