@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-19 19:22:13",
+  "updated_at": "2026-12-19 19:49:57",
   "bot_username": "Clothesshopua_bot",
-  "total_products": 728,
+  "total_products": 727,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 728
+      "count": 727
     },
     {
       "id": 1,
@@ -49,7 +49,7 @@
       "id": 7,
       "name": "Розпродаж сукні",
       "emoji": "👗",
-      "count": 66
+      "count": 65
     },
     {
       "id": 8,
@@ -19736,48 +19736,6 @@
           "size": "140",
           "color": "",
           "stock": 2,
-          "preorder_stock": -1,
-          "price": 530.0
-        }
-      ]
-    },
-    {
-      "id": 474,
-      "article": "DRD062",
-      "name": "Святкова сукня для дівчат По спигці застібається на блискавку. Позаду зав'язується на бант.",
-      "category_id": 7,
-      "category_name": "Розпродаж сукні",
-      "price": 530.0,
-      "max_price": 530.0,
-      "manual_discount": 22.0,
-      "is_new": 0,
-      "is_preorder": 0,
-      "preorder_eta": "",
-      "has_active_reserve": false,
-      "new_added_at": "2026-11-15 19:46:47",
-      "description": "Рукав - 3/4\nТканина - мереживо+євросітка+атлас.\nКолір-бургунді.\nЦіна: 680грн.-150=530грн.\nЗаміри:\nРозміри в наявності:",
-      "photo": "photos/DRD062.jpg",
-      "photo_file_id": "AgACAgIAAxkDAAINo2rIsFvTS-MgeaEjywVfJdvtJHD5AALzH2sb9i5ISrp2ubOxDvAPAQADAgADeQADPQQ",
-      "total_stock": 3,
-      "sizes": [
-        {
-          "size": "140",
-          "color": "",
-          "stock": 1,
-          "preorder_stock": -1,
-          "price": 530.0
-        },
-        {
-          "size": "146",
-          "color": "",
-          "stock": 1,
-          "preorder_stock": -1,
-          "price": 530.0
-        },
-        {
-          "size": "152",
-          "color": "",
-          "stock": 1,
           "preorder_stock": -1,
           "price": 530.0
         }
