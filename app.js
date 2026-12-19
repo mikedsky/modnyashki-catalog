@@ -8,7 +8,11 @@ if (isInTelegram) {
   } catch (_) {}
   if (tg.BackButton) {
     tg.BackButton.onClick(() => {
-      closeModal();
+      if (photoLightbox && photoLightbox.classList.contains("open")) {
+        closeLightbox();
+      } else {
+        closeModal();
+      }
     });
   }
 }
@@ -28,7 +32,12 @@ let onlyDiscount = false;
 let onlyNew = false;
 let onlyPreorder = false;
 let selectedSize = "";
+let sortMode = "default";
 let currentModalProduct = null;
+let modalPhotos = [];
+let currentPhotoIndex = 0;
+let deferredInstallPrompt = null;
+let toastTimer = null;
 
 // DOM Elements
 const searchInput = document.getElementById("searchInput");
@@ -46,15 +55,142 @@ const chipDiscount = document.getElementById("filterDiscount");
 const chipNew = document.getElementById("filterNew");
 const chipPreorder = document.getElementById("filterPreorder");
 const sizeFilterSelect = document.getElementById("sizeFilterSelect");
+const sortFilterSelect = document.getElementById("sortFilterSelect");
 const openBrowserBtn = document.getElementById("openBrowserBtn");
 const fullscreenBtn = document.getElementById("fullscreenBtn");
+const installAppBtn = document.getElementById("installAppBtn");
+const appToast = document.getElementById("appToast");
 
-// Налаштування кнопок розвороту / відкриття у браузері (безпечно для всіх клієнтів)
+// Modal Elements
+const productModal = document.getElementById("productModal");
+const modalCloseBtn = document.getElementById("modalCloseBtn");
+const modalGallery = document.getElementById("modalGallery");
+const modalImg = document.getElementById("modalImg");
+const downloadPhotoBtn = document.getElementById("downloadPhotoBtn");
+const galleryPrevBtn = document.getElementById("galleryPrevBtn");
+const galleryNextBtn = document.getElementById("galleryNextBtn");
+const galleryCounter = document.getElementById("galleryCounter");
+const modalThumbs = document.getElementById("modalThumbs");
+const modalBadges = document.getElementById("modalBadges");
+const modalArticle = document.getElementById("modalArticle");
+const copyArtBtn = document.getElementById("copyArtBtn");
+const copyDescBtn = document.getElementById("copyDescBtn");
+const modalTitle = document.getElementById("modalTitle");
+const modalPrice = document.getElementById("modalPrice");
+const modalOldPrice = document.getElementById("modalOldPrice");
+const modalDiscountTag = document.getElementById("modalDiscountTag");
+const modalSizesGrid = document.getElementById("modalSizesGrid");
+const legendPreorderItem = document.getElementById("legendPreorderItem");
+const modalDescription = document.getElementById("modalDescription");
+const btnReserveInBot = document.getElementById("btnReserveInBot");
+const btnOrderInBot = document.getElementById("btnOrderInBot");
+
+// Lightbox Elements
+const photoLightbox = document.getElementById("photoLightbox");
+const lightboxStage = document.getElementById("lightboxStage");
+const lightboxImg = document.getElementById("lightboxImg");
+const lightboxCounter = document.getElementById("lightboxCounter");
+const lightboxPrevBtn = document.getElementById("lightboxPrevBtn");
+const lightboxNextBtn = document.getElementById("lightboxNextBtn");
+const lightboxDownloadBtn = document.getElementById("lightboxDownloadBtn");
+const lightboxCloseBtn = document.getElementById("lightboxCloseBtn");
+
+function showToast(msg, durationMs = 2200) {
+  if (!appToast) return;
+  appToast.textContent = msg;
+  appToast.classList.add("show");
+  if (toastTimer) clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => {
+    appToast.classList.remove("show");
+  }, durationMs);
+}
+
+function copyTextToClipboard(text) {
+  if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+    return navigator.clipboard.writeText(text).catch(() => fallbackCopyText(text));
+  }
+  return fallbackCopyText(text);
+}
+
+function fallbackCopyText(text) {
+  return new Promise((resolve, reject) => {
+    try {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      const ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      if (ok) resolve();
+      else reject(new Error("Copy failed"));
+    } catch (e) {
+      reject(e);
+    }
+  });
+}
+
+// Налаштування кнопок розвороту, браузера та встановлення на головний екран (PWA / Telegram Home Screen)
 function setupWindowControls() {
+  // Реєстрація Service Worker для PWA (тільки по HTTPS / localhost)
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+    navigator.serviceWorker.register("sw.js").catch(() => {});
+  }
+
+  const isStandalone =
+    window.matchMedia?.("(display-mode: standalone)").matches ||
+    window.navigator.standalone === true;
+  const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent || "");
+
+  if (installAppBtn) {
+    if (isInTelegram && typeof tg.addToHomeScreen === "function") {
+      installAppBtn.style.display = "inline-flex";
+      installAppBtn.title = "Додати ярлик на екран смартфона";
+      installAppBtn.addEventListener("click", () => {
+        try {
+          tg.addToHomeScreen();
+          if (tg?.HapticFeedback) tg.HapticFeedback.impactOccurred("light");
+        } catch (_) {
+          showToast("Відкрийте меню ⋮ вгорі → «Додати на головний екран»", 3200);
+        }
+      });
+    } else if (!isInTelegram && !isStandalone) {
+      window.addEventListener("beforeinstallprompt", (e) => {
+        e.preventDefault();
+        deferredInstallPrompt = e;
+        installAppBtn.style.display = "inline-flex";
+      });
+      if (isIOS) {
+        installAppBtn.style.display = "inline-flex";
+      }
+      installAppBtn.addEventListener("click", async () => {
+        if (deferredInstallPrompt) {
+          deferredInstallPrompt.prompt();
+          try {
+            await deferredInstallPrompt.userChoice;
+          } catch (_) {}
+          deferredInstallPrompt = null;
+          installAppBtn.style.display = "none";
+        } else if (isIOS) {
+          showToast("Safari: натисніть «Поділитися» ⬆️ → «На екран «Домой»»", 3800);
+        } else {
+          showToast("Меню браузера ⋮ → «Встановити додаток»", 3200);
+        }
+      });
+    }
+  }
+
   if (!isInTelegram) return;
 
   if (openBrowserBtn) {
-    const isDesktopClient = tg.platform === "tdesktop" || tg.platform === "macos" || tg.platform === "web" || tg.platform === "weba" || tg.platform === "webk";
+    const isDesktopClient =
+      tg.platform === "tdesktop" ||
+      tg.platform === "macos" ||
+      tg.platform === "web" ||
+      tg.platform === "weba" ||
+      tg.platform === "webk";
     openBrowserBtn.textContent = isDesktopClient ? "🌐 У браузері" : "🌐";
     openBrowserBtn.style.display = "inline-flex";
     openBrowserBtn.addEventListener("click", () => {
@@ -112,20 +248,19 @@ function isPreorderProduct(p) {
   return cn.includes("передзамовлен");
 }
 
-// Modal Elements
-const productModal = document.getElementById("productModal");
-const modalCloseBtn = document.getElementById("modalCloseBtn");
-const modalImg = document.getElementById("modalImg");
-const modalBadges = document.getElementById("modalBadges");
-const modalArticle = document.getElementById("modalArticle");
-const copyArtBtn = document.getElementById("copyArtBtn");
-const modalTitle = document.getElementById("modalTitle");
-const modalPrice = document.getElementById("modalPrice");
-const modalOldPrice = document.getElementById("modalOldPrice");
-const modalDiscountTag = document.getElementById("modalDiscountTag");
-const modalSizesGrid = document.getElementById("modalSizesGrid");
-const modalDescription = document.getElementById("modalDescription");
-const btnOrderInBot = document.getElementById("btnOrderInBot");
+function getProductPhotos(prod) {
+  if (!prod) return ["placeholder.svg"];
+  const list = [];
+  if (Array.isArray(prod.photos) && prod.photos.length > 0) {
+    prod.photos.forEach((p) => {
+      if (p && !list.includes(p)) list.push(p);
+    });
+  }
+  if (list.length === 0 && prod.photo) {
+    list.push(prod.photo);
+  }
+  return list.length > 0 ? list : ["placeholder.svg"];
+}
 
 // 1. Ініціалізація та завантаження каталогу
 async function initApp() {
@@ -208,43 +343,30 @@ function populateSizesFilter() {
   });
 }
 
-// 4. Фільтрація товарів
+// 4. Фільтрація та сортування товарів
 function applyFilters() {
   filteredProducts = allProducts.filter((p) => {
-    // Категорія
     if (activeCategoryId !== 0 && p.category_id !== activeCategoryId) {
       return false;
     }
-
-    // Тільки в наявності
     if (onlyInStock && (!p.total_stock || p.total_stock <= 0)) {
       return false;
     }
-
-    // Тільки зі знижкою
     if (onlyDiscount && (!p.manual_discount || p.manual_discount <= 0)) {
       return false;
     }
-
-    // Тільки новинки
     if (onlyNew && !p.is_new) {
       return false;
     }
-
-    // Тільки передзамовлення
     if (onlyPreorder && !isPreorderProduct(p)) {
       return false;
     }
-
-    // Фільтр за конкретним розміром
     if (selectedSize) {
       const hasSize = (p.sizes || []).some(
         (s) => s.size && s.size.trim().toLowerCase() === selectedSize.toLowerCase() && s.stock > 0
       );
       if (!hasSize) return false;
     }
-
-    // Пошуковий запит
     if (searchQuery) {
       const q = searchQuery.toLowerCase();
       const inArt = (p.article || "").toLowerCase().includes(q);
@@ -252,12 +374,15 @@ function applyFilters() {
       const inDesc = (p.description || "").toLowerCase().includes(q);
       if (!inArt && !inName && !inDesc) return false;
     }
-
     return true;
   });
 
-  // Коли увімкнено фільтр «Новинки» — показуємо спочатку найсвіжіші додані/оновлені у новинках!
-  if (onlyNew) {
+  // Сортування
+  if (sortMode === "price_asc") {
+    filteredProducts.sort((a, b) => Number(a.price || 0) - Number(b.price || 0));
+  } else if (sortMode === "price_desc") {
+    filteredProducts.sort((a, b) => Number(b.price || 0) - Number(a.price || 0));
+  } else if (sortMode === "newest" || onlyNew) {
     filteredProducts.sort((a, b) => {
       const ta = String(a.new_added_at || "");
       const tb = String(b.new_added_at || "");
@@ -289,7 +414,6 @@ function loadMoreProducts() {
     const card = document.createElement("div");
     card.className = "product-card";
 
-    // Бейджі
     let badgesHtml = "";
     if (isPreorderProduct(prod)) {
       badgesHtml += `<span class="badge badge-preorder">✈️ Передзамовлення</span>`;
@@ -308,33 +432,23 @@ function loadMoreProducts() {
       }
     }
 
-    // Ціна (підтримка діапазону цін, якщо розміри мають різну ціну)
     const minBaseP = Number(prod.price || 0);
     const maxBaseP = Number(prod.max_price && prod.max_price > minBaseP ? prod.max_price : minBaseP);
     const hasPriceRange = Math.round(maxBaseP) > Math.round(minBaseP);
     const discFrac = prod.manual_discount && prod.manual_discount > 0 ? Math.min(prod.manual_discount, 99) / 100 : 0;
 
     let priceLabel = hasPriceRange
-      ? `${Math.round(minBaseP * (1 - discFrac))} – ${Math.round(maxBaseP * (1 - discFrac))} грн`
-      : `${Math.round(minBaseP * (1 - discFrac))} грн`;
+      ? `${Math.round(minBaseP)} – ${Math.round(maxBaseP)} грн`
+      : `${Math.round(minBaseP)} грн`;
 
     let oldPriceHtml = "";
     if (discFrac > 0) {
-      // Якщо в базі prod.price вже зі знижкою або базовий: відштовхуємося від поточної формули вітрини
       const oldMin = Math.round(minBaseP / (1 - discFrac));
       const oldMax = Math.round(maxBaseP / (1 - discFrac));
       const oldStr = hasPriceRange ? `${oldMin}–${oldMax} грн` : `${oldMin} грн`;
-      priceLabel = hasPriceRange
-        ? `${Math.round(minBaseP)} – ${Math.round(maxBaseP)} грн`
-        : `${Math.round(minBaseP)} грн`;
       oldPriceHtml = `<span class="card-old-price">${oldStr}</span>`;
-    } else {
-      priceLabel = hasPriceRange
-        ? `${Math.round(minBaseP)} – ${Math.round(maxBaseP)} грн`
-        : `${Math.round(minBaseP)} грн`;
     }
 
-    // Розміри
     let sizesHtml = "";
     if (prod.sizes && prod.sizes.length > 0) {
       const inStockSizes = prod.sizes.filter((s) => s.stock > 0);
@@ -384,15 +498,223 @@ window.addEventListener("scroll", () => {
   }
 });
 
-// 7. Відкриття та закриття модального вікна
+// 7. Галерея та завантаження фото
+function updateGalleryView() {
+  const total = modalPhotos.length;
+  if (currentPhotoIndex < 0) currentPhotoIndex = total - 1;
+  if (currentPhotoIndex >= total) currentPhotoIndex = 0;
+
+  const src = modalPhotos[currentPhotoIndex] || "placeholder.svg";
+  modalImg.src = src;
+  modalImg.onerror = () => { modalImg.src = "placeholder.svg"; };
+
+  if (photoLightbox && photoLightbox.classList.contains("open")) {
+    lightboxImg.src = src;
+    lightboxCounter.textContent = `${currentPhotoIndex + 1}/${total}`;
+  }
+
+  const hasMultiple = total > 1;
+  if (galleryPrevBtn) galleryPrevBtn.style.display = hasMultiple ? "flex" : "none";
+  if (galleryNextBtn) galleryNextBtn.style.display = hasMultiple ? "flex" : "none";
+  if (lightboxPrevBtn) lightboxPrevBtn.style.display = hasMultiple ? "flex" : "none";
+  if (lightboxNextBtn) lightboxNextBtn.style.display = hasMultiple ? "flex" : "none";
+  if (galleryCounter) {
+    galleryCounter.style.display = hasMultiple ? "block" : "none";
+    galleryCounter.textContent = `${currentPhotoIndex + 1}/${total}`;
+  }
+
+  if (modalThumbs) {
+    modalThumbs.querySelectorAll(".modal-thumb").forEach((el, idx) => {
+      el.classList.toggle("active", idx === currentPhotoIndex);
+    });
+  }
+}
+
+function renderModalThumbs() {
+  if (!modalThumbs) return;
+  modalThumbs.innerHTML = "";
+  if (modalPhotos.length <= 1) {
+    modalThumbs.style.display = "none";
+    return;
+  }
+  modalThumbs.style.display = "flex";
+  modalPhotos.forEach((src, idx) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = `modal-thumb ${idx === currentPhotoIndex ? "active" : ""}`;
+    btn.innerHTML = `<img src="${escapeHtml(src)}" alt="Фото ${idx + 1}" loading="lazy">`;
+    const thumbImg = btn.querySelector("img");
+    thumbImg.onerror = () => {
+      btn.style.display = "none";
+    };
+    btn.addEventListener("click", () => {
+      currentPhotoIndex = idx;
+      if (tg?.HapticFeedback) tg.HapticFeedback.selectionChanged();
+      updateGalleryView();
+    });
+    modalThumbs.appendChild(btn);
+  });
+}
+
+async function downloadCurrentPhoto(triggerBtn) {
+  if (!currentModalProduct) return;
+  const relSrc = modalPhotos[currentPhotoIndex] || currentModalProduct.photo;
+  if (!relSrc || relSrc === "placeholder.svg") {
+    showToast("Фото недоступне для завантаження");
+    return;
+  }
+
+  const absUrl = new URL(relSrc, window.location.href).href;
+  const safeArt = String(currentModalProduct.article || `product_${currentModalProduct.id}`)
+    .replace(/[^a-zA-Z0-9_-]/g, "_");
+  const suffix = currentPhotoIndex > 0 ? `_${currentPhotoIndex + 1}` : "";
+  const fileName = `${safeArt}${suffix}.jpg`;
+
+  if (tg?.HapticFeedback) tg.HapticFeedback.impactOccurred("light");
+
+  // 1. Нативне завантаження через Telegram Bot API 8.0+ (найкраще працює на iOS та Android)
+  if (isInTelegram && typeof tg.downloadFile === "function") {
+    try {
+      tg.downloadFile({ url: absUrl, file_name: fileName }, (accepted) => {
+        if (accepted !== false) {
+          showToast("⬇️ Фото завантажується...");
+        }
+      });
+      if (triggerBtn && triggerBtn === downloadPhotoBtn) {
+        downloadPhotoBtn.classList.add("done");
+        setTimeout(() => downloadPhotoBtn.classList.remove("done"), 1400);
+      }
+      return;
+    } catch (_) {}
+  }
+
+  // 2. Звичайний браузер або старіші клієнти — пробуємо Blob download
+  try {
+    const resp = await fetch(absUrl);
+    if (!resp.ok) throw new Error("HTTP " + resp.status);
+    const blob = await resp.blob();
+    const blobUrl = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = blobUrl;
+    a.download = fileName;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(() => URL.revokeObjectURL(blobUrl), 3000);
+    if (triggerBtn && triggerBtn === downloadPhotoBtn) {
+      downloadPhotoBtn.classList.add("done");
+      setTimeout(() => downloadPhotoBtn.classList.remove("done"), 1400);
+    }
+    showToast("✅ Фото збережено!");
+    return;
+  } catch (_) {}
+
+  // 3. Резервний варіант — відкрити фото напряму
+  if (isInTelegram && typeof tg.openLink === "function") {
+    tg.openLink(absUrl);
+  } else {
+    window.open(absUrl, "_blank");
+  }
+}
+
+// Свайпи для галереї та повноекранного перегляду
+function bindSwipe(el, onSwipeLeft, onSwipeRight) {
+  if (!el) return;
+  let startX = 0;
+  let startY = 0;
+  el.addEventListener("touchstart", (e) => {
+    if (!e.touches || e.touches.length !== 1) return;
+    startX = e.touches[0].clientX;
+    startY = e.touches[0].clientY;
+  }, { passive: true });
+  el.addEventListener("touchend", (e) => {
+    if (!e.changedTouches || e.changedTouches.length !== 1) return;
+    const dx = e.changedTouches[0].clientX - startX;
+    const dy = e.changedTouches[0].clientY - startY;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.2) {
+      if (dx < 0) onSwipeLeft();
+      else onSwipeRight();
+    }
+  }, { passive: true });
+}
+
+bindSwipe(
+  modalGallery,
+  () => { if (modalPhotos.length > 1) { currentPhotoIndex++; updateGalleryView(); } },
+  () => { if (modalPhotos.length > 1) { currentPhotoIndex--; updateGalleryView(); } }
+);
+bindSwipe(
+  lightboxStage,
+  () => { if (modalPhotos.length > 1) { currentPhotoIndex++; updateGalleryView(); } },
+  () => { if (modalPhotos.length > 1) { currentPhotoIndex--; updateGalleryView(); } }
+);
+
+function openLightbox() {
+  if (!photoLightbox || modalPhotos.length === 0) return;
+  const src = modalPhotos[currentPhotoIndex] || "placeholder.svg";
+  lightboxImg.src = src;
+  lightboxCounter.textContent = `${currentPhotoIndex + 1}/${modalPhotos.length}`;
+  photoLightbox.classList.add("open");
+  if (tg?.HapticFeedback) tg.HapticFeedback.impactOccurred("light");
+}
+
+function closeLightbox() {
+  if (!photoLightbox) return;
+  photoLightbox.classList.remove("open");
+}
+
+// 8. Побудова тексту опису для копіювання (БЕЗ дроп-ціни!)
+function buildFullDescriptionText(prod) {
+  const modalIsPreorder = isPreorderProduct(prod);
+  const parts = [];
+  if (modalIsPreorder) {
+    parts.push(
+      prod.preorder_eta
+        ? `✈️ Передзамовлення • Орієнтовне прибуття: ${prod.preorder_eta}`
+        : "✈️ Доступно за передзамовленням (відправка після прибуття партії)."
+    );
+  }
+  const desc = (prod.description || "").trim();
+  const meas = (prod.measurements || "").trim();
+  if (desc) parts.push(desc);
+  if (meas && !desc.includes(meas.slice(0, Math.min(30, meas.length)))) {
+    parts.push(`📐 Заміри:\n${meas}`);
+  }
+  return parts.join("\n\n").trim();
+}
+
+function buildCopyableClientPost(prod) {
+  const lines = [];
+  if (prod.name) lines.push(prod.name.trim());
+  const desc = (prod.description || "").trim();
+  const meas = (prod.measurements || "").trim();
+  if (desc) lines.push(desc);
+  if (meas && !desc.includes(meas.slice(0, Math.min(30, meas.length)))) {
+    lines.push(`Заміри:\n${meas}`);
+  }
+  const modalIsPreorder = isPreorderProduct(prod);
+  const availSizes = (prod.sizes || [])
+    .filter((s) => s.stock > 0 || (modalIsPreorder && (typeof s.preorder_stock !== "number" || s.preorder_stock !== 0)))
+    .map((s) => (s.color ? `${s.size} (${s.color})` : s.size))
+    .filter(Boolean);
+  if (availSizes.length > 0) {
+    lines.push(`Розміри: ${availSizes.join(", ")}`);
+  }
+  return lines.join("\n\n").trim();
+}
+
+// 9. Відкриття та закриття модального вікна
 function openModal(prod) {
   currentModalProduct = prod;
+  modalPhotos = getProductPhotos(prod);
+  currentPhotoIndex = 0;
 
-  modalImg.src = prod.photo || "placeholder.svg";
+  renderModalThumbs();
+  updateGalleryView();
+
   modalArticle.textContent = `Арт: ${prod.article || "—"}`;
   modalTitle.textContent = prod.name || prod.article;
 
-  // Ціни (включно з діапазоном для різноцінових ростовок)
   const mMinP = Number(prod.price || 0);
   const mMaxP = Number(prod.max_price && prod.max_price > mMinP ? prod.max_price : mMinP);
   const mHasRange = Math.round(mMaxP) > Math.round(mMinP);
@@ -412,9 +734,14 @@ function openModal(prod) {
     modalDiscountTag.style.display = "none";
   }
 
-  // Розміри
+  // Кольорові плитки розмірів (як на референсі: вільно / на броні / передзамовлення / закінчився)
   modalSizesGrid.innerHTML = "";
   const modalIsPreorder = isPreorderProduct(prod);
+  if (legendPreorderItem) {
+    legendPreorderItem.style.display = modalIsPreorder ? "inline-flex" : "none";
+  }
+
+  let canReserveAny = false;
   if (prod.sizes && prod.sizes.length > 0) {
     const uniqSzPrices = new Set(
       prod.sizes.map((s) => Math.round(Number(s.price || mMinP))).filter((v) => v > 0)
@@ -422,41 +749,81 @@ function openModal(prod) {
     const showPerSizePrice = uniqSzPrices.size >= 2;
     prod.sizes.forEach((s) => {
       const item = document.createElement("div");
-      const isOut = s.stock <= 0;
+      const stockQty = Number(s.stock || 0);
+      const resQty = Number(s.reserved || 0);
       const preSt = typeof s.preorder_stock === "number" ? s.preorder_stock : -1;
-      const isPreSize = isOut && modalIsPreorder && preSt !== 0;
-      const sp = Math.round(Number(s.price || mMinP));
-      const spSuffix = showPerSizePrice && sp > 0 ? ` — <b>${sp} грн</b>` : "";
-      item.className = `size-item-card ${isOut && !isPreSize ? "out" : ""}`;
-      let badgeLabel = `${s.stock} шт.`;
-      if (!isOut && modalIsPreorder && preSt > 0) {
-        badgeLabel = `${s.stock} шт. • ✈️ +${preSt} у дорозі`;
-      } else if (isPreSize) {
-        badgeLabel = preSt > 0 ? `✈️ В дорозі: ${preSt} шт.` : "✈️ Під замовлення";
-      } else if (isOut) {
-        badgeLabel = preSt === 0 && modalIsPreorder ? "Ліміт вичерпано" : "Немає";
+      const preResQty = Number(s.preorder_reserved || 0);
+      const isOut = stockQty <= 0;
+      const isReservedOnly = isOut && resQty > 0;
+      const isPreSize = isOut && !isReservedOnly && modalIsPreorder && preSt !== 0;
+      const isPreReservedOnly = isOut && !isReservedOnly && modalIsPreorder && preSt === 0 && preResQty > 0;
+
+      if (!isOut || isReservedOnly || isPreSize || isPreReservedOnly) {
+        canReserveAny = true;
       }
-      const safeSize = escapeHtml(s.size);
-      const safeColor = s.color ? `(${escapeHtml(s.color)})` : "";
+
+      let tileClass = "out";
+      let badgeClass = "zero";
+      let badgeLabel = "закінчився";
+
+      if (!isOut) {
+        tileClass = "avail";
+        badgeClass = "";
+        badgeLabel = `${stockQty} шт. вільно`;
+        if (modalIsPreorder && preSt > 0) {
+          badgeLabel += ` • ✈️+${preSt}`;
+        }
+      } else if (isReservedOnly) {
+        tileClass = "reserved";
+        badgeClass = "reserved";
+        badgeLabel = "на броні";
+      } else if (isPreSize) {
+        tileClass = "preorder";
+        badgeClass = "preorder";
+        badgeLabel = preSt > 0 ? `✈️ ${preSt} шт.` : "✈️ під замовл.";
+      } else if (isPreReservedOnly) {
+        tileClass = "reserved";
+        badgeClass = "reserved";
+        badgeLabel = "✈️ на броні";
+      }
+
+      const sp = Math.round(Number(s.price || mMinP));
+      const colorPart = s.color ? ` (${escapeHtml(s.color)})` : "";
+      const priceSubHtml = showPerSizePrice && sp > 0 ? `<span class="size-tile-sub">${sp} грн</span>` : "";
+
+      item.className = `size-item-card ${tileClass}`;
       item.innerHTML = `
-        <span>р. ${safeSize} ${safeColor}${spSuffix}</span>
-        <span class="size-stock-badge ${isOut && !isPreSize ? "zero" : ""}">${escapeHtml(badgeLabel)}</span>
+        <span class="size-tile-label">${escapeHtml(s.size)}${colorPart}</span>
+        <span class="size-stock-badge ${badgeClass}">${escapeHtml(badgeLabel)}</span>
+        ${priceSubHtml}
       `;
       modalSizesGrid.appendChild(item);
     });
   } else {
-    modalSizesGrid.innerHTML = `<p style="font-size: 13px; color: var(--hint-color);">Розміри уточнюйте в боті</p>`;
+    modalSizesGrid.innerHTML = `<p style="font-size: 13px; color: var(--hint-color); grid-column: 1/-1;">Розміри уточнюйте в боті</p>`;
   }
 
-  // Опис (плюс дата прибуття для передзамовлення, якщо задана)
-  const etaPrefix = modalIsPreorder && prod.preorder_eta ? `✈️ Передзамовлення • Орієнтовне прибуття: ${prod.preorder_eta}\n\n` : (modalIsPreorder ? "✈️ Доступно за передзамовленням (відправка після прибуття партії).\n\n" : "");
-  const fullModalDesc = etaPrefix + (prod.description || "");
-  if (fullModalDesc.trim()) {
-    modalDescription.textContent = fullModalDesc.trim();
+  // Опис та заміри
+  const fullModalDesc = buildFullDescriptionText(prod);
+  if (fullModalDesc) {
+    modalDescription.textContent = fullModalDesc;
     document.getElementById("modalDescSection").style.display = "block";
   } else {
     document.getElementById("modalDescSection").style.display = "none";
   }
+
+  // Кнопки дій внизу
+  if (btnReserveInBot) {
+    btnReserveInBot.style.display = canReserveAny || prod.has_active_reserve ? "flex" : "none";
+  }
+  if (btnOrderInBot) {
+    const isPurePreorder = modalIsPreorder && (!prod.total_stock || prod.total_stock <= 0);
+    btnOrderInBot.textContent = isPurePreorder ? "✈️ Передзамовити" : "🛒 Замовити в боті";
+  }
+
+  // Скидаємо скрол модалки нагору
+  const scrollBody = productModal.querySelector(".modal-scroll-body");
+  if (scrollBody) scrollBody.scrollTop = 0;
 
   productModal.classList.add("open");
   document.body.style.overflow = "hidden";
@@ -466,56 +833,144 @@ function openModal(prod) {
 }
 
 function closeModal() {
+  closeLightbox();
   productModal.classList.remove("open");
   document.body.style.overflow = "";
   currentModalProduct = null;
   if (tg?.BackButton) tg.BackButton.hide();
 }
 
-modalCloseBtn.addEventListener("click", closeModal);
-productModal.addEventListener("click", (e) => {
-  if (e.target === productModal) closeModal();
-});
-
-// Копіювання артикулу
-copyArtBtn.addEventListener("click", () => {
-  if (!currentModalProduct || !currentModalProduct.article) return;
-  navigator.clipboard.writeText(currentModalProduct.article).then(() => {
-    copyArtBtn.textContent = "✅ Скопійовано!";
-    if (tg?.HapticFeedback) tg.HapticFeedback.notificationOccurred("success");
-    setTimeout(() => {
-      copyArtBtn.textContent = "📋 Копіювати";
-    }, 1500);
-  });
-});
-
-// Кнопка переходу в бот
-btnOrderInBot.addEventListener("click", () => {
+function openProductInBot(mode) {
   if (!currentModalProduct) return;
   const cleanArt = String(currentModalProduct.article || "").trim();
-  const startParam = /^[A-Za-z0-9_-]{1,50}$/.test(cleanArt)
-    ? `art_${cleanArt}`
-    : `prod_${currentModalProduct.id}`;
+  const validArt = /^[A-Za-z0-9_-]{1,50}$/.test(cleanArt);
+
+  let startParam;
+  if (mode === "reserve") {
+    startParam = validArt ? `res_${cleanArt}` : `resprod_${currentModalProduct.id}`;
+  } else {
+    startParam = validArt ? `art_${cleanArt}` : `prod_${currentModalProduct.id}`;
+  }
 
   if (tg?.HapticFeedback) tg.HapticFeedback.impactOccurred("medium");
 
   const targetBot = botUsername || "Clothesshopua_bot";
   const botLink = `https://t.me/${targetBot}?start=${startParam}`;
 
-  // Якщо WebApp запущено всередині Telegram — переходимо в бота через SDK; у звичайному браузері — напряму за посиланням
   if (isInTelegram && typeof tg?.openTelegramLink === "function") {
     tg.openTelegramLink(botLink);
     setTimeout(() => {
-      try {
-        tg.close();
-      } catch (_) {}
+      try { tg.close(); } catch (_) {}
     }, 150);
   } else {
     window.open(botLink, "_blank") || (window.location.href = botLink);
   }
+}
+
+// Обробники модалки та галереї
+modalCloseBtn.addEventListener("click", closeModal);
+productModal.addEventListener("click", (e) => {
+  if (e.target === productModal) closeModal();
 });
 
-// 8. Слухачі пошуку та фільтрів
+if (modalImg) {
+  modalImg.addEventListener("click", openLightbox);
+}
+if (downloadPhotoBtn) {
+  downloadPhotoBtn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    downloadCurrentPhoto(downloadPhotoBtn);
+  });
+}
+if (galleryPrevBtn) {
+  galleryPrevBtn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    currentPhotoIndex--;
+    updateGalleryView();
+  });
+}
+if (galleryNextBtn) {
+  galleryNextBtn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    currentPhotoIndex++;
+    updateGalleryView();
+  });
+}
+
+if (lightboxCloseBtn) lightboxCloseBtn.addEventListener("click", closeLightbox);
+if (lightboxDownloadBtn) lightboxDownloadBtn.addEventListener("click", () => downloadCurrentPhoto(lightboxDownloadBtn));
+if (lightboxPrevBtn) {
+  lightboxPrevBtn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    currentPhotoIndex--;
+    updateGalleryView();
+  });
+}
+if (lightboxNextBtn) {
+  lightboxNextBtn.addEventListener("click", (e) => {
+    e.stopPropagation();
+    currentPhotoIndex++;
+    updateGalleryView();
+  });
+}
+if (photoLightbox) {
+  photoLightbox.addEventListener("click", (e) => {
+    if (e.target === photoLightbox || e.target === lightboxStage) closeLightbox();
+  });
+}
+
+document.addEventListener("keydown", (e) => {
+  if (photoLightbox && photoLightbox.classList.contains("open")) {
+    if (e.key === "Escape") closeLightbox();
+    else if (e.key === "ArrowLeft" && modalPhotos.length > 1) { currentPhotoIndex--; updateGalleryView(); }
+    else if (e.key === "ArrowRight" && modalPhotos.length > 1) { currentPhotoIndex++; updateGalleryView(); }
+  } else if (productModal.classList.contains("open")) {
+    if (e.key === "Escape") closeModal();
+    else if (e.key === "ArrowLeft" && modalPhotos.length > 1) { currentPhotoIndex--; updateGalleryView(); }
+    else if (e.key === "ArrowRight" && modalPhotos.length > 1) { currentPhotoIndex++; updateGalleryView(); }
+  }
+});
+
+// Копіювання артикулу
+copyArtBtn.addEventListener("click", () => {
+  if (!currentModalProduct || !currentModalProduct.article) return;
+  copyTextToClipboard(currentModalProduct.article).then(() => {
+    copyArtBtn.textContent = "✅ Скопійовано!";
+    copyArtBtn.classList.add("copied");
+    if (tg?.HapticFeedback) tg.HapticFeedback.notificationOccurred("success");
+    setTimeout(() => {
+      copyArtBtn.textContent = "📋 Артикул";
+      copyArtBtn.classList.remove("copied");
+    }, 1500);
+  });
+});
+
+// Копіювання опису та замірів (без дроп-ціни!)
+if (copyDescBtn) {
+  copyDescBtn.addEventListener("click", () => {
+    if (!currentModalProduct) return;
+    const postText = buildCopyableClientPost(currentModalProduct);
+    if (!postText) return;
+    copyTextToClipboard(postText).then(() => {
+      copyDescBtn.textContent = "✅ Скопійовано!";
+      copyDescBtn.classList.add("copied");
+      showToast("📋 Опис і заміри скопійовано (без дроп-ціни)");
+      if (tg?.HapticFeedback) tg.HapticFeedback.notificationOccurred("success");
+      setTimeout(() => {
+        copyDescBtn.textContent = "📋 Копіювати опис";
+        copyDescBtn.classList.remove("copied");
+      }, 1700);
+    });
+  });
+}
+
+// Кнопки переходу в бот (Забронювати / Замовити)
+if (btnReserveInBot) {
+  btnReserveInBot.addEventListener("click", () => openProductInBot("reserve"));
+}
+btnOrderInBot.addEventListener("click", () => openProductInBot("order"));
+
+// 10. Слухачі пошуку, фільтрів та сортування
 searchInput.addEventListener("input", (e) => {
   searchQuery = e.target.value.trim();
   searchClearBtn.style.display = searchQuery ? "flex" : "none";
@@ -566,6 +1021,14 @@ sizeFilterSelect.addEventListener("change", (e) => {
   applyFilters();
 });
 
+if (sortFilterSelect) {
+  sortFilterSelect.addEventListener("change", (e) => {
+    sortMode = e.target.value || "default";
+    if (tg?.HapticFeedback) tg.HapticFeedback.selectionChanged();
+    applyFilters();
+  });
+}
+
 resetFiltersBtn.addEventListener("click", () => {
   activeCategoryId = 0;
   searchQuery = "";
@@ -574,6 +1037,7 @@ resetFiltersBtn.addEventListener("click", () => {
   onlyNew = false;
   onlyPreorder = false;
   selectedSize = "";
+  sortMode = "default";
 
   searchInput.value = "";
   searchClearBtn.style.display = "none";
@@ -582,6 +1046,7 @@ resetFiltersBtn.addEventListener("click", () => {
   chipNew.classList.remove("active");
   if (chipPreorder) chipPreorder.classList.remove("active");
   sizeFilterSelect.value = "";
+  if (sortFilterSelect) sortFilterSelect.value = "default";
 
   renderCategories();
   applyFilters();
