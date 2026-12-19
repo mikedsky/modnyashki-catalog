@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 17:49:56",
+  "updated_at": "2026-12-19 18:20:38",
   "bot_username": "Clothesshopua_bot",
   "total_products": 728,
   "categories": [
@@ -31567,7 +31567,7 @@
       "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - чорний.",
       "photo": "photos/DR143.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJOnWsRIkWUEKM06usqB30eJUccDiLVAALcL2sb_TOISLU-zQ70-pmBAQADAgADeQADPQQ",
-      "total_stock": 7,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "34(134)",
@@ -31586,7 +31586,7 @@
         {
           "size": "38(146)",
           "color": "",
-          "stock": 1,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 870.0
         },
@@ -32283,12 +32283,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-15 23:46:12.051455",
       "description": "Тканина: креп - стрейч з ніжними стразиками.",
       "photo": "photos/DR149.jpg",
       "photo_file_id": "AgACAgIAAxkDAAKHAAFrIbPN3S2VdWwblU3btdlXGlhT1wACdClrG5_NEElPb91jNbAB4wEAAwIAA3gAAz0E",
-      "total_stock": 3,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "152",
@@ -32300,7 +32300,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 960.0
         },
@@ -32430,17 +32430,17 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-18 12:23:28.760973",
       "description": "Пояс штанів на резинці. Знизу із затяжками. Є кишені.\nТканина - альпака.\nКолір - слива в шоколаді.",
       "photo": "photos/GEN191.jpg",
       "photo_file_id": "AgACAgIAAxkDAAKSa2slCKzGKbjHOJa0y-G7IRaE5t2_AAI3J2sbku0pSbhhvm0oHQf7AQADAgADdwADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 1220.0
         },
