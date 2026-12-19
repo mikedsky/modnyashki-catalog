@@ -3,10 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#e91e63">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="МОДНЯШКИ">
   <title>МОДНЯШКИ — Каталог товарів</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
   <!-- Telegram WebApp SDK -->
   <script src="https://telegram.org/js/telegram-web-app.js"></script>
-  <link rel="stylesheet" href="style.css?v=20261212">
+  <link rel="stylesheet" href="style.css?v=20261220">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -23,6 +30,7 @@
         </div>
       </div>
       <div class="header-actions">
+        <button class="header-action-btn" id="installAppBtn" title="Додати на екран смартфона" style="display: none;">📲</button>
         <button class="header-action-btn" id="fullscreenBtn" title="На весь екран" style="display: none;">⛶</button>
         <button class="header-action-btn" id="openBrowserBtn" title="Відкрити у браузері на весь екран" style="display: none;">🌐</button>
         <div class="header-badge" id="totalCountBadge">0 шт.</div>
@@ -54,6 +62,14 @@
           <option value="">📏 Всі розміри</option>
         </select>
       </div>
+      <div class="size-filter-wrapper">
+        <select id="sortFilterSelect" class="size-select" aria-label="Сортування">
+          <option value="default">↕️ За замовчуванням</option>
+          <option value="newest">🆕 Спочатку нові</option>
+          <option value="price_asc">⬆️ Спочатку дешевші</option>
+          <option value="price_desc">⬇️ Спочатку дорожчі</option>
+        </select>
+      </div>
     </div>
   </header>
 
@@ -80,22 +96,36 @@
   <!-- Спливаюче вікно деталей товару (Modal) -->
   <div class="modal-backdrop" id="productModal">
     <div class="modal-card">
-      <button class="modal-close" id="modalCloseBtn">✕</button>
-      
+      <button class="modal-close" id="modalCloseBtn" aria-label="Закрити">✕</button>
+
       <div class="modal-scroll-body">
-        <div class="modal-gallery">
+        <div class="modal-gallery" id="modalGallery">
           <img id="modalImg" src="" alt="Товар">
+          <button class="gallery-download-btn" id="downloadPhotoBtn" title="Завантажити фото" aria-label="Завантажити фото">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+          </button>
+          <button class="gallery-nav gallery-prev" id="galleryPrevBtn" aria-label="Попереднє фото" style="display: none;">‹</button>
+          <button class="gallery-nav gallery-next" id="galleryNextBtn" aria-label="Наступне фото" style="display: none;">›</button>
+          <div class="gallery-zoom-hint" id="galleryZoomHint" title="Натисніть на фото для збільшення">🔍</div>
+          <div class="gallery-counter" id="galleryCounter" style="display: none;">1/1</div>
           <div class="modal-badges" id="modalBadges"></div>
         </div>
+
+        <!-- Мініатюри додаткових фото -->
+        <div class="modal-thumbs" id="modalThumbs" style="display: none;"></div>
 
         <div class="modal-content">
           <div class="modal-art-row">
             <span class="modal-art" id="modalArticle"></span>
-            <button class="copy-art-btn" id="copyArtBtn" title="Скопіювати артикул">📋 Копіювати</button>
+            <button class="copy-art-btn" id="copyArtBtn" title="Скопіювати артикул">📋 Артикул</button>
           </div>
 
           <h2 class="modal-title" id="modalTitle"></h2>
-          
+
           <div class="modal-price-row">
             <span class="modal-price" id="modalPrice"></span>
             <span class="modal-old-price" id="modalOldPrice"></span>
@@ -104,27 +134,60 @@
 
           <!-- Наявність розмірів -->
           <div class="modal-section">
-            <h4 class="section-title">Розміри в наявності:</h4>
+            <h4 class="section-title">Наявність за розмірами:</h4>
             <div class="sizes-grid" id="modalSizesGrid"></div>
+            <div class="sizes-legend" id="modalSizesLegend">
+              <span class="legend-item"><i class="legend-dot dot-avail"></i>Є в наявності</span>
+              <span class="legend-item"><i class="legend-dot dot-reserved"></i>На броні</span>
+              <span class="legend-item" id="legendPreorderItem" style="display: none;"><i class="legend-dot dot-preorder"></i>Передзамовлення</span>
+              <span class="legend-item"><i class="legend-dot dot-out"></i>Закінчився</span>
+            </div>
           </div>
 
           <!-- Опис та заміри -->
           <div class="modal-section" id="modalDescSection">
-            <h4 class="section-title">Опис та заміри:</h4>
+            <div class="section-header-row">
+              <h4 class="section-title">Про товар та заміри:</h4>
+              <button class="copy-desc-btn" id="copyDescBtn" title="Скопіювати опис без дроп-ціни">📋 Копіювати опис</button>
+            </div>
             <div class="modal-desc" id="modalDescription"></div>
           </div>
         </div>
       </div>
 
-      <!-- Нижня фіксована кнопка замовлення в боті -->
+      <!-- Нижні фіксовані кнопки дій -->
       <div class="modal-footer">
-        <button class="btn-order-tg" id="btnOrderInBot">
-          💬 Відкрити та замовити в боті
-        </button>
+        <div class="modal-footer-actions">
+          <button class="btn-reserve-tg" id="btnReserveInBot">
+            ⏳ Забронювати
+          </button>
+          <button class="btn-order-tg" id="btnOrderInBot">
+            🛒 Замовити в боті
+          </button>
+        </div>
       </div>
     </div>
   </div>
 
-  <script src="app.js?v=20261212"></script>
+  <!-- Повноекранний перегляд фото (Lightbox Zoom) -->
+  <div class="lightbox-backdrop" id="photoLightbox">
+    <div class="lightbox-topbar">
+      <div class="lightbox-counter" id="lightboxCounter">1/1</div>
+      <div class="lightbox-top-actions">
+        <button class="lightbox-btn" id="lightboxDownloadBtn" title="Завантажити фото">⬇️ Скачати</button>
+        <button class="lightbox-btn lightbox-close-btn" id="lightboxCloseBtn" aria-label="Закрити">✕</button>
+      </div>
+    </div>
+    <div class="lightbox-stage" id="lightboxStage">
+      <button class="lightbox-nav lightbox-prev" id="lightboxPrevBtn" aria-label="Попереднє" style="display: none;">‹</button>
+      <img id="lightboxImg" src="" alt="Фото товару">
+      <button class="lightbox-nav lightbox-next" id="lightboxNextBtn" aria-label="Наступне" style="display: none;">›</button>
+    </div>
+  </div>
+
+  <!-- Легкий toast для підтверджень -->
+  <div class="app-toast" id="appToast"></div>
+
+  <script src="app.js?v=20261220"></script>
 </body>
 </html>
