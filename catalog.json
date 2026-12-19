@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 00:07:58",
+  "updated_at": "2026-12-19 09:38:10",
   "bot_username": "Clothesshopua_bot",
   "total_products": 728,
   "categories": [
@@ -30246,12 +30246,12 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-11-25 13:46:49",
       "description": "Тканина- атлас.\nКолір - шоколад.",
       "photo": "photos/DR125.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIx3WsGyoZVn7Q5n48nejFWnELCzgpEAAJ7HWsbAo05SNemphfIu-VPAQADAgADeQADPQQ",
-      "total_stock": 6,
+      "total_stock": 5,
       "sizes": [
         {
           "size": "122",
@@ -30270,7 +30270,7 @@
         {
           "size": "134",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 890.0
         },
