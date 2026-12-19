@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 14:15:05",
+  "updated_at": "2026-12-19 15:16:34",
   "bot_username": "Clothesshopua_bot",
   "total_products": 728,
   "categories": [
@@ -3709,17 +3709,17 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-15 11:26:06.400301",
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - марсал.\nЦіна: 840грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR083.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhBGr8sGEOckHrr1jxpWOtg6Ch1t9bAAKYGWsbk-_oS5sP7fCwqCG4AQADAgADeAADPQQ",
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 860.0
         },
@@ -31819,7 +31819,7 @@
       "description": "Рукав зверху ліхтариком, манжет під резиночку.\nТканина- велюр з паєткою (не сиплеться, не відпадає)",
       "photo": "photos/DR145.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJsDGsa0qw7mv-Vsdofe_944GZcxDf6AAJeKmsb_pXZSPEqzj1gn6DxAQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "134",
@@ -31852,7 +31852,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 800.0
         }
