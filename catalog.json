@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 21:35:20",
+  "updated_at": "2026-12-19 22:06:06",
   "bot_username": "Clothesshopua_bot",
   "total_products": 726,
   "categories": [
@@ -3763,7 +3763,7 @@
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - бежевий.\nЦіна: 840грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR084.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhBWr8sGHz7F3me0JYFkpGGLhJ2rZrAAKZGWsbk-_oS8_2wIbMPYfNAQADAgADeAADPQQ",
-      "total_stock": 8,
+      "total_stock": 7,
       "sizes": [
         {
           "size": "146",
@@ -3782,7 +3782,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 860.0
         },
@@ -31744,17 +31744,17 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-10 18:28:05.830051",
       "description": "Рукав зверху ліхтариком, манжет під резиночку.\nТканина- велюр з паєткою (не сиплеться, не відпадає)",
       "photo": "photos/DR145.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJsDGsa0qw7mv-Vsdofe_944GZcxDf6AAJeKmsb_pXZSPEqzj1gn6DxAQADAgADeQADPQQ",
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "134",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 800.0
         },
@@ -32255,17 +32255,17 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-15 23:46:31.610885",
       "description": "Рукав трішки знизу розкльошений та з однієї сторони має розріз до кінця.\nТканина - оксамит (бархат). Колір - чорний.",
       "photo": "photos/DR150.jpg",
       "photo_file_id": "AgACAgIAAxkDAAKHBGshtBz3IK6lsSsY6quMOh84L8ADAAJ1KWsbn80QSSpR5mVJIqVZAQADAgADeQADPQQ",
-      "total_stock": 1,
+      "total_stock": 0,
       "sizes": [
         {
           "size": "34(134)",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 820.0
         },
