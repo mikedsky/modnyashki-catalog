@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 12:11:48",
+  "updated_at": "2026-12-19 12:42:28",
   "bot_username": "Clothesshopua_bot",
   "total_products": 728,
   "categories": [
@@ -31982,12 +31982,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-10 22:24:58.858636",
       "description": "Пояс по спинці на резинці.\nТканина - трикотаж кашемір зі стразами.\nКолір - сірий.",
       "photo": "photos/GEN187.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJswmsbCWMkVvtkmDyRBj2t1Pyg9ZMIAAI1LGsb_pXZSE58g7rO0cDtAQADAgADeQADPQQ",
-      "total_stock": 2,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "140",
@@ -31999,7 +31999,7 @@
         {
           "size": "146",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 750.0
         },
