@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 22:06:06",
+  "updated_at": "2026-12-19 22:37:02",
   "bot_username": "Clothesshopua_bot",
   "total_products": 726,
   "categories": [
@@ -3758,12 +3758,12 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-11-15 19:46:38",
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - бежевий.\nЦіна: 840грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/DR084.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIhBWr8sGHz7F3me0JYFkpGGLhJ2rZrAAKZGWsbk-_oS8_2wIbMPYfNAQADAgADeAADPQQ",
-      "total_stock": 7,
+      "total_stock": 6,
       "sizes": [
         {
           "size": "146",
@@ -3782,7 +3782,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 860.0
         },
@@ -32360,17 +32360,17 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-18 12:23:28.760973",
       "description": "Пояс штанів на резинці. Знизу із затяжками. Є кишені.\nТканина - альпака.\nКолір - слива в шоколаді.",
       "photo": "photos/GEN191.jpg",
       "photo_file_id": "AgACAgIAAxkDAAKSa2slCKzGKbjHOJa0y-G7IRaE5t2_AAI3J2sbku0pSbhhvm0oHQf7AQADAgADdwADPQQ",
-      "total_stock": 3,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 1220.0
         },
