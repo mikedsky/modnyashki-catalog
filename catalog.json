@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 20:54:47",
+  "updated_at": "2026-12-20 20:54:55",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
@@ -37139,12 +37139,12 @@
       "photos": [
         "photos/DR120.jpg"
       ],
-      "total_stock": 7,
+      "total_stock": 10,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 3,
+          "stock": 4,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
@@ -37153,7 +37153,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 0,
+          "stock": 2,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
