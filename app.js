@@ -1,6 +1,19 @@
-// Telegram WebApp initialization
+// Telegram WebApp initialization (з точним розрізненням реального Telegram Mini App vs окремої вкладки браузера)
 const tg = window.Telegram?.WebApp;
-const isInTelegram = Boolean(tg && (tg.initData || (tg.platform && tg.platform !== "unknown")));
+const _isWebTgPlatform = Boolean(tg && /^(web|weba|webk)$/i.test(String(tg.platform || "")));
+const _isEmbeddedFrame = (() => {
+  try { return window.self !== window.top; } catch (_) { return true; }
+})();
+const _hasNativeTgBridge = Boolean(
+  window.TelegramWebviewProxy ||
+  (window.external && typeof window.external.notify === "function")
+);
+const isInTelegram = Boolean(
+  tg && (
+    (_isWebTgPlatform && _isEmbeddedFrame) ||
+    (!_isWebTgPlatform && (_hasNativeTgBridge || Boolean(tg.initData)))
+  )
+);
 if (isInTelegram) {
   try {
     tg.ready();
@@ -199,14 +212,15 @@ function setupWindowControls() {
     openBrowserBtn.textContent = isDesktopClient ? "🌐 У браузері" : "🌐";
     openBrowserBtn.style.display = "inline-flex";
     openBrowserBtn.addEventListener("click", () => {
-      const currentUrl = window.location.href;
+      // Відкриваємо чистий URL без #tgWebApp... хешу, щоб у браузері коректно працювали посилання в бот і скачування
+      const cleanUrl = window.location.origin + window.location.pathname;
       try {
         if (typeof tg.openLink === "function") {
-          tg.openLink(currentUrl);
+          tg.openLink(cleanUrl);
           return;
         }
       } catch (_) {}
-      window.open(currentUrl, "_blank");
+      window.open(cleanUrl, "_blank");
     });
   }
 
@@ -924,7 +938,10 @@ function openProductInBot(mode) {
       try { tg.close(); } catch (_) {}
     }, 150);
   } else {
-    window.open(botLink, "_blank") || (window.location.href = botLink);
+    const win = window.open(botLink, "_blank", "noopener");
+    if (!win) {
+      window.location.href = botLink;
+    }
   }
 }
 
