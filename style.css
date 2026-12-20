@@ -168,6 +168,7 @@ body {
   margin: 0 -14px;
   padding: 0 14px 6px;
   overflow-x: auto;
+  scroll-behavior: smooth;
   scrollbar-width: none;
   -ms-overflow-style: none;
 }
@@ -176,10 +177,42 @@ body {
   display: none;
 }
 
+/* На вузьких вікнах із мишею (наприклад, Telegram Desktop) показуємо акуратний тонкий скролбар */
+@media (pointer: fine) and (max-width: 767px) {
+  .categories-wrapper {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(233, 30, 99, 0.35) transparent;
+    padding-bottom: 8px;
+  }
+  .categories-wrapper::-webkit-scrollbar {
+    display: block;
+    height: 4px;
+  }
+  .categories-wrapper::-webkit-scrollbar-thumb {
+    background: rgba(233, 30, 99, 0.35);
+    border-radius: 4px;
+  }
+}
+
 .categories-scroll {
   display: flex;
   gap: 8px;
   width: max-content;
+}
+
+/* На широких екранах (ПК / планшет) категорії переносяться у 2 рівні ряди — нічого не обрізається */
+@media (min-width: 768px) {
+  .categories-wrapper {
+    margin: 0;
+    padding: 0 0 8px;
+    overflow-x: visible;
+  }
+
+  .categories-scroll {
+    flex-wrap: wrap;
+    width: auto;
+    gap: 6px 8px;
+  }
 }
 
 .cat-chip {
