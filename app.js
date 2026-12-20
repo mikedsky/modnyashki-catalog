@@ -1161,6 +1161,16 @@ resetFiltersBtn.addEventListener("click", () => {
 
 // Запуск
 document.addEventListener("DOMContentLoaded", () => {
+  // Горизонтальна прокрутка категорій коліщатком миші на вузьких вікнах ПК (Telegram Desktop)
+  const catWrapper = document.querySelector(".categories-wrapper");
+  if (catWrapper) {
+    catWrapper.addEventListener("wheel", (e) => {
+      if (catWrapper.scrollWidth > catWrapper.clientWidth && Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+        e.preventDefault();
+        catWrapper.scrollLeft += e.deltaY;
+      }
+    }, { passive: false });
+  }
   setupWindowControls();
   initApp();
 });
