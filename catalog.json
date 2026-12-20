@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 20:53:50",
+  "updated_at": "2026-12-20 20:54:47",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
@@ -37139,12 +37139,12 @@
       "photos": [
         "photos/DR120.jpg"
       ],
-      "total_stock": 6,
+      "total_stock": 7,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 2,
+          "stock": 3,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
@@ -37310,12 +37310,12 @@
       "price": 920.0,
       "max_price": 920.0,
       "manual_discount": 0,
-      "is_new": 0,
+      "is_new": 1,
       "is_preorder": 0,
       "is_sold": 0,
       "preorder_eta": "",
       "has_active_reserve": false,
-      "new_added_at": "2026-11-23 12:16:38",
+      "new_added_at": "2026-12-20 20:53:58.662305",
       "description": "Тканина- атлас.",
       "measurements": "146 довжина від плеча - 67см, напівобхват грудей - тянеться до 40см, рукав - 62см.\n152 довжина від плеча - 70см, напівобхват грудей - тянеться до 41см, рукав - 64см.\n158 довжина від плеча - 75см, напівобхват грудей - тянеться до 43см, рукав - 68см.\n164 довжина від плеча - 77см, напівобхват грудей - тянеться до 44см, рукав - 70см.",
       "photo": "photos/DR123.jpg",
