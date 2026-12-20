@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 09:52:03",
+  "updated_at": "2026-12-20 10:22:41",
   "bot_username": "Clothesshopua_bot",
   "total_products": 726,
   "categories": [
@@ -10737,17 +10737,17 @@
       "is_new": 0,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-11-15 19:46:42",
       "description": "Тканина - двонитка - пеньє.\nЦіна: 1150грн.\nЗаміри:\nРозміри в наявності:",
       "photo": "photos/GEN076.jpg",
       "photo_file_id": "AgACAgIAAxkDAAIfz2r8V0diKWTgQRYYS8NS9W3Mo7LAAAKBHmsbk-_gS2hiw3goQ3ECAQADAgADeAADPQQ",
-      "total_stock": 0,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 1150.0
         },
@@ -29980,12 +29980,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-08 09:25:13.458203",
       "description": "Тканина- атлас.",
       "photo": "photos/DR121.jpg",
       "photo_file_id": "AgACAgIAAxkDAAItT2sEEmJosOF0ZpbfSthxCVUurCzsAALyH2sbQsIgSJAe4WlRO7iTAQADAgADeQADPQQ",
-      "total_stock": 11,
+      "total_stock": 10,
       "sizes": [
         {
           "size": "146",
@@ -30004,7 +30004,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 920.0
         },
@@ -31133,7 +31133,7 @@
       "description": "Тканина - фланель+фатін, бант - атлас.",
       "photo": "photos/DR137.jpg",
       "photo_file_id": "AgACAgIAAxkDAAJGeGsOlyphEtGOA6UnD3XPSofTz9yiAALIJmsbGY94SDenSm-ULwHjAQADAgADeQADPQQ",
-      "total_stock": 10,
+      "total_stock": 9,
       "sizes": [
         {
           "size": "116",
@@ -31145,7 +31145,7 @@
         {
           "size": "122",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "preorder_stock": -1,
           "price": 800.0
         },
@@ -32255,17 +32255,17 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-15 23:46:31.610885",
       "description": "Рукав трішки знизу розкльошений та з однієї сторони має розріз до кінця.\nТканина - оксамит (бархат). Колір - чорний.",
       "photo": "photos/DR150.jpg",
       "photo_file_id": "AgACAgIAAxkDAAKHBGshtBz3IK6lsSsY6quMOh84L8ADAAJ1KWsbn80QSSpR5mVJIqVZAQADAgADeQADPQQ",
-      "total_stock": 0,
+      "total_stock": 1,
       "sizes": [
         {
           "size": "34(134)",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "preorder_stock": -1,
           "price": 820.0
         },
@@ -32472,12 +32472,12 @@
       "is_new": 1,
       "is_preorder": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-18 12:26:33.982907",
       "description": "Рукав з вирізом для пальчику.\nТканина - верх - трикотаж Алекс, низ - костюмка в серебряний міленький камінець.\nКолір - чорний.",
       "photo": "photos/DR152.jpg",
       "photo_file_id": "AgACAgIAAxkDAAKSbWslCRzWasyUwS67U1s-pnlLYn3iAAI6J2sbku0pSTsZU-tFOnxbAQADAgADeQADPQQ",
-      "total_stock": 5,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "32(128)",
@@ -32510,7 +32510,7 @@
         {
           "size": "40(152)",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "preorder_stock": -1,
           "price": 915.0
         },
