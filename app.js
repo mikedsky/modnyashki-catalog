@@ -229,36 +229,40 @@ async function detectAdminUser(adminHashes) {
   const validSet = new Set(Array.isArray(adminHashes) ? adminHashes.map((h) => String(h || "").trim()) : []);
   if (validSet.size === 0) return;
 
-  if (isInTelegram) {
-    const uid = tg?.initDataUnsafe?.user?.id;
-    if (uid) {
-      const h = await computeAdminHash(uid);
-      if (validSet.has(h)) {
-        isAdminUser = true;
-        verifiedAdminHash = h;
-      }
+  // 1. Якщо Telegram передав реальний user.id — довіряємо ТІЛЬКИ йому (щоб звичайний клієнт ніколи не отримав доступ)
+  const tgUid = tg?.initDataUnsafe?.user?.id;
+  if (tgUid) {
+    const h = await computeAdminHash(tgUid);
+    if (validSet.has(h)) {
+      isAdminUser = true;
+      verifiedAdminHash = h;
     }
     return;
   }
 
-  // Поза Telegram (відкрито у браузері адміном через кнопку «У браузері»): перевіряємо ?adm=... або localStorage
+  // 2. Якщо user.id відсутній (нижня Reply-кнопка Telegram або окремий браузер) — перевіряємо ?adm=...
   try {
     const params = new URLSearchParams(window.location.search);
     const urlSig = (params.get("adm") || "").trim();
     if (urlSig && validSet.has(urlSig)) {
       isAdminUser = true;
       verifiedAdminHash = urlSig;
-      try { localStorage.setItem(ADMIN_STORAGE_KEY, urlSig); } catch (_) {}
+      if (!isInTelegram) {
+        try { localStorage.setItem(ADMIN_STORAGE_KEY, urlSig); } catch (_) {}
+      }
       params.delete("adm");
       const nextSearch = params.toString();
-      const cleanPath = window.location.pathname + (nextSearch ? `?${nextSearch}` : "");
+      const cleanPath = window.location.pathname + (nextSearch ? `?${nextSearch}` : "") + (window.location.hash || "");
       try { window.history.replaceState(null, "", cleanPath); } catch (_) {}
       return;
     }
-    const savedSig = (localStorage.getItem(ADMIN_STORAGE_KEY) || "").trim();
-    if (savedSig && validSet.has(savedSig)) {
-      isAdminUser = true;
-      verifiedAdminHash = savedSig;
+    // Збережений адмін-режим у браузері (після переходу по «🌐 У браузері» з Telegram)
+    if (!isInTelegram) {
+      const savedSig = (localStorage.getItem(ADMIN_STORAGE_KEY) || "").trim();
+      if (savedSig && validSet.has(savedSig)) {
+        isAdminUser = true;
+        verifiedAdminHash = savedSig;
+      }
     }
   } catch (_) {}
 }
