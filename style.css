@@ -304,6 +304,18 @@ body {
   border-color: #1976d2;
 }
 
+.filter-chip-sold {
+  border-color: rgba(69, 90, 100, 0.5);
+  background: rgba(69, 90, 100, 0.1);
+  color: #37474f;
+}
+
+.filter-chip-sold.active {
+  background: #455a64;
+  color: #fff;
+  border-color: #455a64;
+}
+
 .size-filter-wrapper select {
   border: 1px solid rgba(0, 0, 0, 0.1);
   background: transparent;
@@ -450,6 +462,7 @@ body {
 .badge-reserve { background: #7b1fa2; }
 .badge-discount { background: #e91e63; }
 .badge-out { background: #9e9e9e; }
+.badge-sold { background: #455a64; }
 
 .card-art-tag {
   position: absolute;
