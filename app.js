@@ -33,6 +33,16 @@ if (isInTelegram) {
 // Global State
 let allProducts = [];
 let allCategories = [];
+let soldProducts = [];
+let soldCategories = [];
+let soldLoaded = false;
+let soldLoading = false;
+let soldCountHint = 0;
+let isAdminUser = false;
+let verifiedAdminHash = "";
+const ADMIN_HASH_SALT = "modnyashki-adm-v1:";
+const ADMIN_STORAGE_KEY = "modnyashki_adm_sig";
+
 let filteredProducts = [];
 let displayedCount = 0;
 const BATCH_SIZE = 24;
@@ -44,6 +54,7 @@ let onlyInStock = false;
 let onlyDiscount = false;
 let onlyNew = false;
 let onlyPreorder = false;
+let onlySold = false;
 let selectedSize = "";
 let sortMode = "default";
 let reverseOrder = false;
@@ -68,6 +79,7 @@ const chipInStock = document.getElementById("filterInStock");
 const chipDiscount = document.getElementById("filterDiscount");
 const chipNew = document.getElementById("filterNew");
 const chipPreorder = document.getElementById("filterPreorder");
+const chipSold = document.getElementById("filterSold");
 const sizeFilterSelect = document.getElementById("sizeFilterSelect");
 const sortFilterSelect = document.getElementById("sortFilterSelect");
 const orderNormalBtn = document.getElementById("orderNormalBtn");
@@ -150,6 +162,152 @@ function fallbackCopyText(text) {
   });
 }
 
+// Компактний SHA-256 (Web Crypto + резервна реалізація для старих WebView) для перевірки прав адміна без відкритих ID
+function _sha256FallbackHex(asciiStr) {
+  const bytes = new TextEncoder ? Array.from(new TextEncoder().encode(asciiStr)) : Array.from(unescape(encodeURIComponent(asciiStr)), (c) => c.charCodeAt(0));
+  const K = [
+    0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
+    0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
+    0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
+    0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
+    0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
+    0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
+    0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
+    0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2
+  ];
+  const H = [0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+  const bitLen = bytes.length * 8;
+  bytes.push(0x80);
+  while ((bytes.length % 64) !== 56) bytes.push(0);
+  const hi = Math.floor(bitLen / 0x100000000);
+  const lo = bitLen >>> 0;
+  bytes.push((hi >>> 24) & 0xff, (hi >>> 16) & 0xff, (hi >>> 8) & 0xff, hi & 0xff);
+  bytes.push((lo >>> 24) & 0xff, (lo >>> 16) & 0xff, (lo >>> 8) & 0xff, lo & 0xff);
+  const rotr = (x, n) => (x >>> n) | (x << (32 - n));
+  const w = new Array(64);
+  for (let i = 0; i < bytes.length; i += 64) {
+    for (let j = 0; j < 16; j++) {
+      w[j] = ((bytes[i + j * 4] << 24) | (bytes[i + j * 4 + 1] << 16) | (bytes[i + j * 4 + 2] << 8) | bytes[i + j * 4 + 3]) >>> 0;
+    }
+    for (let j = 16; j < 64; j++) {
+      const s0 = (rotr(w[j - 15], 7) ^ rotr(w[j - 15], 18) ^ (w[j - 15] >>> 3)) >>> 0;
+      const s1 = (rotr(w[j - 2], 17) ^ rotr(w[j - 2], 19) ^ (w[j - 2] >>> 10)) >>> 0;
+      w[j] = (w[j - 16] + s0 + w[j - 7] + s1) >>> 0;
+    }
+    let [a, b, c, d, e, f, g, h] = H;
+    for (let j = 0; j < 64; j++) {
+      const S1 = (rotr(e, 6) ^ rotr(e, 11) ^ rotr(e, 25)) >>> 0;
+      const ch = ((e & f) ^ (~e & g)) >>> 0;
+      const t1 = (h + S1 + ch + K[j] + w[j]) >>> 0;
+      const S0 = (rotr(a, 2) ^ rotr(a, 13) ^ rotr(a, 22)) >>> 0;
+      const maj = ((a & b) ^ (a & c) ^ (b & c)) >>> 0;
+      const t2 = (S0 + maj) >>> 0;
+      h = g; g = f; f = e; e = (d + t1) >>> 0;
+      d = c; c = b; b = a; a = (t1 + t2) >>> 0;
+    }
+    H[0] = (H[0] + a) >>> 0; H[1] = (H[1] + b) >>> 0; H[2] = (H[2] + c) >>> 0; H[3] = (H[3] + d) >>> 0;
+    H[4] = (H[4] + e) >>> 0; H[5] = (H[5] + f) >>> 0; H[6] = (H[6] + g) >>> 0; H[7] = (H[7] + h) >>> 0;
+  }
+  return H.map((v) => v.toString(16).padStart(8, "0")).join("");
+}
+
+async function computeAdminHash(userId) {
+  const payload = `${ADMIN_HASH_SALT}${String(userId).trim()}`;
+  try {
+    if (window.crypto?.subtle && typeof TextEncoder !== "undefined") {
+      const buf = await window.crypto.subtle.digest("SHA-256", new TextEncoder().encode(payload));
+      const hex = Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, "0")).join("");
+      return hex.slice(0, 24);
+    }
+  } catch (_) {}
+  return _sha256FallbackHex(payload).slice(0, 24);
+}
+
+async function detectAdminUser(adminHashes) {
+  isAdminUser = false;
+  verifiedAdminHash = "";
+  const validSet = new Set(Array.isArray(adminHashes) ? adminHashes.map((h) => String(h || "").trim()) : []);
+  if (validSet.size === 0) return;
+
+  if (isInTelegram) {
+    const uid = tg?.initDataUnsafe?.user?.id;
+    if (uid) {
+      const h = await computeAdminHash(uid);
+      if (validSet.has(h)) {
+        isAdminUser = true;
+        verifiedAdminHash = h;
+      }
+    }
+    return;
+  }
+
+  // Поза Telegram (відкрито у браузері адміном через кнопку «У браузері»): перевіряємо ?adm=... або localStorage
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const urlSig = (params.get("adm") || "").trim();
+    if (urlSig && validSet.has(urlSig)) {
+      isAdminUser = true;
+      verifiedAdminHash = urlSig;
+      try { localStorage.setItem(ADMIN_STORAGE_KEY, urlSig); } catch (_) {}
+      params.delete("adm");
+      const nextSearch = params.toString();
+      const cleanPath = window.location.pathname + (nextSearch ? `?${nextSearch}` : "");
+      try { window.history.replaceState(null, "", cleanPath); } catch (_) {}
+      return;
+    }
+    const savedSig = (localStorage.getItem(ADMIN_STORAGE_KEY) || "").trim();
+    if (savedSig && validSet.has(savedSig)) {
+      isAdminUser = true;
+      verifiedAdminHash = savedSig;
+    }
+  } catch (_) {}
+}
+
+function updateSoldChipVisibility() {
+  if (!chipSold) return;
+  if (!isAdminUser) {
+    chipSold.style.display = "none";
+    return;
+  }
+  const cnt = soldLoaded ? soldProducts.length : soldCountHint;
+  chipSold.textContent = cnt > 0 ? `🔒 ПРОДАНО (${cnt})` : "🔒 ПРОДАНО";
+  chipSold.style.display = "inline-flex";
+}
+
+async function ensureSoldCatalogLoaded() {
+  if (soldLoaded || soldLoading) return soldLoaded;
+  soldLoading = true;
+  if (chipSold) chipSold.textContent = "⏳ ПРОДАНО...";
+  try {
+    const res = await fetch("sold_catalog.json?v=" + Date.now());
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const data = await res.json();
+    soldProducts = Array.isArray(data.products) ? data.products : [];
+    soldCategories = Array.isArray(data.categories) ? data.categories : [];
+    soldLoaded = true;
+  } catch (err) {
+    console.warn("Не вдалося завантажити sold_catalog.json:", err);
+    soldProducts = [];
+    soldCategories = [{ id: 0, name: "Усі продані", emoji: "📦", count: 0 }];
+    showToast("Розділ ПРОДАНО з'явиться після найближчого /sync у боті", 3200);
+  } finally {
+    soldLoading = false;
+    updateSoldChipVisibility();
+  }
+  return soldLoaded;
+}
+
+function exitSoldMode() {
+  if (!onlySold) return;
+  onlySold = false;
+  if (chipSold) chipSold.classList.remove("active");
+  activeCategoryId = 0;
+  selectedSize = "";
+  sizeFilterSelect.value = "";
+  renderCategories();
+  populateSizesFilter();
+}
+
 // Налаштування кнопок розвороту, браузера та встановлення на головний екран (PWA / Telegram Home Screen)
 function setupWindowControls() {
   // Реєстрація Service Worker для PWA (тільки по HTTPS / localhost)
@@ -213,7 +371,10 @@ function setupWindowControls() {
     openBrowserBtn.style.display = "inline-flex";
     openBrowserBtn.addEventListener("click", () => {
       // Відкриваємо чистий URL без #tgWebApp... хешу, щоб у браузері коректно працювали посилання в бот і скачування
-      const cleanUrl = window.location.origin + window.location.pathname;
+      let cleanUrl = window.location.origin + window.location.pathname;
+      if (isAdminUser && verifiedAdminHash) {
+        cleanUrl += `?adm=${encodeURIComponent(verifiedAdminHash)}`;
+      }
       try {
         if (typeof tg.openLink === "function") {
           tg.openLink(cleanUrl);
@@ -290,9 +451,13 @@ async function initApp() {
 
     allCategories = data.categories || [];
     allProducts = data.products || [];
+    soldCountHint = Number(data.sold_count || 0);
     if (data.bot_username) {
       botUsername = data.bot_username;
     }
+
+    await detectAdminUser(data.admin_hashes || []);
+    updateSoldChipVisibility();
 
     renderCategories();
     populateSizesFilter();
@@ -311,7 +476,10 @@ async function initApp() {
 // 2. Рендер кнопок категорій
 function renderCategories() {
   categoriesNav.innerHTML = "";
-  allCategories.forEach((cat) => {
+  const sourceCats = onlySold
+    ? (soldCategories.length > 0 ? soldCategories : [{ id: 0, name: "Усі продані", emoji: "📦", count: soldProducts.length }])
+    : allCategories;
+  sourceCats.forEach((cat) => {
     const chip = document.createElement("button");
     chip.className = `cat-chip ${cat.id === activeCategoryId ? "active" : ""}`;
     chip.dataset.id = cat.id;
@@ -345,10 +513,11 @@ function isSizeAvailableForProduct(prod, s) {
 // 3. Заповнення випадаючого списку розмірів
 function populateSizesFilter() {
   const sizesSet = new Set();
-  allProducts.forEach((p) => {
+  const sourceList = onlySold ? soldProducts : allProducts;
+  sourceList.forEach((p) => {
     if (p.sizes && Array.isArray(p.sizes)) {
       p.sizes.forEach((s) => {
-        if (isSizeAvailableForProduct(p, s)) {
+        if (onlySold ? Boolean(s && s.size) : isSizeAvailableForProduct(p, s)) {
           sizesSet.add(s.size.trim());
         }
       });
@@ -373,25 +542,31 @@ function populateSizesFilter() {
 
 // 4. Фільтрація та сортування товарів
 function applyFilters() {
-  filteredProducts = allProducts.filter((p) => {
+  const sourceList = onlySold ? soldProducts : allProducts;
+  filteredProducts = sourceList.filter((p) => {
     if (activeCategoryId !== 0 && p.category_id !== activeCategoryId) {
       return false;
     }
-    if (onlyInStock && (!p.total_stock || p.total_stock <= 0)) {
-      return false;
-    }
-    if (onlyDiscount && (!p.manual_discount || p.manual_discount <= 0)) {
-      return false;
-    }
-    if (onlyNew && !p.is_new) {
-      return false;
-    }
-    if (onlyPreorder && !isPreorderProduct(p)) {
-      return false;
+    if (!onlySold) {
+      if (onlyInStock && (!p.total_stock || p.total_stock <= 0)) {
+        return false;
+      }
+      if (onlyDiscount && (!p.manual_discount || p.manual_discount <= 0)) {
+        return false;
+      }
+      if (onlyNew && !p.is_new) {
+        return false;
+      }
+      if (onlyPreorder && !isPreorderProduct(p)) {
+        return false;
+      }
     }
     if (selectedSize) {
       const hasSize = (p.sizes || []).some(
-        (s) => s.size && s.size.trim().toLowerCase() === selectedSize.toLowerCase() && isSizeAvailableForProduct(p, s)
+        (s) =>
+          s.size &&
+          s.size.trim().toLowerCase() === selectedSize.toLowerCase() &&
+          (onlySold || isSizeAvailableForProduct(p, s))
       );
       if (!hasSize) return false;
     }
@@ -457,7 +632,9 @@ function loadMoreProducts() {
     if (prod.manual_discount && prod.manual_discount > 0) {
       badgesHtml += `<span class="badge badge-discount">-${Math.round(prod.manual_discount)}%</span>`;
     }
-    if (prod.total_stock <= 0 && !isPreorderProduct(prod)) {
+    if (prod.is_sold || onlySold) {
+      badgesHtml += `<span class="badge badge-sold">Продано</span>`;
+    } else if (prod.total_stock <= 0 && !isPreorderProduct(prod)) {
       if (prod.has_active_reserve) {
         badgesHtml += `<span class="badge badge-reserve">⏳ У броні</span>`;
       } else {
@@ -484,10 +661,14 @@ function loadMoreProducts() {
 
     let sizesHtml = "";
     if (prod.sizes && prod.sizes.length > 0) {
-      const availSizes = prod.sizes.filter((s) => isSizeAvailableForProduct(prod, s));
+      const isSoldCard = Boolean(prod.is_sold || onlySold);
+      const availSizes = isSoldCard
+        ? prod.sizes.filter((s) => s && s.size)
+        : prod.sizes.filter((s) => isSizeAvailableForProduct(prod, s));
       const displaySizes = availSizes.slice(0, 4);
+      const pillClass = isSoldCard ? "size-pill" : "size-pill in-stock";
       sizesHtml = displaySizes
-        .map((s) => `<span class="size-pill in-stock">${escapeHtml(s.size)}</span>`)
+        .map((s) => `<span class="${pillClass}">${escapeHtml(s.size)}</span>`)
         .join("");
       if (availSizes.length > 4) {
         sizesHtml += `<span class="size-pill">+${availSizes.length - 4}</span>`;
@@ -897,12 +1078,15 @@ function openModal(prod) {
     descOnlyText || hasMeasBox ? "block" : "none";
 
   // Кнопки дій внизу
+  const isSoldModal = Boolean(prod.is_sold || onlySold);
   if (btnReserveInBot) {
-    btnReserveInBot.style.display = canReserveAny || prod.has_active_reserve ? "flex" : "none";
+    btnReserveInBot.style.display = (!isSoldModal && (canReserveAny || prod.has_active_reserve)) ? "flex" : "none";
   }
   if (btnOrderInBot) {
     const isPurePreorder = modalIsPreorder && (!prod.total_stock || prod.total_stock <= 0);
-    btnOrderInBot.textContent = isPurePreorder ? "✈️ Передзамовити" : "🛒 Замовити в боті";
+    btnOrderInBot.textContent = isSoldModal
+      ? "⚙️ Керувати в боті"
+      : (isPurePreorder ? "✈️ Передзамовити" : "🛒 Замовити в боті");
   }
 
   // Скидаємо скрол модалки нагору
@@ -1073,6 +1257,7 @@ searchClearBtn.addEventListener("click", () => {
 });
 
 chipInStock.addEventListener("click", () => {
+  exitSoldMode();
   onlyInStock = !onlyInStock;
   chipInStock.classList.toggle("active", onlyInStock);
   if (tg?.HapticFeedback) tg.HapticFeedback.selectionChanged();
@@ -1080,6 +1265,7 @@ chipInStock.addEventListener("click", () => {
 });
 
 chipDiscount.addEventListener("click", () => {
+  exitSoldMode();
   onlyDiscount = !onlyDiscount;
   chipDiscount.classList.toggle("active", onlyDiscount);
   if (tg?.HapticFeedback) tg.HapticFeedback.selectionChanged();
@@ -1087,6 +1273,7 @@ chipDiscount.addEventListener("click", () => {
 });
 
 chipNew.addEventListener("click", () => {
+  exitSoldMode();
   onlyNew = !onlyNew;
   chipNew.classList.toggle("active", onlyNew);
   if (tg?.HapticFeedback) tg.HapticFeedback.selectionChanged();
@@ -1095,9 +1282,42 @@ chipNew.addEventListener("click", () => {
 
 if (chipPreorder) {
   chipPreorder.addEventListener("click", () => {
+    exitSoldMode();
     onlyPreorder = !onlyPreorder;
     chipPreorder.classList.toggle("active", onlyPreorder);
     if (tg?.HapticFeedback) tg.HapticFeedback.selectionChanged();
+    applyFilters();
+  });
+}
+
+if (chipSold) {
+  chipSold.addEventListener("click", async () => {
+    if (!isAdminUser) return;
+    if (onlySold) {
+      exitSoldMode();
+      if (tg?.HapticFeedback) tg.HapticFeedback.selectionChanged();
+      applyFilters();
+      return;
+    }
+    onlyInStock = false;
+    onlyDiscount = false;
+    onlyNew = false;
+    onlyPreorder = false;
+    chipInStock.classList.remove("active");
+    chipDiscount.classList.remove("active");
+    chipNew.classList.remove("active");
+    if (chipPreorder) chipPreorder.classList.remove("active");
+
+    onlySold = true;
+    chipSold.classList.add("active");
+    activeCategoryId = 0;
+    selectedSize = "";
+    sizeFilterSelect.value = "";
+    if (tg?.HapticFeedback) tg.HapticFeedback.selectionChanged();
+
+    await ensureSoldCatalogLoaded();
+    renderCategories();
+    populateSizesFilter();
     applyFilters();
   });
 }
@@ -1150,6 +1370,7 @@ resetFiltersBtn.addEventListener("click", () => {
   onlyDiscount = false;
   onlyNew = false;
   onlyPreorder = false;
+  onlySold = false;
   selectedSize = "";
   sortMode = "default";
   reverseOrder = false;
@@ -1160,11 +1381,13 @@ resetFiltersBtn.addEventListener("click", () => {
   chipDiscount.classList.remove("active");
   chipNew.classList.remove("active");
   if (chipPreorder) chipPreorder.classList.remove("active");
+  if (chipSold) chipSold.classList.remove("active");
   sizeFilterSelect.value = "";
   if (sortFilterSelect) sortFilterSelect.value = "default";
   syncOrderArrowButtons();
 
   renderCategories();
+  populateSizesFilter();
   applyFilters();
 });
 
