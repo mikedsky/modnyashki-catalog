@@ -1,6 +1,6 @@
 // Lightweight Network-First Service Worker for МОДНЯШКИ PWA
 // Guarantees fresh catalog.json & UI updates while enabling Android/iOS standalone installation.
-const CACHE_NAME = "modnyashki-pwa-v1";
+const CACHE_NAME = "modnyashki-pwa-v2";
 const APP_SHELL = [
   "./",
   "./index.html",
