@@ -33,6 +33,7 @@ let onlyNew = false;
 let onlyPreorder = false;
 let selectedSize = "";
 let sortMode = "default";
+let reverseOrder = false;
 let currentModalProduct = null;
 let modalPhotos = [];
 let currentPhotoIndex = 0;
@@ -56,6 +57,8 @@ const chipNew = document.getElementById("filterNew");
 const chipPreorder = document.getElementById("filterPreorder");
 const sizeFilterSelect = document.getElementById("sizeFilterSelect");
 const sortFilterSelect = document.getElementById("sortFilterSelect");
+const orderNormalBtn = document.getElementById("orderNormalBtn");
+const orderReverseBtn = document.getElementById("orderReverseBtn");
 const openBrowserBtn = document.getElementById("openBrowserBtn");
 const fullscreenBtn = document.getElementById("fullscreenBtn");
 const installAppBtn = document.getElementById("installAppBtn");
@@ -82,6 +85,8 @@ const modalDiscountTag = document.getElementById("modalDiscountTag");
 const modalSizesGrid = document.getElementById("modalSizesGrid");
 const legendPreorderItem = document.getElementById("legendPreorderItem");
 const modalDescription = document.getElementById("modalDescription");
+const modalMeasurementsBox = document.getElementById("modalMeasurementsBox");
+const modalMeasurementsList = document.getElementById("modalMeasurementsList");
 const btnReserveInBot = document.getElementById("btnReserveInBot");
 const btnOrderInBot = document.getElementById("btnOrderInBot");
 
@@ -391,6 +396,11 @@ function applyFilters() {
     });
   }
 
+  // Переворот порядку (стрілочки ↓ / ↑): нижні картки стають зверху, верхні — знизу
+  if (reverseOrder) {
+    filteredProducts.reverse();
+  }
+
   totalCountBadge.textContent = `${filteredProducts.length} шт.`;
   productsGrid.innerHTML = "";
   displayedCount = 0;
@@ -663,8 +673,24 @@ function closeLightbox() {
   photoLightbox.classList.remove("open");
 }
 
-// 8. Побудова тексту опису для копіювання (БЕЗ дроп-ціни!)
-function buildFullDescriptionText(prod) {
+// 8. Очистка, рендер та копіювання опису і замірів (БЕЗ дроп-ціни!)
+function cleanMeasurementsLines(rawMeas) {
+  if (!rawMeas) return [];
+  const lines = String(rawMeas)
+    .split(/\r?\n/)
+    .map((ln) => ln.trim())
+    .filter((ln) => ln && ln !== "." && ln !== "-" && ln !== ":");
+  if (lines.length === 0) return [];
+  const firstClean = lines[0].replace(/^(?:замір[иі]?|замер[ыи]?|замріи)\s*[:!\-]*\s*/i, "").trim();
+  if (firstClean) {
+    lines[0] = firstClean;
+  } else {
+    lines.shift();
+  }
+  return lines;
+}
+
+function buildDescriptionOnlyText(prod) {
   const modalIsPreorder = isPreorderProduct(prod);
   const parts = [];
   if (modalIsPreorder) {
@@ -675,22 +701,53 @@ function buildFullDescriptionText(prod) {
     );
   }
   const desc = (prod.description || "").trim();
-  const meas = (prod.measurements || "").trim();
   if (desc) parts.push(desc);
-  if (meas && !desc.includes(meas.slice(0, Math.min(30, meas.length)))) {
-    parts.push(`📐 Заміри:\n${meas}`);
-  }
   return parts.join("\n\n").trim();
+}
+
+function renderModalMeasurements(prod) {
+  if (!modalMeasurementsBox || !modalMeasurementsList) return false;
+  const measLines = cleanMeasurementsLines(prod.measurements || "");
+  const desc = (prod.description || "").trim();
+  const isAlreadyInDesc =
+    measLines.length > 0 && desc && desc.includes(measLines[0].slice(0, Math.min(28, measLines[0].length)));
+
+  if (measLines.length === 0 || isAlreadyInDesc) {
+    modalMeasurementsBox.style.display = "none";
+    modalMeasurementsList.innerHTML = "";
+    return false;
+  }
+
+  modalMeasurementsList.innerHTML = "";
+  measLines.forEach((line) => {
+    const row = document.createElement("div");
+    row.className = "meas-row";
+    // Виділяємо розмір на початку рядка (наприклад: 32(128), 42(158), 146, 122-128, XS, S/M)
+    const m = line.match(/^((?:\d{2,3}\s*\(\d{2,3}\)|\d{2,3}(?:\s*[-–/]\s*\d{2,3})?|(?:XXS|XS|S|M|L|XL|XXL)(?:\s*[-–/]\s*(?:XS|S|M|L|XL|XXL))?))\s*[:\-–—]?\s+(.+)$/i);
+    if (m) {
+      row.innerHTML = `
+        <span class="meas-size-chip">${escapeHtml(m[1].trim())}</span>
+        <span class="meas-detail">${escapeHtml(m[2].trim())}</span>
+      `;
+    } else {
+      row.innerHTML = `<span class="meas-detail">${escapeHtml(line)}</span>`;
+    }
+    modalMeasurementsList.appendChild(row);
+  });
+  modalMeasurementsBox.style.display = "block";
+  return true;
 }
 
 function buildCopyableClientPost(prod) {
   const lines = [];
   if (prod.name) lines.push(prod.name.trim());
   const desc = (prod.description || "").trim();
-  const meas = (prod.measurements || "").trim();
   if (desc) lines.push(desc);
-  if (meas && !desc.includes(meas.slice(0, Math.min(30, meas.length)))) {
-    lines.push(`Заміри:\n${meas}`);
+  const measLines = cleanMeasurementsLines(prod.measurements || "");
+  const isAlreadyInDesc =
+    measLines.length > 0 && desc && desc.includes(measLines[0].slice(0, Math.min(28, measLines[0].length)));
+  if (measLines.length > 0 && !isAlreadyInDesc) {
+    lines.push(`Заміри:\n${measLines.join("\n")}`);
   }
   const modalIsPreorder = isPreorderProduct(prod);
   const availSizes = (prod.sizes || [])
@@ -803,14 +860,18 @@ function openModal(prod) {
     modalSizesGrid.innerHTML = `<p style="font-size: 13px; color: var(--hint-color); grid-column: 1/-1;">Розміри уточнюйте в боті</p>`;
   }
 
-  // Опис та заміри
-  const fullModalDesc = buildFullDescriptionText(prod);
-  if (fullModalDesc) {
-    modalDescription.textContent = fullModalDesc;
-    document.getElementById("modalDescSection").style.display = "block";
+  // Опис та стилізовані заміри
+  const descOnlyText = buildDescriptionOnlyText(prod);
+  if (descOnlyText) {
+    modalDescription.textContent = descOnlyText;
+    modalDescription.style.display = "block";
   } else {
-    document.getElementById("modalDescSection").style.display = "none";
+    modalDescription.textContent = "";
+    modalDescription.style.display = "none";
   }
+  const hasMeasBox = renderModalMeasurements(prod);
+  document.getElementById("modalDescSection").style.display =
+    descOnlyText || hasMeasBox ? "block" : "none";
 
   // Кнопки дій внизу
   if (btnReserveInBot) {
@@ -1029,6 +1090,33 @@ if (sortFilterSelect) {
   });
 }
 
+function syncOrderArrowButtons() {
+  if (orderNormalBtn) orderNormalBtn.classList.toggle("active", !reverseOrder);
+  if (orderReverseBtn) orderReverseBtn.classList.toggle("active", reverseOrder);
+}
+
+if (orderNormalBtn) {
+  orderNormalBtn.addEventListener("click", () => {
+    if (reverseOrder) {
+      reverseOrder = false;
+      syncOrderArrowButtons();
+      if (tg?.HapticFeedback) tg.HapticFeedback.selectionChanged();
+      applyFilters();
+    }
+  });
+}
+
+if (orderReverseBtn) {
+  orderReverseBtn.addEventListener("click", () => {
+    if (!reverseOrder) {
+      reverseOrder = true;
+      syncOrderArrowButtons();
+      if (tg?.HapticFeedback) tg.HapticFeedback.selectionChanged();
+      applyFilters();
+    }
+  });
+}
+
 resetFiltersBtn.addEventListener("click", () => {
   activeCategoryId = 0;
   searchQuery = "";
@@ -1038,6 +1126,7 @@ resetFiltersBtn.addEventListener("click", () => {
   onlyPreorder = false;
   selectedSize = "";
   sortMode = "default";
+  reverseOrder = false;
 
   searchInput.value = "";
   searchClearBtn.style.display = "none";
@@ -1047,6 +1136,7 @@ resetFiltersBtn.addEventListener("click", () => {
   if (chipPreorder) chipPreorder.classList.remove("active");
   sizeFilterSelect.value = "";
   if (sortFilterSelect) sortFilterSelect.value = "default";
+  syncOrderArrowButtons();
 
   renderCategories();
   applyFilters();
