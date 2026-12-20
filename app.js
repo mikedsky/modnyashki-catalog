@@ -333,13 +333,22 @@ function renderCategories() {
   });
 }
 
+function isSizeAvailableForProduct(prod, s) {
+  if (!s || !s.size) return false;
+  if (Number(s.stock || 0) > 0) return true;
+  if (isPreorderProduct(prod)) {
+    return typeof s.preorder_stock !== "number" || s.preorder_stock !== 0;
+  }
+  return false;
+}
+
 // 3. Заповнення випадаючого списку розмірів
 function populateSizesFilter() {
   const sizesSet = new Set();
   allProducts.forEach((p) => {
     if (p.sizes && Array.isArray(p.sizes)) {
       p.sizes.forEach((s) => {
-        if (s.size && s.stock > 0) {
+        if (isSizeAvailableForProduct(p, s)) {
           sizesSet.add(s.size.trim());
         }
       });
@@ -382,7 +391,7 @@ function applyFilters() {
     }
     if (selectedSize) {
       const hasSize = (p.sizes || []).some(
-        (s) => s.size && s.size.trim().toLowerCase() === selectedSize.toLowerCase() && s.stock > 0
+        (s) => s.size && s.size.trim().toLowerCase() === selectedSize.toLowerCase() && isSizeAvailableForProduct(p, s)
       );
       if (!hasSize) return false;
     }
@@ -475,13 +484,13 @@ function loadMoreProducts() {
 
     let sizesHtml = "";
     if (prod.sizes && prod.sizes.length > 0) {
-      const inStockSizes = prod.sizes.filter((s) => s.stock > 0);
-      const displaySizes = inStockSizes.slice(0, 4);
+      const availSizes = prod.sizes.filter((s) => isSizeAvailableForProduct(prod, s));
+      const displaySizes = availSizes.slice(0, 4);
       sizesHtml = displaySizes
         .map((s) => `<span class="size-pill in-stock">${escapeHtml(s.size)}</span>`)
         .join("");
-      if (inStockSizes.length > 4) {
-        sizesHtml += `<span class="size-pill">+${inStockSizes.length - 4}</span>`;
+      if (availSizes.length > 4) {
+        sizesHtml += `<span class="size-pill">+${availSizes.length - 4}</span>`;
       }
     }
 
