@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 14:14:59",
+  "updated_at": "2026-12-20 14:32:16",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
@@ -37261,13 +37261,13 @@
       "photos": [
         "photos/DR122.jpg"
       ],
-      "total_stock": 19,
+      "total_stock": 18,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 3,
-          "reserved": 0,
+          "stock": 2,
+          "reserved": 1,
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 920.0
@@ -39408,12 +39408,12 @@
         "photos/DR145.jpg",
         "photos/DR145_2.jpg"
       ],
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "134",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
