@@ -1,13 +1,2043 @@
 {
-  "updated_at": "2026-12-20 13:57:37",
-  "total_products": 0,
+  "updated_at": "2026-12-20 14:07:59",
+  "total_products": 40,
   "categories": [
     {
       "id": 0,
       "name": "Усі продані",
       "emoji": "📦",
-      "count": 0
+      "count": 40
+    },
+    {
+      "id": 1,
+      "name": "Сукні",
+      "emoji": "👗",
+      "count": 3
+    },
+    {
+      "id": 2,
+      "name": "Купальники",
+      "emoji": "🩱",
+      "count": 1
+    },
+    {
+      "id": 3,
+      "name": "Верхній одяг",
+      "emoji": "🧥",
+      "count": 4
+    },
+    {
+      "id": 4,
+      "name": "Загальна наявність",
+      "emoji": "✨",
+      "count": 16
+    },
+    {
+      "id": 7,
+      "name": "Розпродаж сукні",
+      "emoji": "👗",
+      "count": 2
+    },
+    {
+      "id": 8,
+      "name": "Школа",
+      "emoji": "🧑‍🎓",
+      "count": 4
+    },
+    {
+      "id": 9,
+      "name": "Розпродаж зими",
+      "emoji": "❄️",
+      "count": 8
+    },
+    {
+      "id": 10,
+      "name": "Розпродаж весна - літо",
+      "emoji": "🌸",
+      "count": 2
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": 18,
+      "article": "DR018",
+      "name": "Шикарна святкова сукня Має дуже гарні рукава.",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 440.0,
+      "max_price": 440.0,
+      "manual_discount": 25.0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:37",
+      "description": "Тканина - діско.\nЯкість гарна!\nЦіна: 590грн.-150=440грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "140 довжина - 74см, напівобхват грудей - 37см, рукав від плеча - 51см.\n146 довжина - 75см, напівобхват грудей - 38см, рукав від плеча - 53см.\n152 довжина - 77см, напівобхват грудей - 39см, рукав від плеча - 54см.\n158 довжина - 80см, напівобхват грудей - 41см, рукав від плеча - 56см.",
+      "photo": "photos/DR018.jpg",
+      "photos": [
+        "photos/DR018.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "140",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 440.0
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "article": "DR024",
+      "name": "Святкова сукня на запах",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 885.0,
+      "max_price": 885.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:37",
+      "description": "Тканина - шифон на підкладці\nПояс пришитий зав'язується позаду.\nЦіна: 885грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "146 довжина-72см, напівобхват грудей - 37см, рукав від плеча - 54см.\n152 довжина-76см, напівобхват грудей - 39см, рукав від плеча - 57см.\n158 довжина-79см, напівобхват грудей - 41см, рукав від плеча - 60см.\n164 довжина-81см, напівобхват грудей - 45см, рукав від плеча - 62см.",
+      "photo": "photos/DR024.jpg",
+      "photos": [
+        "photos/DR024.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 885.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 885.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 885.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 885.0
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "article": "SW005",
+      "name": "Стильний купальник з топом Ліф на завʼязочках, висота регулюється, в чашках є підкладочки.",
+      "category_id": 2,
+      "category_name": "Купальники",
+      "price": 370.0,
+      "max_price": 370.0,
+      "manual_discount": 24.0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:39",
+      "description": "Рукав топа 3/4\nТканина: 82% nylon 18% spandex\nВиробник: фабричний Китай.\nЦіна: 490грн.-120=370грн\nЗаміри:\nРозміри в наявності:",
+      "measurements": "8 років плавки висота - 19см, пояс - 26см.\nліф висота чашки - 10см.\nтоп довжина від грудей - 18см, напівобхват грудей - 35см.\n10 років плавки висота - 20см, пояс - 27см.\nліф висота чашки - 11см.\nтоп довжина від грудей - 19см, напівобхват грудей - 36см.\n12 років плавки висота - 21см, пояс - 29см.\nліф висота чашки - 12см.\nтоп довжина від грудей - 20см, напівобхват грудей - 38см.\n14 років плавки висота - 21см, пояс - 30см.\nліф висота чашки - 13см.\nтоп довжина від грудей - 21см, напівобхват грудей - 39см.\n16 років плавки висота - 22см, пояс - 31см.\nліф висота чашки - 13,5см.\nтоп довжина від грудей - 22см, напівобхват грудей - 41см.",
+      "photo": "photos/SW005.jpg",
+      "photos": [
+        "photos/SW005.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "10р.",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 370.0
+        },
+        {
+          "size": "14р.",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 370.0
+        },
+        {
+          "size": "16р.",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 370.0
+        }
+      ]
+    },
+    {
+      "id": 147,
+      "article": "OUT006",
+      "name": "Нереально стильна шубка Тедді Тепла, зимова! Крутий крій і пошиття",
+      "category_id": 3,
+      "category_name": "Верхній одяг",
+      "price": 1290.0,
+      "max_price": 1290.0,
+      "manual_discount": 17.0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:40",
+      "description": "Наповнювач: силіконізований синтепон 200\nПідклад: нейлон.\nЦіна: 1550грн-260=1290грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "140 довжина - 77см, напівобхват грудей- 57см, рукав від горловини - 60см,\n146 довжина - 80см, напівобхват грудей- 59см, рукав від горловини - 62см,\n152 довжина - 83см, напівобхват грудей- 60см, рукав від горловини - 65см,\n158 довжина - 85см, напівобхват грудей- 62см, рукав від горловини - 67см,",
+      "photo": "photos/OUT006.jpg",
+      "photos": [
+        "photos/OUT006.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "140",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1290.0
+        },
+        {
+          "size": "146",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1290.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1290.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1290.0
+        }
+      ]
+    },
+    {
+      "id": 149,
+      "article": "OUT008",
+      "name": "Нереально стильна шубка Тедді Тепла, зимова! Крутий крій і пошиття",
+      "category_id": 3,
+      "category_name": "Верхній одяг",
+      "price": 1290.0,
+      "max_price": 1290.0,
+      "manual_discount": 17.0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:40",
+      "description": "Наповнювач: силіконізований синтепон 200\nПідклад: нейлон.\nЦіна: 1550грн-260=1290грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "140 довжина - 77см, напівобхват грудей- 57см, рукав від горловини - 60см,\n146 довжина - 80см, напівобхват грудей- 59см, рукав від горловини - 62см,\n152 довжина - 83см, напівобхват грудей- 60см, рукав від горловини - 65см,\n158 довжина - 85см, напівобхват грудей- 62см, рукав від горловини - 67см,",
+      "photo": "photos/OUT008.jpg",
+      "photos": [
+        "photos/OUT008.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "140",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1290.0
+        },
+        {
+          "size": "146",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1290.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1290.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1290.0
+        }
+      ]
+    },
+    {
+      "id": 171,
+      "article": "OUT030",
+      "name": "Стильна куртка-пуховик",
+      "category_id": 3,
+      "category_name": "Верхній одяг",
+      "price": 1500.0,
+      "max_price": 1500.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:40",
+      "description": "Застібається на блискавку. Є дві кишені.\nКапюшон незйомний.\nТканина: плащівка, наповнювач - екопух.\nКолір - шоколад.\nЦіна: 1500грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "152 довжина - 54см, напівобхват грудей - 54см, рукав від горловини - 61см.\n158 довжина - 55см, напівобхват грудей - 55см, рукав від горловини - 64см.\n164 довжина - 59см, напівобхват грудей - 57см, рукав від горловини - 68см.",
+      "photo": "photos/OUT030.jpg",
+      "photos": [
+        "photos/OUT030.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "152",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1500.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1500.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1500.0
+        }
+      ]
+    },
+    {
+      "id": 178,
+      "article": "OUT037",
+      "name": "Стильний пуфер ЮНІОР",
+      "category_id": 3,
+      "category_name": "Верхній одяг",
+      "price": 1850.0,
+      "max_price": 1850.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:40",
+      "description": "Застібається на блискавку. Є дві бічні кишені.\nКапюшон незйомний, застібається доверху, і зверху на кнопку.\nТканина: плащівка, наповнювач - еко пух.\nКолір - шоколад.\nЦіна: 1850грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "158 довжина - 64см, напівобхват грудей - 51см, рукав від горловини - 66см.\n164 довжина - 67см, напівобхват грудей - 53см, рукав від горловини - 69см.\n170 довжина - 69см, напівобхват грудей - 55см, рукав від горловини - 72см.",
+      "photo": "photos/OUT037.jpg",
+      "photos": [
+        "photos/OUT037.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "158",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1850.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1850.0
+        },
+        {
+          "size": "170",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1850.0
+        }
+      ]
+    },
+    {
+      "id": 191,
+      "article": "GEN011",
+      "name": "Джинси МОМ",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 290.0,
+      "max_price": 290.0,
+      "manual_discount": 47.0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:41",
+      "description": "Пояс застібається на гудзики. Блискавки немає.\nТканина - джинс зі стрейчем. Колір - синій.\nВиробник- Туреччина.\nЦіна 550 грн.-260=290грн.\nЗаміри на 1 ростовку:\nРозміри в наявності:\nЗаміри на 2 ростовку:\nРозміри в наявності:",
+      "measurements": "на 1 ростовку:\n10-11р (128-134) довжина - 78см, крок - 52см, пояс - 24см, напівобхват бедер - 40см.\n11-12р (134-140) довжина - 81см, крок - 55см, пояс - 24см, напівобхват бедер - 40см.\n12-13р (140-146 довжина - 84см, крок - 59см, пояс - 25см, напівобхват бедер - 41см.\n13-14р (146-152) довжина - 90см, крок - 63см, пояс - 27см, напівобхват бедер - 42см.\n14-15р (152-158 довжина - 93см, крок - 66см, пояс - 27см, напівобхват бедер - 43см.",
+      "photo": "photos/GEN011.jpg",
+      "photos": [
+        "photos/GEN011.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "10",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 290.0
+        },
+        {
+          "size": "12",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 290.0
+        },
+        {
+          "size": "13",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 290.0
+        },
+        {
+          "size": "14",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 290.0
+        }
+      ]
+    },
+    {
+      "id": 196,
+      "article": "GEN016",
+      "name": "Святковий Look Кофта + шорти - спідничка Танина: кофта - ангора, рукав-ажурний фатин, шорти-спідничка - еко шкіра на основі. Кофта - чорна, шорти - чорні.",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 880.0,
+      "max_price": 880.0,
+      "manual_discount": 15.0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:41",
+      "description": "Якість відмінна!\nЦіна: 1030грн.-150=880грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "146 шорти-спідниця довжина - 34см, пояс - 27см.\nкофта дофжина - 54см, напівобхват грудей - 44см, рукав від горловини - 63см.",
+      "photo": "photos/GEN016.jpg",
+      "photos": [
+        "photos/GEN016.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 880.0
+        }
+      ]
+    },
+    {
+      "id": 197,
+      "article": "GEN017",
+      "name": "Стильний святковий костюм Лонгслів + палаццо В штанах є кишені, пояс на широкій резинці.",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 940.0,
+      "max_price": 940.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:41",
+      "description": "Тканина - діско.\nЦіна: 940грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "152 світшот довжина - 50см, напівобхват грудей - 54см, рукав від горловини - 65см.\nштани довжина- 93см, крок - 67см, пояс - 26см, напівобхват бедер - 51см.\n158 світшот довжина - 53см, напівобхват грудей - 56см, рукав від горловини - 67см.\nштани довжина- 98см, крок - 72см, пояс - 28см, напівобхват бедер - 52см.\n164 світшот довжина - 55см, напівобхват грудей - 58см, рукав від горловини - 70см.\nштани довжина- 101см, крок - 73см, пояс - 28см, напівобхват бедер - 53см.",
+      "photo": "photos/GEN017.jpg",
+      "photos": [
+        "photos/GEN017.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "152",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 940.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 940.0
+        }
+      ]
+    },
+    {
+      "id": 199,
+      "article": "GEN019",
+      "name": "Святковий лонгслів",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 510.0,
+      "max_price": 510.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:41",
+      "description": "Рукав з отвором для пальчика\nТканина - бархат з напиленням\nЦіна: 510грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "146 довжина - 49см, напівобхват грудей - 35см, рукав від плеча - 61см.\n152 довжина - 50см, напівобхват грудей - 37см, рукав від плеча - 62см.\n158 довжина - 53см, напівобхват грудей - 39см, рукав від плеча - 65см.\n164 довжина - 55см, напівобхват грудей - 40см, рукав від плеча - 67см.",
+      "photo": "photos/GEN019.jpg",
+      "photos": [
+        "photos/GEN019.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 510.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 510.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 510.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 510.0
+        }
+      ]
+    },
+    {
+      "id": 203,
+      "article": "GEN023",
+      "name": "Стильні теплі джинси для дівчат! Є кишені попереду і позаду.",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 930.0,
+      "max_price": 930.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:41",
+      "description": "Пояс на резинці, є шнурівка.\nТканина - джинс на байці. Колір -темно-сірий, ближче до чорного.\nВиробник - ALTUN, Туреччина.\nЦіна: 930грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "11(146)-довжина - 88см, крок - 62см, пояс - 25см, напівобхват бедер - 45см.\n12(152)-довжина - 93см, крок - 66см, пояс - 27см, напівобхват бедер - 48см.\n13(158)-довжина - 95см, крок - 69см, пояс - 28см, напівобхват бедер - 49см.\n14(164)-довжина - 98см, крок - 71см, пояс - 28см, напівобхват бедер - 51см.\n15(170)-довжина - 102см, крок - 74см, пояс - 29см, напівобхват бедер - 52см.",
+      "photo": "photos/GEN023.jpg",
+      "photos": [
+        "photos/GEN023.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "11(146)",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 930.0
+        }
+      ]
+    },
+    {
+      "id": 221,
+      "article": "GEN041",
+      "name": "СУПЕР КОМПЛЕКТ! Велюрова піжама 5 в 1 халат з поясом футболка-топ шорти штани Повязка на голову",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 800.0,
+      "max_price": 800.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:41",
+      "description": "Тканина - королівський велюр.\nЦіна: 800 грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "134 халат довжина - 62см, напівобхват грудей - 41см, рукав від плеча - 47см.\nштани довжина - 80см, крок - 60см, пояс - 25см.\nфутболка довжина - 40см, напівобхват грудей - 42см.\nшорти довжина - 26см, пояс - 25см.\n140 халат довжина - 63см, напівобхват грудей - 43см, рукав від плеча - 48см.\nштани довжина - 87см, крок - 66см, пояс - 26см.\nфутболка довжина - 42см, напівобхват грудей - 43см.\nшорти довжина - 27см, пояс - 26см.\n146 халат довжина - 70см, напівобхват грудей - 44см, рукав від плеча - 51см.\nштани довжина - 92см, крок - 71см, пояс - 27см.\nфутболка довжина - 46см, напівобхват грудей - 45см.\nшорти довжина - 28см, пояс - 27см.\n152 халат довжина - 72см, напівобхват грудей - 48см, рукав від плеча - 52см.\nштани довжина - 98см, крок - 73см, пояс - 28см.\nфутболка довжина - 47см, напівобхват грудей - 47см.\nшорти довжина - 30см, пояс - 28см.\n158 халат довжина - 75см, напівобхват грудей - 50см, рукав від плеча - 58см.\nштани довжина - 102см, крок - 78см, пояс - 29см.\nфутболка довжина - 50см, напівобхват грудей - 49см.\nшорти довжина - 32см, пояс - 29см.\n164 халат довжина - 77см, напівобхват грудей - 51см, рукав від плеча - 60см.\nштани довжина - 105см, крок - 82см, пояс - 30см.\nфутболка довжина - 51см, напівобхват грудей - 50см.\nшорти довжина - 33см, пояс - 30см.",
+      "photo": "photos/GEN041.jpg",
+      "photos": [
+        "photos/GEN041.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 800.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 800.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 800.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 800.0
+        },
+        {
+          "size": "134",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 800.0
+        },
+        {
+          "size": "140",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 800.0
+        }
+      ]
+    },
+    {
+      "id": 249,
+      "article": "GEN069",
+      "name": "Стильний топ для дівчат",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 485.0,
+      "max_price": 485.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:42",
+      "description": "Тканина - мереживо зі стрейчем, підклад-трикотаж.\nЦіна: 485грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "146 довжина - 33см, навпівобхват грудей - 31см, рукав від плеча - 52см.\n152 довжина - 34см, навпівобхват грудей - 32см, рукав від плеча - 55см.\n158 довжина - 35см, навпівобхват грудей - 34см, рукав від плеча - 57см.\n164 довжина - 36см, навпівобхват грудей - 35см, рукав від плеча - 59см.",
+      "photo": "photos/GEN069.jpg",
+      "photos": [
+        "photos/GEN069.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 485.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 485.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 485.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 485.0
+        }
+      ]
+    },
+    {
+      "id": 272,
+      "article": "GEN092",
+      "name": "Стильний світшот з трендовими крилами",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 600.0,
+      "max_price": 600.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:43",
+      "description": "Тканина - турецька двонитка пеньє.\nЦіна: 600грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "134 довжина - 43см, напівобхват грудей - 43см, рукав від горловини - 57см.\n140 довжина - 45см, напівобхват грудей - 44см, рукав від горловини - 59см.\n146 довжина - 47см, напівобхват грудей - 45см, рукав від горловини - 60см.\n152 довжина - 48см, напівобхват грудей - 47см, рукав від горловини - 61см.\n158 довжина - 52см, напівобхват грудей - 48см, рукав від горловини - 65см.\n164 довжина - 53см, напівобхват грудей - 49см, рукав від горловини - 67см.",
+      "photo": "photos/GEN092.jpg",
+      "photos": [
+        "photos/GEN092.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 600.0
+        },
+        {
+          "size": "134",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 600.0
+        },
+        {
+          "size": "140",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 600.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 600.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 600.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 600.0
+        }
+      ]
+    },
+    {
+      "id": 288,
+      "article": "GEN108",
+      "name": "Штани Палаццо оверсайз Мах",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 640.0,
+      "max_price": 640.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:43",
+      "description": "Пояс на широкій резинці, діюча шнурівка, є кишені.\nТканина - турецька тинитка на флісі.\nЦіна: 640грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "152 штани довжина -94см, крок - 70см, пояс- 29см, напівобхват бедер - 51см.\n158 штани довжина -99см, крок - 73см, пояс- 30см, напівобхват бедер - 54см.\n164 штани довжина -102см, крок - 76см, пояс- 32см, напівобхват бедер - 57см.",
+      "photo": "photos/GEN108.jpg",
+      "photos": [
+        "photos/GEN108.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "152",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 640.0
+        }
+      ]
+    },
+    {
+      "id": 295,
+      "article": "GEN115",
+      "name": "Термобілизна Підходить як для дівчат, так і для хлопчиків. Термо дуже приємне до тіла. Підходить на осінь-зима-весна! За рахунок фліса на зворотній стороні термо дуже швидко нагрівається та зберігає температуру.",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 510.0,
+      "max_price": 510.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:43",
+      "description": "Тканина - мікродайвінг на флісі.\nЦіна: 510грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "134 кофта довжина - 47см, напівобхват грудей - 36см, рукав від плеча - 45см.\nштани довжина - 76см, крок - 55см, пояс - 24см.\n140 кофта довжина - 49см, напівобхват грудей - 38см, рукав від плеча - 48см.\nштани довжина - 78см, крок - 58см, пояс - 26см.\n146 кофта довжина - 53см, напівобхват грудей - 40см, рукав від плеча - 51см.\nштани довжина - 83см, крок - 61см, пояс - 27см.\n152 кофта довжина - 57см, напівобхват грудей - 42см, рукав від плеча - 52см.\nштани довжина - 89см, крок - 65см, пояс - 28см.\n158 кофта довжина - 60см, напівобхват грудей - 44см, рукав від плеча - 55см.\nштани довжина - 93см, крок - 70см, пояс - 28см.\n164 кофта довжина - 63см, напівобхват грудей - 46см, рукав від плеча - 56см.\nштани довжина - 97см, крок - 73см, пояс - 29см.",
+      "photo": "photos/GEN115.jpg",
+      "photos": [
+        "photos/GEN115.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "158",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 510.0
+        },
+        {
+          "size": "140",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 510.0
+        },
+        {
+          "size": "146",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 510.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 510.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 510.0
+        }
+      ]
+    },
+    {
+      "id": 303,
+      "article": "GEN123",
+      "name": "Лосіни з блискучим камінням Висока посадка.",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 200.0,
+      "max_price": 200.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:43",
+      "description": "Тканина-рубчик на флісі,мягенькі і гарно тягнуться.\nКолір - чорний.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "140 довжина - 82см, крок - 56см, пояс - 26см.",
+      "photo": "photos/GEN123.jpg",
+      "photos": [
+        "photos/GEN123.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "140",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 200.0
+        }
+      ]
+    },
+    {
+      "id": 304,
+      "article": "GEN124",
+      "name": "Класні лосіни рубчик кльош",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 350.0,
+      "max_price": 350.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:43",
+      "description": "Тканина-трикотаж рубчик фліс (гарно тянеться)\nЗаміри:\nРозміри в наявності:",
+      "measurements": "134 довжина -84см, крок - 63см, пояс- 25см.",
+      "photo": "photos/GEN124.jpg",
+      "photos": [
+        "photos/GEN124.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "134",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 350.0
+        }
+      ]
+    },
+    {
+      "id": 439,
+      "article": "DRD027",
+      "name": "Стильна сукня для дівчат По спинці застібається на блискавку.",
+      "category_id": 7,
+      "category_name": "Розпродаж сукні",
+      "price": 390.0,
+      "max_price": 390.0,
+      "manual_discount": 34.0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:46",
+      "description": "Поясок в комплекті.\nТканина - мікровільвет.\nЦіна: 590грн.-200грн.=390грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "122 довжина - 70см, напівобхват грудей - 32см, рукав від плеча - 44см.\n128 довжина - 74см, напівобхват грудей - 33см, рукав від плеча - 47см.\n134 довжина - 77см, напівобхват грудей - 35см, рукав від плеча - 49см.\n140 довжина - 79см, напівобхват грудей - 36см, рукав від плеча - 52см.",
+      "photo": "photos/DRD027.jpg",
+      "photos": [
+        "photos/DRD027.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "122",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 390.0
+        }
+      ]
+    },
+    {
+      "id": 463,
+      "article": "DRD051",
+      "name": "Вишукана сукня з болеро та обручем. Прекрасний варіант для свята! Сукня з пишною спідницею та бантом позаду. Болеро застібається на ґудзик. Обруч з бантиком.",
+      "category_id": 7,
+      "category_name": "Розпродаж сукні",
+      "price": 490.0,
+      "max_price": 490.0,
+      "manual_discount": 23.0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:46",
+      "description": "Тканина: сукня мереживо+ фатин з підкладкою, болеро - французький трикотаж.\nЦіна: 640грн.-150=490грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "116 сукня довжина - 68см, напівобхват грудей - 30см.\nболеро довжина - 21см, руав - 42см.\n122 сукня довжина - 71см, напівобхват грудей - 33см.\nболеро довжина - 23см, руав - 45см.\n128 сукня довжина - 76см, напівобхват грудей - 35см.\nболеро довжина - 24см, руав - 46см.",
+      "photo": "photos/DRD051.jpg",
+      "photos": [
+        "photos/DRD051.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "116",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 490.0
+        },
+        {
+          "size": "122",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 490.0
+        }
+      ]
+    },
+    {
+      "id": 506,
+      "article": "SCH025",
+      "name": "Шикарний костюм двійка Жакет і штани палацо В штанах є кишені. В поясі по спинці резиночка.",
+      "category_id": 8,
+      "category_name": "Школа",
+      "price": 1175.0,
+      "max_price": 1175.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:47",
+      "description": "Тканина - костюмна. Колір - молочний.\nЦіна: 1175грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "140 жакет довжина - 55см, напівобхват грудей - 42см, рукав від плеча - 48см.\nштани довжина - 84см, крок - 62см, пояс - 23см.\n146 жакет довжина - 59см, напівобхват грудей - 43см, рукав від плеча - 51см.\nштани довжина - 88см, крок - 66см, пояс - 26см.\n152 жакет довжина - 62см, напівобхват грудей - 46см, рукав від плеча - 52см.\nштани довжина - 93см, крок - 71см, пояс - 27см.\n158 жакет довжина - 65см, напівобхват грудей - 47см, рукав від плеча - 55см.\nштани довжина - 99см, крок - 75см, пояс - 29см.",
+      "photo": "photos/SCH025.jpg",
+      "photos": [
+        "photos/SCH025.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "140",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1175.0
+        },
+        {
+          "size": "146",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1175.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1175.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1175.0
+        }
+      ]
+    },
+    {
+      "id": 530,
+      "article": "SCH049",
+      "name": "Стильна блуза для дівчат Спинка зібрана під резиночки, гарно тянеться. На спинці є зав'язочки.",
+      "category_id": 8,
+      "category_name": "Школа",
+      "price": 700.0,
+      "max_price": 700.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:48",
+      "description": "Гудзики на передні планці декоративні.\nТканина - щільний софт, гарної якості.\nКолір- чорний.\nЦіна: 700грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "152 довжина від плеча- 44см, напівобхват грудей - 33см, рукав - 58см.\n158 довжина від плеча- 46см, напівобхват грудей - 34см, рукав - 60см.\n164 довжина від плеча- 48см, напівобхват грудей - 35см, рукав - 63см.",
+      "photo": "photos/SCH049.jpg",
+      "photos": [
+        "photos/SCH049.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "152",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 700.0
+        }
+      ]
+    },
+    {
+      "id": 547,
+      "article": "SCH066",
+      "name": "Гарний комплект в школу. Блузочка з вишивкою+сарафан-спфдниця.",
+      "category_id": 8,
+      "category_name": "Школа",
+      "price": 870.0,
+      "max_price": 870.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:48",
+      "description": "Бретелі зйомні. В поясі резинка, добре тянеться.\nТканина - спідниця -тіар + фатин, блуза-софт.\nЦіна: 870грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "128 сарафан довжина з бретелями - 57см, пояс - 23см.\nблуза довжина - 41см, напівобхват грудей - 40см, рукав від горловини - 50см.\n140 сарафан довжина з бретелями - 66см, пояс - 25см.\nблуза довжина - 45см, напівобхват грудей - 43см, рукав від горловини - 56см.",
+      "photo": "photos/SCH066.jpg",
+      "photos": [
+        "photos/SCH066.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "140",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 870.0
+        },
+        {
+          "size": "128",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 870.0
+        }
+      ]
+    },
+    {
+      "id": 565,
+      "article": "SCH084",
+      "name": "Неймовірно стильний костюм Жакет+ штани палацо. Жакет застібається на два гудзики.",
+      "category_id": 8,
+      "category_name": "Школа",
+      "price": 1060.0,
+      "max_price": 1060.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:48",
+      "description": "Пояс штанів по спинці на резинці, збоку застібається на блискавку.\nТканина - костюмна. Колір-блакитний.\nЦіна: 1060грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "146 жакет довжина - 41см, напівобхват грудей - 41см.рукав від плеча - 52см.\nштани довжина - 92см, крок - 64см, пояс - 27см, напівобхват бедер - 49см.\n152 жакет довжина - 42см, напівобхват грудей - 42см.рукав від плеча - 54см.\nштани довжина - 95см, крок - 66см, пояс - 28см, напівобхват бедер - 51см.\n158 жакет довжина - 45см, напівобхват грудей - 45см.рукав від плеча - 57см.\nштани довжина - 99см, крок - 69см, пояс - 29см, напівобхват бедер - 53см.\n164 жакет довжина - 46см, напівобхват грудей - 47см.рукав від плеча - 59см.\nштани довжина - 102см, крок - 71см, пояс - 30см, напівобхват бедер - 54см.",
+      "photo": "photos/SCH084.jpg",
+      "photos": [
+        "photos/SCH084.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1060.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1060.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1060.0
+        }
+      ]
+    },
+    {
+      "id": 584,
+      "article": "WNTD002",
+      "name": "Теплі трикотажні лосіни з накатом",
+      "category_id": 9,
+      "category_name": "Розпродаж зими",
+      "price": 260.0,
+      "max_price": 260.0,
+      "manual_discount": 21.0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:49",
+      "description": "Тканина - трикотаж на байці.\nКолір-темно-синій.\nВиробник - Турція.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "8-128 - довжина - 76см, крок - 57см, пояс - 24см.\n14-164 - довжина - 88см, крок - 67см, пояс - 29см.\n16-176 - довжина - 91см, крок - 70см, пояс - 31см.",
+      "photo": "photos/WNTD002.jpg",
+      "photos": [
+        "photos/WNTD002.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "8",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 260.0
+        }
+      ]
+    },
+    {
+      "id": 590,
+      "article": "WNTD008",
+      "name": "Стильний светрик для дівчат. М'який із горловиною.",
+      "category_id": 9,
+      "category_name": "Розпродаж зими",
+      "price": 460.0,
+      "max_price": 460.0,
+      "manual_discount": 18.0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:49",
+      "description": "Виробник - Туреччина.\nЦіна: 560 грн. - 100=460грн.\nЗаміри:",
+      "measurements": "158-164 довжина - 55см, напівобхват грудей - 47см, рукав від горловини -70см.\nВ наявності:\n158-164 - 1шт",
+      "photo": "photos/WNTD008.jpg",
+      "photos": [
+        "photos/WNTD008.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "158",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 460.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 460.0
+        }
+      ]
+    },
+    {
+      "id": 593,
+      "article": "WNTD011",
+      "name": "М'якенька і тепленька кофточка",
+      "category_id": 9,
+      "category_name": "Розпродаж зими",
+      "price": 400.0,
+      "max_price": 400.0,
+      "manual_discount": 20.0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:49",
+      "description": "Матеріал- 42% акріл, 30% поліестер, 28% поліамід.\nВиробник - Туреччина\nЯкість супер! РЕКОМЕНДУЮ!\nКолір-чорний\nЦіна 500грн.-100грн=400грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "4 роки (110) - довжина - 40см, напівобхват грудей - 36см, рукав від горловини - 44см.\n6 років (116) - довжина - 42см, напівобхват грудей - 36см, рукав від горловини - 47см.\n8 років - довжина - 44см, напівобхват грудей - 38см, рукав від горловини - 52см.\n10 років - довжина - 48см, напівобхват грудей - 40см, рукав від горловини - 55см.\n12 років - довжина - 50см, напівобхват грудей - 42см, рукав від горловини - 57см.\n14 років - довжина - 52см, напівобхват грудей - 42см, рукав від горловини - 59см.",
+      "photo": "photos/WNTD011.jpg",
+      "photos": [
+        "photos/WNTD011.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "10",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 400.0
+        },
+        {
+          "size": "12",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 400.0
+        },
+        {
+          "size": "14",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 400.0
+        },
+        {
+          "size": "8",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 400.0
+        }
+      ]
+    },
+    {
+      "id": 594,
+      "article": "WNTD012",
+      "name": "М'якенька і тепленька кофточка",
+      "category_id": 9,
+      "category_name": "Розпродаж зими",
+      "price": 400.0,
+      "max_price": 400.0,
+      "manual_discount": 20.0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:49",
+      "description": "Матеріал- 42% акріл, 30% поліестер, 28% поліамід.\nВиробник - Туреччина\nЯкість супер! РЕКОМЕНДУЮ!\nКолір-рожевий\nЦіна 500грн.-100грн=400грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "4 роки - довжина - 40см, напівобхват грудей - 36см, рукав від горловини - 44см.\n6 років - довжина - 42см, напівобхват грудей - 36см, рукав від горловини - 47см.\n8 років - довжина - 44см, напівобхват грудей - 38см, рукав від горловини - 52см.\n10 років - довжина - 48см, напівобхват грудей - 40см, рукав від горловини - 55см.\n12 років - довжина - 50см, напівобхват грудей - 42см, рукав від горловини - 57см.\n14 років - довжина - 52см, напівобхват грудей - 42см, рукав від горловини - 59см.",
+      "photo": "photos/WNTD012.jpg",
+      "photos": [
+        "photos/WNTD012.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "10",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 400.0
+        },
+        {
+          "size": "12",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 400.0
+        },
+        {
+          "size": "14",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 400.0
+        },
+        {
+          "size": "8",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 400.0
+        }
+      ]
+    },
+    {
+      "id": 602,
+      "article": "WNTD020",
+      "name": "Трикотажні лосіни на хутрі",
+      "category_id": 9,
+      "category_name": "Розпродаж зими",
+      "price": 200.0,
+      "max_price": 200.0,
+      "manual_discount": 43.0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:49",
+      "description": "Пояс на резинці, гарно тянеться.\nВиробник- Туреччина\nЦіна 350 грн-150=200грн.\nЗаміри: (маломірять)\nРозміри в наявності:",
+      "measurements": "(маломірять)\n140 довжина - 74см, крок - 51см, пояс - 25см,напівобхват бедер - 32см.\n146 довжина - 78см, крок - 55см, пояс - 25см,напівобхват бедер - 34см.\n152 довжина - 84см, крок - 60см, пояс - 26см,напівобхват бедер - 34см.\n158 довжина - 87см, крок - 63см, пояс - 26см,напівобхват бедер - 35см.\n164 довжина - 91см, крок - 67см, пояс - 27см,напівобхват бедер - 38см.",
+      "photo": "photos/WNTD020.jpg",
+      "photos": [
+        "photos/WNTD020.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "140",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 200.0
+        }
+      ]
+    },
+    {
+      "id": 612,
+      "article": "WNTD030",
+      "name": "Теплий бомбер оверсайз",
+      "category_id": 9,
+      "category_name": "Розпродаж зими",
+      "price": 450.0,
+      "max_price": 450.0,
+      "manual_discount": 24.0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:49",
+      "description": "Застібається на кнопки. Є кишені.\nТканина - тринитка піньє з начосом.\nЦіна - 590 грн.-140=450грн.\nЗаміри: (рукав від плеча)\nРозміри в наявності:",
+      "measurements": "(рукав від плеча)\n140 довжина - 57см, напівобхват грудей - 45см, рукав- 43см.\n146 довжина - 59см, напівобхват грудей - 47см, рукав- 44см.\n152 довжина - 60см, напівобхват грудей - 48см, рукав- 46см.\n158 довжина - 63см, напівобхват грудей - 49см, рукав- 48см.\n164 довжина - 67см, напівобхват грудей - 49см, рукав- 51см.",
+      "photo": "photos/WNTD030.jpg",
+      "photos": [
+        "photos/WNTD030.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "140",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 450.0
+        }
+      ]
+    },
+    {
+      "id": 625,
+      "article": "WNTD043",
+      "name": "Стильний бомбер для дівчаток",
+      "category_id": 9,
+      "category_name": "Розпродаж зими",
+      "price": 540.0,
+      "max_price": 540.0,
+      "manual_discount": 18.0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:49",
+      "description": "Застібається на кнопки. Є кишені.\nТканина - турецька тринитка на флісі.\nЯкість відмінна! РЕКОМЕНДУЮ!\nЦіна: 660 грн.-120=540грн.\nРозміри повномірні -оверсайз\nЗаміри:\nРозміри в наявності:",
+      "measurements": "134 - довжина - 54см, ПОГ - 45см, рукав від горловини - 62см.\n140 - довжина - 55см, ПОГ - 45см, рукав від горловини - 64см.\n146 - довжина - 55см, ПОГ - 46см, рукав від горловини - 64см.\n152 - довжина - 58см, ПОГ - 48см, рукав від горловини - 69см.\n158 - довжина - 62см, ПОГ - 51см, рукав від горловини - 71см.\n164 - довжина - 62см, ПОГ - 51см, рукав від горловини - 74см.",
+      "photo": "photos/WNTD043.jpg",
+      "photos": [
+        "photos/WNTD043.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "140",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 540.0
+        }
+      ]
+    },
+    {
+      "id": 634,
+      "article": "WNTD052",
+      "name": "Тепленький боді для дівчат. Знизу застібається на кнопки.",
+      "category_id": 9,
+      "category_name": "Розпродаж зими",
+      "price": 290.0,
+      "max_price": 290.0,
+      "manual_discount": 26.0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:49",
+      "description": "Тканина - термотрикотаж, тепленька та м'якенька.\nЦіна 390грн-100=290грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "140 - довжина - 52см, напівобхват грудей- 33см, рукав - 48см.\n146 - довжина - 54см, напівобхват грудей - 33см, рукав - 50см.\n152 - довжина - 57см, напівобхват грудей - 35см, рукав - 52см.\n158 - довжина - 60см, напівобхват грудей - 35см, рукав - 55см.\n164 - довжина - 62см, напівобхват грудей - 37см, рукав - 57см.",
+      "photo": "photos/WNTD052.jpg",
+      "photos": [
+        "photos/WNTD052.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "140",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 290.0
+        },
+        {
+          "size": "146",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 290.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 290.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 290.0
+        }
+      ]
+    },
+    {
+      "id": 651,
+      "article": "SSLD014",
+      "name": "Моднявий костюмчик для дівчат. Штани палаццо + топ.",
+      "category_id": 10,
+      "category_name": "Розпродаж весна - літо",
+      "price": 390.0,
+      "max_price": 390.0,
+      "manual_discount": 22.0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:49",
+      "description": "Тканина - трикотаж.\nЦіна: 500 грн.-110=390грн\nЗаміри:\nрозміри в наявності:",
+      "measurements": "128 штани довжина - 79см, крок - 57см, пояс - 24см.\nтоп довжина - 19см, напівобхват грудей -29см.\n134 штани довжина - 83см, крок - 60см, пояс - 25см.\nтоп довжина - 20см, напівобхват грудей -30см.\n140 штани довжина - 87см, крок - 63см, пояс - 26см.\nтоп довжина - 21см, напівобхват грудей -32см.\n146 штани довжина - 93см, крок - 67см, пояс - 27см.\nтоп довжина - 22см, напівобхват грудей -34см.\n152 штани довжина - 95см, крок - 69см, пояс - 27см.\nтоп довжина - 23см, напівобхват грудей -36см.",
+      "photo": "photos/SSLD014.jpg",
+      "photos": [
+        "photos/SSLD014.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "128",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 390.0
+        }
+      ]
+    },
+    {
+      "id": 673,
+      "article": "SSLD036",
+      "name": "Стильні шкіряні палацо для дівчат. Є кармани. Поясок в комплекті.",
+      "category_id": 10,
+      "category_name": "Розпродаж весна - літо",
+      "price": 290.0,
+      "max_price": 290.0,
+      "manual_discount": 33.0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:50",
+      "description": "Тканина - якісна еко-шкіра.\nЦіна 430грн.-140=290грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "140 довжина - 83см, крок - 61см, пояс - 25см, напіобхват бедер - 43см.\n146 довжина - 88см, крок - 64см, пояс - 26см, напіобхват бедер - 46см.\n152 довжина - 91см, крок - 68см, пояс - 27см, напіобхват бедер - 48см.\n158 довжина - 95см, крок - 70см, пояс - 27см, напіобхват бедер - 48см.",
+      "photo": "photos/SSLD036.jpg",
+      "photos": [
+        "photos/SSLD036.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "158",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 290.0
+        }
+      ]
+    },
+    {
+      "id": 738,
+      "article": "GEN162",
+      "name": "Стильний костюм Корсет Худі на замочку з капюшоном Низ худі та манжети — з якісної рібани. Штани знизу на затяжці, є бічні кишені.",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 1500.0,
+      "max_price": 1500.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-18 15:20:12",
+      "description": "Тканина — турецька тринитка на флісі\nЦіна: 1500грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "146 худі довжина - 41см, напівобхват грудей - 41см, рукав від горловини - 62см.\nштани довжина - 92см, крок - 67см, пояс - 26см, напівобхват бедер - 45см.\n152 худі довжина - 42см, напівобхват грудей - 42см, рукав від горловини - 66см.\nштани довжина - 96см, крок - 70см, пояс - 27см, напівобхват бедер - 47см.\n158 худі довжина - 43см, напівобхват грудей - 44см, рукав від горловини - 70см.\nштани довжина - 99см, крок - 73см, пояс - 28см, напівобхват бедер - 47см.\n164 худі довжина - 44см, напівобхват грудей - 45см, рукав від горловини - 73см.\nштани довжина - 102см, крок - 75см, пояс - 28см, напівобхват бедер - 49см.",
+      "photo": "photos/GEN162.jpg",
+      "photos": [
+        "photos/GEN162.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1500.0
+        }
+      ]
+    },
+    {
+      "id": 740,
+      "article": "GEN164",
+      "name": "Стильний костюм Корсет Худі на замочку з капюшоном Низ худі та манжети — з якісної рібани. Штани знизу на затяжці, є бічні кишені.",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 1500.0,
+      "max_price": 1500.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-18 15:20:12",
+      "description": "Тканина — турецька тринитка на флісі\nЦіна: 1500грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "146 худі довжина - 41см, напівобхват грудей - 41см, рукав від горловини - 62см.\nштани довжина - 92см, крок - 67см, пояс - 26см, напівобхват бедер - 45см.\n152 худі довжина - 42см, напівобхват грудей - 42см, рукав від горловини - 66см.\nштани довжина - 96см, крок - 70см, пояс - 27см, напівобхват бедер - 47см.\n158 худі довжина - 43см, напівобхват грудей - 44см, рукав від горловини - 70см.\nштани довжина - 99см, крок - 73см, пояс - 28см, напівобхват бедер - 47см.\n164 худі довжина - 44см, напівобхват грудей - 45см, рукав від горловини - 73см.\nштани довжина - 102см, крок - 75см, пояс - 28см, напівобхват бедер - 49см.",
+      "photo": "photos/GEN164.jpg",
+      "photos": [
+        "photos/GEN164.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1500.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1500.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1500.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1500.0
+        }
+      ]
+    },
+    {
+      "id": 741,
+      "article": "GEN165",
+      "name": "Велюрова піжама 5 в 1",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 800.0,
+      "max_price": 800.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-18 16:10:45",
+      "description": "халат з поясом\nфутболка-топ\nшорти\nштани\nПовязка на голову\nТканина - королівський велюр.",
+      "measurements": "146 халат довжина - 70см, напівобхват грудей - 44см, рукав від плеча - 51см.\nштани довжина - 92см, крок - 71см, пояс - 27см.\nфутболка довжина - 46см, напівобхват грудей - 45см.\nшорти довжина - 28см, пояс - 27см.\n152 халат довжина - 72см, напівобхват грудей - 48см, рукав від плеча - 52см.\nштани довжина - 98см, крок - 73см, пояс - 28см.\nфутболка довжина - 47см, напівобхват грудей - 47см.\nшорти довжина - 30см, пояс - 28см.\n158 халат довжина - 75см, напівобхват грудей - 50см, рукав від плеча - 58см.\nштани довжина - 102см, крок - 78см, пояс - 29см.\nфутболка довжина - 50см, напівобхват грудей - 49см.\nшорти довжина - 32см, пояс - 29см.\n164 халат довжина - 77см, напівобхват грудей - 51см, рукав від плеча - 60см.\nштани довжина - 105см, крок - 82см, пояс - 30см.\nфутболка довжина - 51см, напівобхват грудей - 50см.\nшорти довжина - 33см, пояс - 30см.",
+      "photo": "photos/GEN165.jpg",
+      "photos": [
+        "photos/GEN165.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 800.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 800.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 800.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 800.0
+        }
+      ]
+    },
+    {
+      "id": 759,
+      "article": "DR127",
+      "name": "Шикарна сукня Florence",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 890.0,
+      "max_price": 890.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-25 13:46:49",
+      "description": "Тканина- атлас.\nКолір - бургунді.",
+      "measurements": "122 довжина від плеча - 60см, напівобхват грудей - тянеться до 35см, рукав - 48см.\n128 довжина від плеча - 62см, напівобхват грудей - тянеться до 36см, рукав - 49см.\n134 довжина від плеча - 64см, напівобхват грудей - тянеться до 37см, рукав - 52см.\n140 довжина від плеча - 66см, напівобхват грудей - тянеться до 38см, рукав - 54см.",
+      "photo": "photos/DR127.jpg",
+      "photos": [
+        "photos/DR127.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "122",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 890.0
+        },
+        {
+          "size": "128",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 890.0
+        },
+        {
+          "size": "134",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 890.0
+        },
+        {
+          "size": "140",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 890.0
+        }
+      ]
+    },
+    {
+      "id": 788,
+      "article": "GEN182",
+      "name": "Теплі лосіни-кльош для дівчат Висока посадка, широкий пояс. Стильна посадка по фігурі + актуальний кльош від коліна.",
+      "category_id": 4,
+      "category_name": "Загальна наявність",
+      "price": 610.0,
+      "max_price": 610.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-12-06 20:48:43",
+      "description": "Тканина — еластичний дайвінг на теплому м’якому хутрі,",
+      "measurements": "140 довжина -87см, крок - 65см, пояс - 28см, напівобхват бедер - 38см.\n146 довжина -91см, крок - 67см, пояс - 30см, напівобхват бедер - 39см.\n152 довжина -96см, крок - 71см, пояс - 30см, напівобхват бедер - 40см.\n158 довжина -100см, крок - 74см, пояс - 31см, напівобхват бедер - 42см.\n164 довжина -102см, крок - 78см, пояс - 31см, напівобхват бедер - 44см.",
+      "photo": "photos/GEN182.jpg",
+      "photos": [
+        "photos/GEN182.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "140",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 610.0
+        },
+        {
+          "size": "146",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 610.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 610.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 610.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 610.0
+        }
+      ]
+    }
+  ]
 }
