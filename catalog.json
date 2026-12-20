@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 20:52:04",
+  "updated_at": "2026-12-20 20:53:36",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
@@ -37261,12 +37261,12 @@
       "photos": [
         "photos/DR122.jpg"
       ],
-      "total_stock": 18,
+      "total_stock": 17,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 2,
+          "stock": 1,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
@@ -37322,12 +37322,12 @@
       "photos": [
         "photos/DR123.jpg"
       ],
-      "total_stock": 7,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
@@ -37493,12 +37493,12 @@
       "price": 890.0,
       "max_price": 890.0,
       "manual_discount": 0,
-      "is_new": 0,
+      "is_new": 1,
       "is_preorder": 0,
       "is_sold": 0,
       "preorder_eta": "",
       "has_active_reserve": false,
-      "new_added_at": "2026-11-25 13:46:49",
+      "new_added_at": "2026-12-20 20:52:30.869394",
       "description": "Тканина- атлас.\nКолір - молочний.",
       "measurements": "122 довжина від плеча - 60см, напівобхват грудей - тянеться до 35см, рукав - 48см.\n128 довжина від плеча - 62см, напівобхват грудей - тянеться до 36см, рукав - 49см.\n134 довжина від плеча - 64см, напівобхват грудей - тянеться до 37см, рукав - 52см.\n140 довжина від плеча - 66см, напівобхват грудей - тянеться до 38см, рукав - 54см.",
       "photo": "photos/DR126.jpg",
@@ -39089,7 +39089,7 @@
       "photos": [
         "photos/DR143.jpg"
       ],
-      "total_stock": 9,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "34(134)",
@@ -39121,7 +39121,7 @@
         {
           "size": "40(152)",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
@@ -39817,7 +39817,7 @@
       "is_sold": 0,
       "preorder_eta": "",
       "has_active_reserve": false,
-      "new_added_at": "2026-12-11 23:58:01.489735",
+      "new_added_at": "2026-12-20 20:52:52.111035",
       "description": "Тканина- атлас.\nКолір - бургунді.",
       "measurements": "122 довжина від плеча - 60см, напівобхват грудей - тянеться до 35см, рукав - 48см.\n128 довжина від плеча - 62см, напівобхват грудей - тянеться до 36см, рукав - 49см.\n134 довжина від плеча - 64см, напівобхват грудей - тянеться до 37см, рукав - 52см.\n140 довжина від плеча - 66см, напівобхват грудей - тянеться до 38см, рукав - 54см.",
       "photo": "photos/DR147.jpg",
