@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-21 11:46:38",
+  "updated_at": "2026-12-21 12:05:58",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
     "f978dbd14dff3bcbb3f3214e"
   ],
   "sold_count": 42,
-  "total_products": 724,
+  "total_products": 727,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 724
+      "count": 727
     },
     {
       "id": 1,
       "name": "Сукні",
       "emoji": "👗",
-      "count": 141
+      "count": 144
     },
     {
       "id": 2,
@@ -37340,12 +37340,12 @@
       "photos": [
         "photos/DR124.jpg"
       ],
-      "total_stock": 13,
+      "total_stock": 12,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 4,
+          "stock": 3,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
@@ -40271,6 +40271,189 @@
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 915.0
+        }
+      ]
+    },
+    {
+      "id": 806,
+      "article": "DR153",
+      "name": "Святкова сукня для дівчат По спигці застібається на блискавку. Позаду зав'язується на бант.",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 800.0,
+      "max_price": 800.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 0,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-12-21 12:02:36",
+      "description": "Рукав - 3/4\nТканина - мереживо+євросітка+атлас.\nКолір-бургунді.",
+      "measurements": "140 довжина - 84см, напівобхват грудей - 35см, рукав від плеча - 41см.\n146 довжина - 85см, напівобхват грудей - 36см, рукав від плеча - 42см.\n152 довжина - 86см, напівобхват грудей - 38см, рукав від плеча - 43см.",
+      "photo": "photos/DR153.jpg",
+      "photos": [
+        "photos/DR153.jpg"
+      ],
+      "total_stock": 3,
+      "sizes": [
+        {
+          "size": "140",
+          "color": "",
+          "stock": 1,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 800.0
+        },
+        {
+          "size": "146",
+          "color": "",
+          "stock": 1,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 800.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 1,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 800.0
+        }
+      ]
+    },
+    {
+      "id": 807,
+      "article": "DR154",
+      "name": "Святкова сукня для дівчат По спигці застібається на блискавку. Позаду зав'язується на бант.",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 800.0,
+      "max_price": 800.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 0,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-12-21 12:02:37",
+      "description": "Рукав - 3/4\nТканина - мереживо+євросітка+атлас.\nКолір - фрез.",
+      "measurements": "140 довжина - 84см, напівобхват грудей - 35см, рукав від плеча - 41см.\n146 довжина - 85см, напівобхват грудей - 36см, рукав від плеча - 42см.\n152 довжина - 86см, напівобхват грудей - 38см, рукав від плеча - 43см.",
+      "photo": "photos/DR154.jpg",
+      "photos": [
+        "photos/DR154.jpg"
+      ],
+      "total_stock": 2,
+      "sizes": [
+        {
+          "size": "140",
+          "color": "",
+          "stock": 2,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 800.0
+        },
+        {
+          "size": "146",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 800.0
+        },
+        {
+          "size": "152",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 800.0
+        }
+      ]
+    },
+    {
+      "id": 808,
+      "article": "DR155",
+      "name": "Шикарна сукня для модниць!",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 850.0,
+      "max_price": 880.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 0,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-12-21 12:02:37",
+      "description": "Тканина - євросітка+підкладка з софту.\nКолір - блакитний.\nРозміри 116-128 Ціна: 850грн.\nРозміри 134-146 Ціна: 880грн.",
+      "measurements": "116 загальна довжина - 71см, напівобхват грудей - 31см.\n122 загальна довжина - 74см, напівобхват грудей - 32см.\n128 загальна довжина - 78см, напівобхват грудей - 33см.\n134 загальна довжина - 82см, напівобхват грудей - 36см.\n140 загальна довжина - 86см, напівобхват грудей - 38см.\n146 загальна довжина - 90см, напівобхват грудей - 39см.",
+      "photo": "photos/DR155.jpg",
+      "photos": [
+        "photos/DR155.jpg"
+      ],
+      "total_stock": 12,
+      "sizes": [
+        {
+          "size": "116",
+          "color": "",
+          "stock": 1,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 850.0
+        },
+        {
+          "size": "122",
+          "color": "",
+          "stock": 1,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 850.0
+        },
+        {
+          "size": "128",
+          "color": "",
+          "stock": 1,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 850.0
+        },
+        {
+          "size": "134",
+          "color": "",
+          "stock": 3,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 880.0
+        },
+        {
+          "size": "140",
+          "color": "",
+          "stock": 3,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 880.0
+        },
+        {
+          "size": "146",
+          "color": "",
+          "stock": 3,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 880.0
         }
       ]
     }
