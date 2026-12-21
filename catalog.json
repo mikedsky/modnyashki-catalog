@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 15:22:34",
+  "updated_at": "2026-12-21 15:42:06",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
@@ -39038,7 +39038,7 @@
       "is_preorder": 0,
       "is_sold": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-18 12:30:42.294258",
       "description": "Рукав з вирізом для пальчику.\nТканина - бархат зі стразами.\nКолір - чорний.",
       "measurements": "34(134) довжина - 71см, напівобхват грудей - 34см, рукав від плеча -55см.\n36(140) довжина - 73см, напівобхват грудей - 35см, рукав від плеча -57см.\n38(146) довжина - 77см, напівобхват грудей - 36см, рукав від плеча -58см.\n40(152) довжина - 81см, напівобхват грудей - 38см, рукав від плеча -61см.\n42(158) довжина - 83см, напівобхват грудей - 39см, рукав від плеча -63см.",
@@ -39046,7 +39046,7 @@
       "photos": [
         "photos/DR143.jpg"
       ],
-      "total_stock": 8,
+      "total_stock": 7,
       "sizes": [
         {
           "size": "34(134)",
@@ -39069,8 +39069,8 @@
         {
           "size": "38(146)",
           "color": "",
-          "stock": 2,
-          "reserved": 0,
+          "stock": 1,
+          "reserved": 1,
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 870.0
@@ -39720,7 +39720,7 @@
       "photos": [
         "photos/DR146.jpg"
       ],
-      "total_stock": 5,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "122",
@@ -39752,7 +39752,7 @@
         {
           "size": "140",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
