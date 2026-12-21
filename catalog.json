@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-21 11:15:46",
+  "updated_at": "2026-12-21 11:46:38",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
     "f978dbd14dff3bcbb3f3214e"
   ],
-  "sold_count": 41,
-  "total_products": 725,
+  "sold_count": 42,
+  "total_products": 724,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 725
+      "count": 724
     },
     {
       "id": 1,
@@ -42,7 +42,7 @@
       "id": 5,
       "name": "Експрес-знижка!",
       "emoji": "⚡",
-      "count": 14
+      "count": 13
     },
     {
       "id": 6,
@@ -5406,7 +5406,7 @@
       "is_preorder": 0,
       "is_sold": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-15 11:27:12.989561",
       "description": "Рукав знизу зібрано під резиночки.\nПояс зібрано під резиночки, гарно тянеться.\nТканина - легка костюмка.\nЦіна: 850грн.\nЗаміри:\nРозміри в наявності:",
       "measurements": "140 довжина - 76см, напівобхват грудей - 37см, рукав від плеча - 58см.\n146 довжина - 79см, напівобхват грудей - 38см, рукав від плеча - 60см.\n152 довжина - 82см, напівобхват грудей - 40см, рукав від плеча - 61см.\n158 довжина - 84см, напівобхват грудей - 41см, рукав від плеча - 64см.",
@@ -5414,13 +5414,13 @@
       "photos": [
         "photos/DR102.jpg"
       ],
-      "total_stock": 5,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 2,
-          "reserved": 0,
+          "stock": 1,
+          "reserved": 1,
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 850.0
@@ -18080,49 +18080,6 @@
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 675.0
-        }
-      ]
-    },
-    {
-      "id": 342,
-      "article": "EXP001",
-      "name": "Модна спідничка з білими воланами Має високу посадку. Поясок в комплекті.",
-      "category_id": 5,
-      "category_name": "Експрес-знижка!",
-      "price": 430.0,
-      "max_price": 430.0,
-      "manual_discount": 28.0,
-      "is_new": 0,
-      "is_preorder": 0,
-      "is_sold": 0,
-      "preorder_eta": "",
-      "has_active_reserve": true,
-      "new_added_at": "2026-11-15 19:46:44",
-      "description": "Тканина стрейч -котон, низ - шифон+підкладка.\nЦіна: 600грн.-170=430грн.\nЗаміри:\nрозміри в наявності:",
-      "measurements": "134 довжина - 33см, пояс - 24см, напівобхват бедер - 40см.\n140 довжина - 34см, пояс - 26см, напівобхват бедер - 41см.\n146 довжина - 35см, пояс - 26см, напівобхват бедер - 42см.\n152 довжина - 36см, пояс - 27см, напівобхват бедер - 43см.\n158 довжина - 37см, пояс - 28см, напівобхват бедер - 45см.\n164 довжина - 38см, пояс - 28см, напівобхват бедер - 47см.",
-      "photo": "photos/EXP001.jpg",
-      "photos": [
-        "photos/EXP001.jpg"
-      ],
-      "total_stock": 0,
-      "sizes": [
-        {
-          "size": "146",
-          "color": "",
-          "stock": 0,
-          "reserved": 0,
-          "preorder_stock": -1,
-          "preorder_reserved": 0,
-          "price": 430.0
-        },
-        {
-          "size": "158",
-          "color": "",
-          "stock": 0,
-          "reserved": 1,
-          "preorder_stock": -1,
-          "preorder_reserved": 0,
-          "price": 430.0
         }
       ]
     },
@@ -38258,7 +38215,7 @@
       "is_preorder": 0,
       "is_sold": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-15 11:26:41.600065",
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна. Колір - шоколад.",
       "measurements": "140 довжина - 68см, напівобхват грудей - 37см, рукав від плеча - 55см.\n146 довжина - 72см, напівобхват грудей - 39см, рукав від плеча - 57см.\n152 довжина - 77см, напівобхват грудей - 43см, рукав від плеча - 60см.\n158 довжина - 80см, напівобхват грудей - 44см, рукав від плеча - 64см.\n164 довжина - 84см, напівобхват грудей - 47см, рукав від плеча - 67см.",
@@ -38266,7 +38223,7 @@
       "photos": [
         "photos/DR131.jpg"
       ],
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "146",
@@ -38289,8 +38246,8 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
-          "reserved": 0,
+          "stock": 0,
+          "reserved": 1,
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 860.0
@@ -39816,7 +39773,7 @@
       "is_preorder": 0,
       "is_sold": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-20 20:52:52.111035",
       "description": "Тканина- атлас.\nКолір - бургунді.",
       "measurements": "122 довжина від плеча - 60см, напівобхват грудей - тянеться до 35см, рукав - 48см.\n128 довжина від плеча - 62см, напівобхват грудей - тянеться до 36см, рукав - 49см.\n134 довжина від плеча - 64см, напівобхват грудей - тянеться до 37см, рукав - 52см.\n140 довжина від плеча - 66см, напівобхват грудей - тянеться до 38см, рукав - 54см.",
@@ -39826,7 +39783,7 @@
         "photos/DR147_2.jpg",
         "photos/DR147_3.jpg"
       ],
-      "total_stock": 10,
+      "total_stock": 8,
       "sizes": [
         {
           "size": "122",
@@ -39840,8 +39797,8 @@
         {
           "size": "128",
           "color": "",
-          "stock": 4,
-          "reserved": 0,
+          "stock": 3,
+          "reserved": 1,
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 890.0
@@ -39849,8 +39806,8 @@
         {
           "size": "134",
           "color": "",
-          "stock": 1,
-          "reserved": 0,
+          "stock": 0,
+          "reserved": 1,
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 890.0
