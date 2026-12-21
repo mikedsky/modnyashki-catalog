@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 20:41:15",
+  "updated_at": "2026-12-21 20:42:56",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
@@ -37001,7 +37001,7 @@
       "photos": [
         "photos/GEN170.jpg"
       ],
-      "total_stock": 6,
+      "total_stock": 7,
       "sizes": [
         {
           "size": "146",
@@ -37015,7 +37015,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
@@ -39863,7 +39863,7 @@
       "is_preorder": 0,
       "is_sold": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-15 23:44:39.651591",
       "description": "Тканина: креп - стрейч з ніжними стразиками.",
       "measurements": "152 довжина - 74см, напівобхват грудей - 36см, рукав від плеча - 56см.\n158 довжина - 76см, напівобхват грудей - 38см, рукав від плеча - 59см.\n164 довжина - 80см, напівобхват грудей - 40см, рукав від плеча - 61см.",
@@ -39897,7 +39897,7 @@
           "size": "164",
           "color": "",
           "stock": 0,
-          "reserved": 1,
+          "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 960.0
