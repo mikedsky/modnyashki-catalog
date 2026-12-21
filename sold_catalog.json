@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-20 21:12:24",
-  "total_products": 41,
+  "updated_at": "2026-12-21 11:46:38",
+  "total_products": 42,
   "categories": [
     {
       "id": 0,
       "name": "Усі продані",
       "emoji": "📦",
-      "count": 41
+      "count": 42
     },
     {
       "id": 1,
@@ -31,6 +31,12 @@
       "name": "Загальна наявність",
       "emoji": "✨",
       "count": 16
+    },
+    {
+      "id": 5,
+      "name": "Експрес-знижка!",
+      "emoji": "⚡",
+      "count": 1
     },
     {
       "id": 7,
@@ -1052,6 +1058,49 @@
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 350.0
+        }
+      ]
+    },
+    {
+      "id": 342,
+      "article": "EXP001",
+      "name": "Модна спідничка з білими воланами Має високу посадку. Поясок в комплекті.",
+      "category_id": 5,
+      "category_name": "Експрес-знижка!",
+      "price": 430.0,
+      "max_price": 430.0,
+      "manual_discount": 28.0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 1,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:44",
+      "description": "Тканина стрейч -котон, низ - шифон+підкладка.\nЦіна: 600грн.-170=430грн.\nЗаміри:\nрозміри в наявності:",
+      "measurements": "134 довжина - 33см, пояс - 24см, напівобхват бедер - 40см.\n140 довжина - 34см, пояс - 26см, напівобхват бедер - 41см.\n146 довжина - 35см, пояс - 26см, напівобхват бедер - 42см.\n152 довжина - 36см, пояс - 27см, напівобхват бедер - 43см.\n158 довжина - 37см, пояс - 28см, напівобхват бедер - 45см.\n164 довжина - 38см, пояс - 28см, напівобхват бедер - 47см.",
+      "photo": "photos/EXP001.jpg",
+      "photos": [
+        "photos/EXP001.jpg"
+      ],
+      "total_stock": 0,
+      "sizes": [
+        {
+          "size": "146",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 430.0
+        },
+        {
+          "size": "158",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 430.0
         }
       ]
     },
