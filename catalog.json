@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 12:48:33",
+  "updated_at": "2026-12-21 13:19:14",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
@@ -37088,7 +37088,7 @@
       "is_preorder": 0,
       "is_sold": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-20 20:59:20.546401",
       "description": "Тканина- атлас.",
       "measurements": "146 довжина від плеча - 67см, напівобхват грудей - тянеться до 40см, рукав - 62см.\n152 довжина від плеча - 70см, напівобхват грудей - тянеться до 41см, рукав - 64см.\n158 довжина від плеча - 75см, напівобхват грудей - тянеться до 43см, рукав - 68см.\n164 довжина від плеча - 77см, напівобхват грудей - тянеться до 44см, рукав - 70см.",
@@ -37096,7 +37096,7 @@
       "photos": [
         "photos/DR120.jpg"
       ],
-      "total_stock": 14,
+      "total_stock": 13,
       "sizes": [
         {
           "size": "146",
@@ -37128,8 +37128,8 @@
         {
           "size": "164",
           "color": "",
-          "stock": 2,
-          "reserved": 0,
+          "stock": 1,
+          "reserved": 1,
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 920.0
@@ -39773,7 +39773,7 @@
       "is_preorder": 0,
       "is_sold": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-20 20:52:52.111035",
       "description": "Тканина- атлас.\nКолір - бургунді.",
       "measurements": "122 довжина від плеча - 60см, напівобхват грудей - тянеться до 35см, рукав - 48см.\n128 довжина від плеча - 62см, напівобхват грудей - тянеться до 36см, рукав - 49см.\n134 довжина від плеча - 64см, напівобхват грудей - тянеться до 37см, рукав - 52см.\n140 довжина від плеча - 66см, напівобхват грудей - тянеться до 38см, рукав - 54см.",
@@ -39798,7 +39798,7 @@
           "size": "128",
           "color": "",
           "stock": 3,
-          "reserved": 1,
+          "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 890.0
@@ -39807,7 +39807,7 @@
           "size": "134",
           "color": "",
           "stock": 0,
-          "reserved": 1,
+          "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 890.0
