@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 18:28:07",
+  "updated_at": "2026-12-21 19:28:40",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
@@ -37340,7 +37340,7 @@
       "photos": [
         "photos/DR124.jpg"
       ],
-      "total_stock": 13,
+      "total_stock": 12,
       "sizes": [
         {
           "size": "146",
@@ -37372,7 +37372,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 5,
+          "stock": 4,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
