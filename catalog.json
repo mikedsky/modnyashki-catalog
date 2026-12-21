@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 13:49:56",
+  "updated_at": "2026-12-21 14:48:54",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
@@ -37096,7 +37096,7 @@
       "photos": [
         "photos/DR120.jpg"
       ],
-      "total_stock": 13,
+      "total_stock": 12,
       "sizes": [
         {
           "size": "146",
@@ -37119,7 +37119,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 6,
+          "stock": 5,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
@@ -39773,7 +39773,7 @@
       "is_preorder": 0,
       "is_sold": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-20 20:52:52.111035",
       "description": "Тканина- атлас.\nКолір - бургунді.",
       "measurements": "122 довжина від плеча - 60см, напівобхват грудей - тянеться до 35см, рукав - 48см.\n128 довжина від плеча - 62см, напівобхват грудей - тянеться до 36см, рукав - 49см.\n134 довжина від плеча - 64см, напівобхват грудей - тянеться до 37см, рукав - 52см.\n140 довжина від плеча - 66см, напівобхват грудей - тянеться до 38см, рукав - 54см.",
@@ -39783,7 +39783,7 @@
         "photos/DR147_2.jpg",
         "photos/DR147_3.jpg"
       ],
-      "total_stock": 8,
+      "total_stock": 7,
       "sizes": [
         {
           "size": "122",
@@ -39815,8 +39815,8 @@
         {
           "size": "140",
           "color": "",
-          "stock": 3,
-          "reserved": 0,
+          "stock": 2,
+          "reserved": 1,
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 890.0
