@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 12:08:31",
+  "updated_at": "2026-12-21 12:17:37",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
@@ -40283,17 +40283,21 @@
       "price": 800.0,
       "max_price": 800.0,
       "manual_discount": 0,
-      "is_new": 0,
+      "is_new": 1,
       "is_preorder": 0,
       "is_sold": 0,
       "preorder_eta": "",
       "has_active_reserve": false,
-      "new_added_at": "2026-12-21 12:02:36",
+      "new_added_at": "2026-12-21 12:15:49.145600",
       "description": "Рукав - 3/4\nТканина - мереживо+євросітка+атлас.\nКолір-бургунді.",
       "measurements": "140 довжина - 84см, напівобхват грудей - 35см, рукав від плеча - 41см.\n146 довжина - 85см, напівобхват грудей - 36см, рукав від плеча - 42см.\n152 довжина - 86см, напівобхват грудей - 38см, рукав від плеча - 43см.",
       "photo": "photos/DR153.jpg",
       "photos": [
-        "photos/DR153.jpg"
+        "photos/DR153.jpg",
+        "photos/DR153_2.jpg",
+        "photos/DR153_3.jpg",
+        "photos/DR153_4.jpg",
+        "photos/DR153_5.jpg"
       ],
       "total_stock": 3,
       "sizes": [
@@ -40335,17 +40339,18 @@
       "price": 800.0,
       "max_price": 800.0,
       "manual_discount": 0,
-      "is_new": 0,
+      "is_new": 1,
       "is_preorder": 0,
       "is_sold": 0,
       "preorder_eta": "",
       "has_active_reserve": false,
-      "new_added_at": "2026-12-21 12:02:37",
+      "new_added_at": "2026-12-21 12:16:04.523951",
       "description": "Рукав - 3/4\nТканина - мереживо+євросітка+атлас.\nКолір - фрез.",
       "measurements": "140 довжина - 84см, напівобхват грудей - 35см, рукав від плеча - 41см.\n146 довжина - 85см, напівобхват грудей - 36см, рукав від плеча - 42см.\n152 довжина - 86см, напівобхват грудей - 38см, рукав від плеча - 43см.",
       "photo": "photos/DR154.jpg",
       "photos": [
-        "photos/DR154.jpg"
+        "photos/DR154.jpg",
+        "photos/DR154_2.jpg"
       ],
       "total_stock": 2,
       "sizes": [
@@ -40387,17 +40392,18 @@
       "price": 850.0,
       "max_price": 880.0,
       "manual_discount": 0,
-      "is_new": 0,
+      "is_new": 1,
       "is_preorder": 0,
       "is_sold": 0,
       "preorder_eta": "",
       "has_active_reserve": false,
-      "new_added_at": "2026-12-21 12:02:37",
+      "new_added_at": "2026-12-21 12:09:07.157707",
       "description": "Тканина - євросітка+підкладка з софту.\nКолір - блакитний.\nРозміри 116-128 Ціна: 850грн.\nРозміри 134-146 Ціна: 880грн.",
       "measurements": "116 загальна довжина - 71см, напівобхват грудей - 31см.\n122 загальна довжина - 74см, напівобхват грудей - 32см.\n128 загальна довжина - 78см, напівобхват грудей - 33см.\n134 загальна довжина - 82см, напівобхват грудей - 36см.\n140 загальна довжина - 86см, напівобхват грудей - 38см.\n146 загальна довжина - 90см, напівобхват грудей - 39см.",
       "photo": "photos/DR155.jpg",
       "photos": [
-        "photos/DR155.jpg"
+        "photos/DR155.jpg",
+        "photos/DR155_2.jpg"
       ],
       "total_stock": 12,
       "sizes": [
