@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 13:19:14",
+  "updated_at": "2026-12-21 13:49:56",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
@@ -17044,7 +17044,7 @@
       "is_preorder": 0,
       "is_sold": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-11-15 19:46:44",
       "description": "Тканина - мікродайвінг на флісі.\nЦіна: 590грн.\nРозміри в наявності:",
       "measurements": "152-довжина - 49см, напівобхват грудей - 38см, рукав від плеча - 62см.\n158-довжина - 52см, напівобхват грудей - 40см, рукав від плеча - 65см.\n164-довжина - 56см, напівобхват грудей - 42см, рукав від плеча - 68см.",
@@ -17052,7 +17052,7 @@
       "photos": [
         "photos/GEN146.jpg"
       ],
-      "total_stock": 3,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "152",
@@ -17093,8 +17093,8 @@
         {
           "size": "146",
           "color": "",
-          "stock": 0,
-          "reserved": 1,
+          "stock": 1,
+          "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 590.0
