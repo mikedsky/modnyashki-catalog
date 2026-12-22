@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 20:07:50",
+  "updated_at": "2026-12-22 20:19:07",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
@@ -17150,7 +17150,7 @@
       "is_preorder": 0,
       "is_sold": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-06 21:42:51.830068",
       "description": "Тканина — еластичний дайвінг на теплому м’якому хутрі,\nЦіна: 565 грн.\nЗаміри:\nРозміри в наявності:",
       "measurements": "140 довжина -87см, крок - 65см, пояс - 28см, напівобхват бедер - 38см.\n146 довжина -91см, крок - 67см, пояс - 30см, напівобхват бедер - 39см.\n152 довжина -96см, крок - 71см, пояс - 30см, напівобхват бедер - 40см.\n158 довжина -100см, крок - 74см, пояс - 31см, напівобхват бедер - 42см.\n164 довжина -102см, крок - 78см, пояс - 31см, напівобхват бедер - 44см.",
@@ -17190,8 +17190,8 @@
         {
           "size": "158",
           "color": "",
-          "stock": 0,
-          "reserved": 1,
+          "stock": 1,
+          "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 610.0
@@ -17199,7 +17199,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
@@ -37123,7 +37123,7 @@
       "photos": [
         "photos/DR121.jpg"
       ],
-      "total_stock": 10,
+      "total_stock": 9,
       "sizes": [
         {
           "size": "146",
@@ -37137,7 +37137,7 @@
         {
           "size": "152",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
@@ -38547,7 +38547,7 @@
       "is_preorder": 0,
       "is_sold": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-01 11:45:46",
       "description": "Тканина - фланель+фатін, бант - атлас.",
       "measurements": "116 довжина - 61с м, напівобхват грудей - 31см, рукав від плеча - 41см.\n122 довжина - 62см, напівобхват грудей - 32см, рукав від плеча - 42см.\n128 довжина - 67см, напівобхват грудей - 34см, рукав від плеча - 44см.",
@@ -38579,7 +38579,7 @@
           "size": "128",
           "color": "",
           "stock": 0,
-          "reserved": 1,
+          "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 800.0
