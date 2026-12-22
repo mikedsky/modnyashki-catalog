@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 18:41:44",
+  "updated_at": "2026-12-22 18:41:48",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
@@ -40371,7 +40371,7 @@
         "photos/DR155.jpg",
         "photos/DR155_2.jpg"
       ],
-      "total_stock": 11,
+      "total_stock": 10,
       "sizes": [
         {
           "size": "116",
@@ -40421,7 +40421,7 @@
         {
           "size": "146",
           "color": "",
-          "stock": 3,
+          "stock": 2,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
