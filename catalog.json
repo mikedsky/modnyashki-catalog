@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 22:12:57",
+  "updated_at": "2026-12-22 09:52:27",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
@@ -37420,7 +37420,7 @@
       "is_preorder": 0,
       "is_sold": 0,
       "preorder_eta": "",
-      "has_active_reserve": false,
+      "has_active_reserve": true,
       "new_added_at": "2026-12-20 20:52:30.869394",
       "description": "Тканина- атлас.\nКолір - молочний.",
       "measurements": "122 довжина від плеча - 60см, напівобхват грудей - тянеться до 35см, рукав - 48см.\n128 довжина від плеча - 62см, напівобхват грудей - тянеться до 36см, рукав - 49см.\n134 довжина від плеча - 64см, напівобхват грудей - тянеться до 37см, рукав - 52см.\n140 довжина від плеча - 66см, напівобхват грудей - тянеться до 38см, рукав - 54см.",
@@ -37428,7 +37428,7 @@
       "photos": [
         "photos/DR126.jpg"
       ],
-      "total_stock": 16,
+      "total_stock": 15,
       "sizes": [
         {
           "size": "122",
@@ -37451,8 +37451,8 @@
         {
           "size": "134",
           "color": "",
-          "stock": 3,
-          "reserved": 0,
+          "stock": 2,
+          "reserved": 1,
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 890.0
