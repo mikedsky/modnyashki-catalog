@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-23 12:38:14",
-  "total_products": 42,
+  "updated_at": "2026-12-23 12:46:00",
+  "total_products": 41,
   "categories": [
     {
       "id": 0,
       "name": "Усі продані",
       "emoji": "📦",
-      "count": 42
+      "count": 41
     },
     {
       "id": 1,
@@ -24,7 +24,7 @@
       "id": 3,
       "name": "Верхній одяг",
       "emoji": "🧥",
-      "count": 4
+      "count": 3
     },
     {
       "id": 4,
@@ -382,58 +382,6 @@
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 1500.0
-        }
-      ]
-    },
-    {
-      "id": 178,
-      "article": "OUT037",
-      "name": "Стильний пуфер ЮНІОР",
-      "category_id": 3,
-      "category_name": "Верхній одяг",
-      "price": 1850.0,
-      "max_price": 1850.0,
-      "manual_discount": 0,
-      "is_new": 0,
-      "is_preorder": 0,
-      "is_sold": 1,
-      "preorder_eta": "",
-      "has_active_reserve": false,
-      "new_added_at": "2026-11-15 19:46:40",
-      "description": "Застібається на блискавку. Є дві бічні кишені.\nКапюшон незйомний, застібається доверху, і зверху на кнопку.\nТканина: плащівка, наповнювач - еко пух.\nКолір - шоколад.\nЦіна: 1850грн.\nЗаміри:\nРозміри в наявності:",
-      "measurements": "158 довжина - 64см, напівобхват грудей - 51см, рукав від горловини - 66см.\n164 довжина - 67см, напівобхват грудей - 53см, рукав від горловини - 69см.\n170 довжина - 69см, напівобхват грудей - 55см, рукав від горловини - 72см.",
-      "photo": "photos/OUT037.jpg",
-      "photos": [
-        "photos/OUT037.jpg"
-      ],
-      "total_stock": 0,
-      "sizes": [
-        {
-          "size": "158",
-          "color": "",
-          "stock": 0,
-          "reserved": 0,
-          "preorder_stock": -1,
-          "preorder_reserved": 0,
-          "price": 1850.0
-        },
-        {
-          "size": "164",
-          "color": "",
-          "stock": 0,
-          "reserved": 0,
-          "preorder_stock": -1,
-          "preorder_reserved": 0,
-          "price": 1850.0
-        },
-        {
-          "size": "170",
-          "color": "",
-          "stock": 0,
-          "reserved": 0,
-          "preorder_stock": -1,
-          "preorder_reserved": 0,
-          "price": 1850.0
         }
       ]
     },
