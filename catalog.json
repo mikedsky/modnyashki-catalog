@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-23 12:38:28",
+  "updated_at": "2026-12-23 12:46:00",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
     "f978dbd14dff3bcbb3f3214e"
   ],
-  "sold_count": 42,
-  "total_products": 727,
+  "sold_count": 41,
+  "total_products": 729,
   "categories": [
     {
       "id": 0,
       "name": "Всі товари",
       "emoji": "🌟",
-      "count": 727
+      "count": 729
     },
     {
       "id": 1,
       "name": "Сукні",
       "emoji": "👗",
-      "count": 145
+      "count": 146
     },
     {
       "id": 2,
@@ -30,7 +30,7 @@
       "id": 3,
       "name": "Верхній одяг",
       "emoji": "🧥",
-      "count": 33
+      "count": 34
     },
     {
       "id": 4,
@@ -8970,6 +8970,58 @@
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 1700.0
+        }
+      ]
+    },
+    {
+      "id": 178,
+      "article": "OUT037",
+      "name": "Стильний пуфер ЮНІОР",
+      "category_id": 3,
+      "category_name": "Верхній одяг",
+      "price": 1850.0,
+      "max_price": 1850.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 0,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-11-15 19:46:40",
+      "description": "Застібається на блискавку. Є дві бічні кишені.\nКапюшон незйомний, застібається доверху, і зверху на кнопку.\nТканина: плащівка, наповнювач - еко пух.\nКолір - шоколад.\nЦіна: 1850грн.\nЗаміри:\nРозміри в наявності:",
+      "measurements": "158 довжина - 64см, напівобхват грудей - 51см, рукав від горловини - 66см.\n164 довжина - 67см, напівобхват грудей - 53см, рукав від горловини - 69см.\n170 довжина - 69см, напівобхват грудей - 55см, рукав від горловини - 72см.",
+      "photo": "photos/OUT037.jpg",
+      "photos": [
+        "photos/OUT037.jpg"
+      ],
+      "total_stock": 1,
+      "sizes": [
+        {
+          "size": "158",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1850.0
+        },
+        {
+          "size": "164",
+          "color": "",
+          "stock": 1,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1850.0
+        },
+        {
+          "size": "170",
+          "color": "",
+          "stock": 0,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 1850.0
         }
       ]
     },
@@ -39972,7 +40024,7 @@
       "is_sold": 0,
       "preorder_eta": "",
       "has_active_reserve": false,
-      "new_added_at": "2026-12-15 23:46:31.610885",
+      "new_added_at": "2026-12-23 12:39:24.336809",
       "description": "Рукав трішки знизу розкльошений та з однієї сторони має розріз до кінця.\nТканина - оксамит (бархат). Колір - чорний.",
       "measurements": "34(134) довжина - 70см, напівобхват грудей - 30см, рукав від плеча -55см.\n36(140) довжина - 72см, напівобхват грудей - 31см, рукав від плеча -57см.\n38(146) довжина - 74см, напівобхват грудей - 33см, рукав від плеча -60см.\n40(152) довжина - 75см, напівобхват грудей - 34см, рукав від плеча -62см.\n42(158) довжина - 77см, напівобхват грудей - 36см, рукав від плеча -63см.",
       "photo": "photos/DR150.jpg",
@@ -40496,6 +40548,76 @@
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 880.0
+        }
+      ]
+    },
+    {
+      "id": 809,
+      "article": "DR156",
+      "name": "Розкішна облягаюча сукня",
+      "category_id": 1,
+      "category_name": "Сукні",
+      "price": 820.0,
+      "max_price": 820.0,
+      "manual_discount": 0,
+      "is_new": 0,
+      "is_preorder": 0,
+      "is_sold": 0,
+      "preorder_eta": "",
+      "has_active_reserve": false,
+      "new_added_at": "2026-12-23 12:43:21",
+      "description": "Рукав трішки знизу розкльошений та з однієї сторони має розріз до кінця.\nТканина - оксамит (бархат). Колір - бордо.",
+      "measurements": "34(134) довжина - 70см, напівобхват грудей - 30см, рукав від плеча -55см.\n36(140) довжина - 72см, напівобхват грудей - 31см, рукав від плеча -57см.\n38(146) довжина - 74см, напівобхват грудей - 33см, рукав від плеча -60см.\n40(152) довжина - 75см, напівобхват грудей - 34см, рукав від плеча -62см.\n42(158) довжина - 77см, напівобхват грудей - 36см, рукав від плеча -63см.",
+      "photo": "photos/DR156.jpg",
+      "photos": [
+        "photos/DR156.jpg"
+      ],
+      "total_stock": 5,
+      "sizes": [
+        {
+          "size": "34(134)",
+          "color": "",
+          "stock": 1,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 820.0
+        },
+        {
+          "size": "36(140)",
+          "color": "",
+          "stock": 1,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 820.0
+        },
+        {
+          "size": "38(146)",
+          "color": "",
+          "stock": 1,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 820.0
+        },
+        {
+          "size": "40(152)",
+          "color": "",
+          "stock": 1,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 820.0
+        },
+        {
+          "size": "42(158)",
+          "color": "",
+          "stock": 1,
+          "reserved": 0,
+          "preorder_stock": -1,
+          "preorder_reserved": 0,
+          "price": 820.0
         }
       ]
     }
