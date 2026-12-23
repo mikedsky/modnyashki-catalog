@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 12:38:20",
+  "updated_at": "2026-12-23 12:38:24",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
@@ -39979,7 +39979,7 @@
       "photos": [
         "photos/DR150.jpg"
       ],
-      "total_stock": 3,
+      "total_stock": 4,
       "sizes": [
         {
           "size": "34(134)",
@@ -40020,7 +40020,7 @@
         {
           "size": "42(158)",
           "color": "",
-          "stock": 0,
+          "stock": 1,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
