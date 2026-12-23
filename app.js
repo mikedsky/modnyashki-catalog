@@ -908,7 +908,7 @@ function cleanMeasurementsLines(rawMeas) {
   return lines;
 }
 
-function cleanProductDescriptionText(rawDesc, rawMeas = "", stripPrices = true) {
+function cleanProductDescriptionText(rawDesc, rawMeas = "", stripPrices = false) {
   if (!rawDesc) return "";
   const measLower = String(rawMeas || "").toLowerCase();
   const out = [];
@@ -944,7 +944,7 @@ function buildDescriptionOnlyText(prod) {
         : "✈️ Доступно за передзамовленням (відправка після прибуття партії)."
     );
   }
-  const desc = cleanProductDescriptionText(prod.description || "", prod.measurements || "", true);
+  const desc = cleanProductDescriptionText(prod.description || "", prod.measurements || "", false);
   if (desc) parts.push(desc);
   return parts.join("\n\n").trim();
 }
@@ -952,7 +952,7 @@ function buildDescriptionOnlyText(prod) {
 function renderModalMeasurements(prod) {
   if (!modalMeasurementsBox || !modalMeasurementsList) return false;
   const measLines = cleanMeasurementsLines(prod.measurements || "");
-  const desc = cleanProductDescriptionText(prod.description || "", prod.measurements || "", true);
+  const desc = cleanProductDescriptionText(prod.description || "", prod.measurements || "", false);
   const isAlreadyInDesc =
     measLines.length > 0 && desc && desc.includes(measLines[0].slice(0, Math.min(28, measLines[0].length)));
 
@@ -985,7 +985,7 @@ function renderModalMeasurements(prod) {
 function buildCopyableClientPost(prod) {
   const lines = [];
   if (prod.name) lines.push(prod.name.trim());
-  const desc = cleanProductDescriptionText(prod.description || "", prod.measurements || "", true);
+  const desc = cleanProductDescriptionText(prod.description || "", prod.measurements || "", false);
   if (desc) lines.push(desc);
   const measLines = cleanMeasurementsLines(prod.measurements || "");
   const isAlreadyInDesc =
@@ -1265,7 +1265,7 @@ if (copyDescBtn) {
     copyTextToClipboard(postText).then(() => {
       copyDescBtn.textContent = "✅ Скопійовано!";
       copyDescBtn.classList.add("copied");
-      showToast("📋 Опис і заміри скопійовано (без дроп-ціни)");
+      showToast("📋 Опис і заміри скопійовано!");
       if (tg?.HapticFeedback) tg.HapticFeedback.notificationOccurred("success");
       setTimeout(() => {
         copyDescBtn.textContent = "📋 Копіювати опис";
