@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 12:16:13",
+  "updated_at": "2026-12-23 12:19:55",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
@@ -37744,12 +37744,12 @@
         "photos/GEN175_2.jpg",
         "photos/GEN175_3.jpg"
       ],
-      "total_stock": 30,
+      "total_stock": 31,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 7,
+          "stock": 8,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
