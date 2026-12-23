@@ -881,13 +881,23 @@ function closeLightbox() {
   photoLightbox.classList.remove("open");
 }
 
-// 8. Очистка, рендер та копіювання опису і замірів (БЕЗ дроп-ціни!)
+// 8. Очистка, рендер та копіювання опису і замірів (БЕЗ дроп-ціни та дублюючих заголовків!)
+const _RE_EMPTY_ZAMIRY_HDR = /^(?:📐\s*)?(?:замір[иі]?|замер[ыи]?|замріи|вимір[иі]?)\s*[:!\-–—.]*$/i;
+const _RE_EMPTY_ROZMIRY_HDR = /^(?:📏\s*)?(?:розмір[иі]?|размер[ыи]?)(?:\s*(?:в|у)?\s*(?:наявност[іи]+|наличи[иі]+))?\s*[:!\-–—.]*$/i;
+const _RE_DROP_PRICE_LINE = /^(?:💰\s*)?(?:(?:нова|новая|стара|старая|дроп|опт|роздріб)\s+)?(?:ціна|цена)\b/i;
+const _RE_SIZE_PRICE_LINE = /^(?:📏\s*)?(?:розмір[иі]?|размер[ыи]?|р\.?\s*\d).*?\b(?:ціна|цена)\b/i;
+
 function cleanMeasurementsLines(rawMeas) {
   if (!rawMeas) return [];
   const lines = String(rawMeas)
     .split(/\r?\n/)
     .map((ln) => ln.trim())
-    .filter((ln) => ln && ln !== "." && ln !== "-" && ln !== ":");
+    .filter((ln) => {
+      if (!ln || ln === "." || ln === "-" || ln === ":") return false;
+      if (_RE_EMPTY_ZAMIRY_HDR.test(ln)) return false;
+      if (_RE_EMPTY_ROZMIRY_HDR.test(ln)) return false;
+      return true;
+    });
   if (lines.length === 0) return [];
   const firstClean = lines[0].replace(/^(?:замір[иі]?|замер[ыи]?|замріи)\s*[:!\-]*\s*/i, "").trim();
   if (firstClean) {
@@ -896,6 +906,32 @@ function cleanMeasurementsLines(rawMeas) {
     lines.shift();
   }
   return lines;
+}
+
+function cleanProductDescriptionText(rawDesc, rawMeas = "", stripPrices = true) {
+  if (!rawDesc) return "";
+  const measLower = String(rawMeas || "").toLowerCase();
+  const out = [];
+  for (const rawLine of String(rawDesc).split(/\r?\n/)) {
+    const line = rawLine.trim();
+    if (!line) {
+      if (out.length > 0 && out[out.length - 1] !== "") out.push("");
+      continue;
+    }
+    if (_RE_EMPTY_ZAMIRY_HDR.test(line)) continue;
+    if (_RE_EMPTY_ROZMIRY_HDR.test(line)) continue;
+    if (stripPrices && (_RE_DROP_PRICE_LINE.test(line) || _RE_SIZE_PRICE_LINE.test(line))) continue;
+    if (
+      /^(?:замір[иі]?|замер[ыи]?|замріи)\b/i.test(line) &&
+      measLower &&
+      measLower.includes(line.toLowerCase())
+    ) {
+      continue;
+    }
+    out.push(line);
+  }
+  while (out.length > 0 && out[out.length - 1] === "") out.pop();
+  return out.join("\n").trim();
 }
 
 function buildDescriptionOnlyText(prod) {
@@ -908,7 +944,7 @@ function buildDescriptionOnlyText(prod) {
         : "✈️ Доступно за передзамовленням (відправка після прибуття партії)."
     );
   }
-  const desc = (prod.description || "").trim();
+  const desc = cleanProductDescriptionText(prod.description || "", prod.measurements || "", true);
   if (desc) parts.push(desc);
   return parts.join("\n\n").trim();
 }
@@ -916,7 +952,7 @@ function buildDescriptionOnlyText(prod) {
 function renderModalMeasurements(prod) {
   if (!modalMeasurementsBox || !modalMeasurementsList) return false;
   const measLines = cleanMeasurementsLines(prod.measurements || "");
-  const desc = (prod.description || "").trim();
+  const desc = cleanProductDescriptionText(prod.description || "", prod.measurements || "", true);
   const isAlreadyInDesc =
     measLines.length > 0 && desc && desc.includes(measLines[0].slice(0, Math.min(28, measLines[0].length)));
 
@@ -949,7 +985,7 @@ function renderModalMeasurements(prod) {
 function buildCopyableClientPost(prod) {
   const lines = [];
   if (prod.name) lines.push(prod.name.trim());
-  const desc = (prod.description || "").trim();
+  const desc = cleanProductDescriptionText(prod.description || "", prod.measurements || "", true);
   if (desc) lines.push(desc);
   const measLines = cleanMeasurementsLines(prod.measurements || "");
   const isAlreadyInDesc =
