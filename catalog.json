@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 17:41:55",
+  "updated_at": "2026-12-24 18:12:21",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
@@ -39994,7 +39994,7 @@
           "size": "38(146)",
           "color": "",
           "stock": 0,
-          "reserved": 1,
+          "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 820.0
