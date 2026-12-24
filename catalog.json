@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 11:42:33",
+  "updated_at": "2026-12-24 12:09:28",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
@@ -5414,7 +5414,7 @@
       "photos": [
         "photos/DR102.jpg"
       ],
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "146",
@@ -5437,7 +5437,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
@@ -37480,7 +37480,7 @@
       "photos": [
         "photos/DR126.jpg"
       ],
-      "total_stock": 13,
+      "total_stock": 14,
       "sizes": [
         {
           "size": "122",
@@ -37503,7 +37503,7 @@
         {
           "size": "134",
           "color": "",
-          "stock": 1,
+          "stock": 2,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
@@ -40031,7 +40031,7 @@
       "photos": [
         "photos/DR150.jpg"
       ],
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "34(134)",
@@ -40063,8 +40063,8 @@
         {
           "size": "40(152)",
           "color": "",
-          "stock": 1,
-          "reserved": 0,
+          "stock": 0,
+          "reserved": 1,
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 820.0
