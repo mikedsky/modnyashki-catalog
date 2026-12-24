@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 12:38:07",
+  "updated_at": "2026-12-24 13:08:31",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
@@ -37786,7 +37786,7 @@
       "is_preorder": 0,
       "is_sold": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-10 16:24:15.014201",
       "description": "Пояс на широкій резинці. Колір - чорний.\nТканина -турецька тринитка пеньє на байці.",
       "measurements": "146 довжина - 90см, крок - 68см, пояс - 28см, напівобхват бедер - 43см.\n152 довжина - 92см, крок - 71см, пояс - 29см, напівобхват бедер - 44см.\n158 довжина - 97см, крок - 75см, пояс - 30см, напівобхват бедер - 45см.\n164 довжина - 101, крок - 79см, пояс - 31см, , напівобхват бедер - 46см.",
@@ -37796,7 +37796,7 @@
         "photos/GEN175_2.jpg",
         "photos/GEN175_3.jpg"
       ],
-      "total_stock": 30,
+      "total_stock": 31,
       "sizes": [
         {
           "size": "146",
@@ -37810,8 +37810,8 @@
         {
           "size": "152",
           "color": "",
-          "stock": 8,
-          "reserved": 1,
+          "stock": 9,
+          "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 620.0
@@ -40031,7 +40031,7 @@
       "photos": [
         "photos/DR150.jpg"
       ],
-      "total_stock": 2,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "34(134)",
@@ -40054,8 +40054,8 @@
         {
           "size": "38(146)",
           "color": "",
-          "stock": 0,
-          "reserved": 1,
+          "stock": 1,
+          "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 820.0
