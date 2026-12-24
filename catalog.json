@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 16:17:50",
+  "updated_at": "2026-12-24 16:41:09",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
@@ -38477,7 +38477,7 @@
       "is_preorder": 0,
       "is_sold": 0,
       "preorder_eta": "",
-      "has_active_reserve": true,
+      "has_active_reserve": false,
       "new_added_at": "2026-12-01 11:29:08",
       "description": "Пояс пришитий до сукні, зав'язується позаду.\nТканина - костюмна.",
       "measurements": "146 довжина - 72см, напівобхват грудей - 39см, рукав від плеча - 57см.\n152 довжина - 77см, напівобхват грудей - 43см, рукав від плеча - 60см.\n158 довжина - 80см, напівобхват грудей - 44см, рукав від плеча - 64см.\n164 довжина - 84см, напівобхват грудей - 47см, рукав від плеча - 67см.",
@@ -38485,7 +38485,7 @@
       "photos": [
         "photos/DR135.jpg"
       ],
-      "total_stock": 1,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "146",
@@ -38508,8 +38508,8 @@
         {
           "size": "158",
           "color": "",
-          "stock": 0,
-          "reserved": 1,
+          "stock": 1,
+          "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
           "price": 1050.0
@@ -39738,7 +39738,7 @@
       "photos": [
         "photos/DR146.jpg"
       ],
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "122",
@@ -39761,7 +39761,7 @@
         {
           "size": "134",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
