@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 19:43:24",
+  "updated_at": "2026-12-24 19:54:55",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
@@ -39984,7 +39984,7 @@
         {
           "size": "36(140)",
           "color": "",
-          "stock": 1,
+          "stock": 2,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
@@ -40002,7 +40002,7 @@
         {
           "size": "40(152)",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
@@ -40101,7 +40101,7 @@
       "photos": [
         "photos/GEN191.jpg"
       ],
-      "total_stock": 4,
+      "total_stock": 3,
       "sizes": [
         {
           "size": "146",
@@ -40124,7 +40124,7 @@
         {
           "size": "158",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
