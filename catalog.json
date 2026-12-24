@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 11:14:56",
+  "updated_at": "2026-12-24 11:42:33",
   "bot_username": "Clothesshopua_bot",
   "admin_hashes": [
     "1314039f346408a143c7cad3",
@@ -36992,12 +36992,12 @@
       "photos": [
         "photos/GEN169.jpg"
       ],
-      "total_stock": 14,
+      "total_stock": 13,
       "sizes": [
         {
           "size": "146",
           "color": "",
-          "stock": 6,
+          "stock": 5,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
@@ -38363,7 +38363,7 @@
       "photos": [
         "photos/DR133.jpg"
       ],
-      "total_stock": 3,
+      "total_stock": 2,
       "sizes": [
         {
           "size": "146",
@@ -38395,7 +38395,7 @@
         {
           "size": "164",
           "color": "",
-          "stock": 1,
+          "stock": 0,
           "reserved": 0,
           "preorder_stock": -1,
           "preorder_reserved": 0,
